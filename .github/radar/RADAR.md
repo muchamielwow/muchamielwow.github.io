@@ -1,7 +1,14 @@
-# Radar de WoW Forever · actualizado el 28-11-2026 11:13 (hora de España)
+# Radar de WoW Forever · actualizado el 28-11-2026 19:50 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 28-11-2026
+
+- **17:33 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD DICE *NO* A LAS PIEDRAS DE INVOCACIÓN Y MÍTICAS EN WOW FOREVER](https://www.youtube.com/watch?v=R9wrGYpJf98) — Blizzard ha mencionado la posibilidad de que lleguen las Piedras de Invocación y las Míticas+ a WoW Forever de forma clara. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
+- **17:15 · Kodda (lore)** (es, Creador de contenido): [Así nació el NÚCLEO DE MAGMA La PRIMERA raid de WOW](https://www.youtube.com/watch?v=uhPSQs08kNI) — Un rey enano quiso sacar el fuego de las entrañas del mundo para ganar una guerra, y lo que abrió no ha vuelto a cerrarse. El Núcleo de Magma, la primera gran banda de World of Warcraft, de dónde salió y quién ha vivido en cada una de sus salas. 🎮 Este vídeo está patrocinado por Overgear — coaching…
+- **16:43 · Wowhead (noticias de Forever)** (en, Web especializada): [Dire Maul Tribute Chest Rewards Reduced When Resetting Bosses in WoW: Forever](https://www.wowhead.com/news=383989/dire-maul-tribute-chest-rewards-reduced-when-resetting-bosses-in-wow-forever) — In WoW: Forever, the Dire Maul Tribute run has changed, with the Tribute Chest dropping less loot for specific actions during the run. Continue reading »
+- **14:59 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [FARMEO INFINITO DE ORO POR SER UN GNOMO EN WOW FOREVER](https://www.youtube.com/shorts/ACeCB-aIPDo) — Conoce todos los detalles de un posible aprovechamiento de error en WoW Forever por parte de gnomos. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 27-11-2026
 
@@ -100,10 +107,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 
 - **21:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL CURIOSO MISTERIO DE LOS PALADINES EN WOW FOREVER](https://www.youtube.com/shorts/UpbAWuqbL2k) — Conoce los detalles sobre este misterio sobre los Paladines en WoW Forever y algunos de sus personajes que podrían estar relacionados. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **20:26 · Wowhead (noticias de Forever)** (en, Web especializada): [Maximum Dungeons Per Hour Reduced in WoW: Forever Hotfix - Solo Gold Farming Nerf?](https://www.wowhead.com/news=383950/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf) — Blizzard has reduced the maximum number of dungeons players can run per hour in WoW: Forever. Continue reading »
-- **16:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ÚLTIMA OPORTUNIDAD! CONSIGUE GRATIS LA EDICIÓN MÁS GRANDE DE WOW FOREVER](https://www.youtube.com/watch?v=hB_uJ90Jsyw) — Conoce todos los detalles sobre cómo conseguir la edición más cara de WoW Forever de la mano de AlterTime. Tienes hasta el 30 de noviembre a las 23.59h Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW…
-- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [All Quests for New Alcaz Prison Dungeon in WoW: Forever](https://www.wowhead.com/news=383934/all-quests-for-new-alcaz-prison-dungeon-in-wow-forever) — Located in Dustwallow Marsh, Alcaz Prison is a new dungeon for players around level 50 in WoW: Forever. Here are all the dungeon quests you should pick up! Continue reading »
-- **15:58 · Kodda (lore)** (es, Creador de contenido): [POR QUE HAY una ZONA que Tiene un LOGO de la Horda?](https://www.youtube.com/watch?v=Pg1orF3jr1s) — Si sobrevuelas Azshara, la costa dibuja el emblema de la Horda, con sus puntas y una isla en el centro que antes no estaba. ¿Quién cambia la forma de una costa para que se vea desde el cielo, y qué había debajo? World of Warcraft, capa a capa. De la reina Azshara y Zin-Azshari a la academia de…
-- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTA RECOMPENSA EXCLUSIVA SE ESCONDE EN HYJAL DE WOW FOREVER](https://www.youtube.com/shorts/R2VFQoIJ1c4) — Conoce la mascota "Gatito corrupto" que se esconde en Hyjal y cómo puede conseguir con tu personaje en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
