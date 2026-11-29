@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 29-11-2026 18:41 (hora de España)
+# Radar de WoW Forever · actualizado el 30-11-2026 00:59 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -96,13 +96,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **11:36 · AlterTime (web)** (es, Web especializada): [Blizzard corrige un nuevo aprovechamiento de bug relacionado con los arcones de WoW Forever](https://altertime.es/article/blizzard-corrige-un-nuevo-aprovechamiento-de-bug-relacionado-con-los-arcanos-de-wo-w-forever) — ¡No te pierdas lo que estaba sucediendo con estos objetos en WoW Forever!
 - **11:12 · AlterTime (web)** (es, Web especializada): [El parche 12.1.7 de WoW Midnight esconde un modo streamer para ocultar nombres y susurros](https://altertime.es/article/el-parche-12-1-7-de-wo-w-midnight-esconde-un-modo-streamer-para-ocultar-nombres-y-susurros) — ¡No te pierdas esta novedad que llegará próximamente tanto a Forever como Retail!
 - **02:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Uldaman Boss No Longer Drops Loot - Nerf to Gold Farming Strategy](https://www.wowhead.com/news=383955/uldaman-boss-no-longer-drops-loot-nerf-targets-gold-farming-strategy) — The loot from one of the bosses in Uldaman has been completely removed, likely due to an efficient gold farm. Continue reading »
-- **00:06 · Wowhead (noticias de Forever)** (en, Web especializada): [Aidan Moon Announces That World Buffs Dropping on Loading Screen is Bug](https://www.wowhead.com/news=383959/aidan-moon-announces-that-world-buffs-dropping-on-loading-screen-is-bug) — Aidan Moon has responded on X (Twitter) that World Buffs dropping during a loading screen is a bug. Continue reading »
-
-## 22-11-2026
-
-- **22:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Players Can No Longer Peek Inside Lockboxes in WoW: Forever to Fix New Exploit](https://www.wowhead.com/news=383956/players-can-no-longer-peek-inside-lockboxes-due-to-reroll-exploit) — With recent hotfixes, players can no longer peek inside lockboxes in WoW: Forever, likely due to a Lockbox exploit. Continue reading »
-- **20:01 · Wowhead (noticias de Forever)** (en, Web especializada): [World Buffs Removed on Any Loading Screen in WoW: Forever](https://www.wowhead.com/news=383954/world-buffs-removed-on-any-loading-screen-in-wow-forever) — World Buffs are now removed whenever a loading screen triggers, preventing players from using them in dungeons or on the opposite continent. Continue reading »
-- **20:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Weekly Reset with Taliesin and Evitel: Gold in Forever](https://www.wowhead.com/news=383947/the-weekly-reset-with-taliesin-and-evitel-gold-in-forever) — Taliesin and Evitel check out the latest news for both Forever and Retail, as well as the gold farm, chores, and exploit controversy in Forever. Continue reading »
 
 ## Fuentes que han fallado esta vez
 

@@ -655,41 +655,5 @@
   "fuente": "Wowhead (noticias de Forever)",
   "idioma": "en",
   "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=383959/aidan-moon-announces-that-world-buffs-dropping-on-loading-screen-is-bug",
-  "titulo": "Aidan Moon Announces That World Buffs Dropping on Loading Screen is Bug",
-  "resumen": "Aidan Moon has responded on X (Twitter) that World Buffs dropping during a loading screen is a bug. Continue reading »",
-  "fecha": "2026-11-22T23:06:59+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=383956/players-can-no-longer-peek-inside-lockboxes-due-to-reroll-exploit",
-  "titulo": "Players Can No Longer Peek Inside Lockboxes in WoW: Forever to Fix New Exploit",
-  "resumen": "With recent hotfixes, players can no longer peek inside lockboxes in WoW: Forever, likely due to a Lockbox exploit. Continue reading »",
-  "fecha": "2026-11-22T21:00:03+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=383954/world-buffs-removed-on-any-loading-screen-in-wow-forever",
-  "titulo": "World Buffs Removed on Any Loading Screen in WoW: Forever",
-  "resumen": "World Buffs are now removed whenever a loading screen triggers, preventing players from using them in dungeons or on the opposite continent. Continue reading »",
-  "fecha": "2026-11-22T19:01:53+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=383947/the-weekly-reset-with-taliesin-and-evitel-gold-in-forever",
-  "titulo": "The Weekly Reset with Taliesin and Evitel: Gold in Forever",
-  "resumen": "Taliesin and Evitel check out the latest news for both Forever and Retail, as well as the gold farm, chores, and exploit controversy in Forever. Continue reading »",
-  "fecha": "2026-11-22T19:00:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
  }
 ]
