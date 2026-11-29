@@ -1,7 +1,13 @@
-# Radar de WoW Forever · actualizado el 29-11-2026 09:38 (hora de España)
+# Radar de WoW Forever · actualizado el 29-11-2026 18:41 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 29-11-2026
+
+- **18:00 · Jokerd** (en, Creador de contenido): [Tank Shamans Might Make a Comeback In WoW Forever...](https://www.youtube.com/watch?v=bybkEkPY8Mo) — 💜Twitch https://www.twitch.tv/jokerdtv 💙Twitter https://twitter.com/Jokereed 🧡Instagram https://www.instagram.com/jokerdttv/ 🖤Discord https://discordapp.com/invite/jokerdtv Subscribe for more WoW Classic TBC-WotLK Highlights:…
+- **17:00 · Kodda (lore)** (es, Creador de contenido): [Todos conocen este CASTILLO, pero nadie conoce su verdadero ORIGEN](https://www.youtube.com/watch?v=6Fjyt1CSghU) — Antes de los huargen, de los fantasmas y de Arugal, Colmillo Oscuro tenía otro nombre y otro dueño. Entramos en el castillo más famoso del Bosque de Argénteos como si fuera la primera vez, para ver qué era cuando todavía era una casa de World of Warcraft. El castillo del barón Filargenta era el…
+- **16:46 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE GRATIS UNA MOCHILA GRANDE EN WOW FOREVER](https://www.youtube.com/shorts/InKZKV1qRC8) — Conoce todos los detalles sobre cómo conseguir una de las mochilas grandes de WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime…
 
 ## 28-11-2026
 
@@ -97,11 +103,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **22:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Players Can No Longer Peek Inside Lockboxes in WoW: Forever to Fix New Exploit](https://www.wowhead.com/news=383956/players-can-no-longer-peek-inside-lockboxes-due-to-reroll-exploit) — With recent hotfixes, players can no longer peek inside lockboxes in WoW: Forever, likely due to a Lockbox exploit. Continue reading »
 - **20:01 · Wowhead (noticias de Forever)** (en, Web especializada): [World Buffs Removed on Any Loading Screen in WoW: Forever](https://www.wowhead.com/news=383954/world-buffs-removed-on-any-loading-screen-in-wow-forever) — World Buffs are now removed whenever a loading screen triggers, preventing players from using them in dungeons or on the opposite continent. Continue reading »
 - **20:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Weekly Reset with Taliesin and Evitel: Gold in Forever](https://www.wowhead.com/news=383947/the-weekly-reset-with-taliesin-and-evitel-gold-in-forever) — Taliesin and Evitel check out the latest news for both Forever and Retail, as well as the gold farm, chores, and exploit controversy in Forever. Continue reading »
-- **17:00 · Kodda (lore)** (es, Creador de contenido): [COMO la HORDA fue CAPAZ de CASI CONQUISTAR todos LOS REINOS HUMANOS](https://www.youtube.com/watch?v=oaLeC4EB2sE) — Orgrim llevó a la Horda desde las ruinas de Ventormenta hasta la muralla de la capital de Lordaeron… y allí descubrió que le faltaba medio ejército. La Segunda Guerra de Warcraft, movimiento a movimiento sobre el mapa: ¿en qué punto del camino se perdió? La Segunda Guerra contada como una campaña…
-- **17:00 · AlterTime (web)** (es, Web especializada): [Como conseguir la montura Ravasaurio de Pellejo Venenoso en WoW Forever](https://altertime.es/article/como-conseguir-la-montura-ravasaurio-de-pellejo-venenoso-en-wo-w-forever) — ¡No la dejes pasar!
-- **16:35 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL PELIGRO DE ESTE BUG DE WOW FOREVER QUE NO DEBES HACER](https://www.youtube.com/watch?v=HL6Dx55Ygm4) — Conoce todos los detalles sobre este error que ha aparecido recientemente en World of Warcraft y que repasamos en nuestro vídeo. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Best Way to Level Lockpicking to Max in WoW: Forever](https://www.wowhead.com/news=383884/the-best-way-to-level-lockpicking-to-max-in-wow-forever) — In Classic WoW, Rogues had a go-to method for leveling Lockpicking from 250-300. In Forever, that method has changed - no more BRD runs! Continue reading »
-- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTE ES EL LEMA DE LA MANO DE PLATA EN WOW FOREVER](https://www.youtube.com/shorts/OdIrk-ZBsHs) — Conoce esta curiosidad de World of Warcraft Forever de la mano de AlrerTime para sumergirte aún más en la historia de Azeroth. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
