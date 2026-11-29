@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 29-11-2026 01:29 (hora de España)
+# Radar de WoW Forever · actualizado el 29-11-2026 09:38 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -105,4 +105,4 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 
 ## Fuentes que han fallado esta vez
 
-- Reddit r/wowforever (lo más votado del día): HTTP Error 429: Too Many Requests
+- Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
