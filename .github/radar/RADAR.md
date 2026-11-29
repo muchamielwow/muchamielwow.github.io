@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 28-11-2026 19:50 (hora de España)
+# Radar de WoW Forever · actualizado el 29-11-2026 01:29 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -103,11 +103,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Best Way to Level Lockpicking to Max in WoW: Forever](https://www.wowhead.com/news=383884/the-best-way-to-level-lockpicking-to-max-in-wow-forever) — In Classic WoW, Rogues had a go-to method for leveling Lockpicking from 250-300. In Forever, that method has changed - no more BRD runs! Continue reading »
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTE ES EL LEMA DE LA MANO DE PLATA EN WOW FOREVER](https://www.youtube.com/shorts/OdIrk-ZBsHs) — Conoce esta curiosidad de World of Warcraft Forever de la mano de AlrerTime para sumergirte aún más en la historia de Azeroth. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
-## 21-11-2026
-
-- **21:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL CURIOSO MISTERIO DE LOS PALADINES EN WOW FOREVER](https://www.youtube.com/shorts/UpbAWuqbL2k) — Conoce los detalles sobre este misterio sobre los Paladines en WoW Forever y algunos de sus personajes que podrían estar relacionados. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **20:26 · Wowhead (noticias de Forever)** (en, Web especializada): [Maximum Dungeons Per Hour Reduced in WoW: Forever Hotfix - Solo Gold Farming Nerf?](https://www.wowhead.com/news=383950/maximum-dungeons-per-hour-reduced-in-wow-forever-hotfix-solo-gold-farming-nerf) — Blizzard has reduced the maximum number of dungeons players can run per hour in WoW: Forever. Continue reading »
-
 ## Fuentes que han fallado esta vez
 
-- Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
+- Reddit r/wowforever (lo más votado del día): HTTP Error 429: Too Many Requests
