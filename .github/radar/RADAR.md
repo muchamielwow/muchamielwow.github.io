@@ -1,7 +1,11 @@
-# Radar de WoW Forever · actualizado el 30-11-2026 00:59 (hora de España)
+# Radar de WoW Forever · actualizado el 30-11-2026 08:57 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 30-11-2026
+
+- **01:04 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [PREPÁRATE PARA LA LLEGADA DE LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=BzAbVNO-LXo) — Conoce todos los detalles sobre cómo se desbloquean las banda sde WoW Forever y una pequeña ayuda par alas mazmorras de WoW. ForeverDungeonRoutesHelper - Forever Dungeon Routes: https://www.curseforge.com/wow/addons/foreverdungeonrouteshelper /…
 
 ## 29-11-2026
 
@@ -95,7 +99,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **12:18 · AlterTime (web)** (es, Web especializada): [Cómo conseguir la Piedra de hogar escarlata en WoW Forever](https://altertime.es/article/como-conseugir-la-piedra-de-hogar-escarlata-en-wo-w-forever) — ¡Conoce todos los detalles sobre cómo conseguir este nuevo juguete en WoW Forever!
 - **11:36 · AlterTime (web)** (es, Web especializada): [Blizzard corrige un nuevo aprovechamiento de bug relacionado con los arcones de WoW Forever](https://altertime.es/article/blizzard-corrige-un-nuevo-aprovechamiento-de-bug-relacionado-con-los-arcanos-de-wo-w-forever) — ¡No te pierdas lo que estaba sucediendo con estos objetos en WoW Forever!
 - **11:12 · AlterTime (web)** (es, Web especializada): [El parche 12.1.7 de WoW Midnight esconde un modo streamer para ocultar nombres y susurros](https://altertime.es/article/el-parche-12-1-7-de-wo-w-midnight-esconde-un-modo-streamer-para-ocultar-nombres-y-susurros) — ¡No te pierdas esta novedad que llegará próximamente tanto a Forever como Retail!
-- **02:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Uldaman Boss No Longer Drops Loot - Nerf to Gold Farming Strategy](https://www.wowhead.com/news=383955/uldaman-boss-no-longer-drops-loot-nerf-targets-gold-farming-strategy) — The loot from one of the bosses in Uldaman has been completely removed, likely due to an efficient gold farm. Continue reading »
 
 ## Fuentes que han fallado esta vez
 
