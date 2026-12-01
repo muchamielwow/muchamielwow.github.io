@@ -1,5 +1,32 @@
 [
  {
+  "url": "https://www.youtube.com/watch?v=hku2Vak44Vg",
+  "titulo": "BLIZZARD PREPARA LAS PRUEBAS DEL FUTURO PARCHE DE WOW FOREVER Y EL MODO HARDCORE",
+  "resumen": "Conoce los detalles de última hora que está ocurriendo alrededor de WoW Forever con las novedades que están por llegar. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-11-30T23:18:27+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards",
+  "titulo": "WoW: Forever Nominated for Players' Voice Award for The Game Awards",
+  "resumen": "WoW: Forever has found its way to The Game Awards, being a contender for the Players' Voice Award, an award fully controlled by fan voters. Continue reading »",
+  "fecha": "2026-11-30T22:51:51+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow",
+  "titulo": "Ion Hazzikostas is Taking Over as Executive Producer of WoW",
+  "resumen": "Holly Longdale has announced that she is taking on a new role at Blizzard and Ion Hazzikostas will be the new Executive Producer of WoW. Continue reading »",
+  "fecha": "2026-11-30T21:18:18+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever",
   "titulo": "Bugged Reagent Economy Legacy Talent Stops Working After Death in WoW: Forever",
   "resumen": "The Reagent Economy Legacy talent is still bugged in WoW: Forever and deactivates on death. Continue reading »",
@@ -529,59 +556,5 @@
   "fuente": "AlterTime WoW Forever (YouTube)",
   "idioma": "es",
   "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=383972/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026",
-  "titulo": "Class and Profession Bug Fixes - WoW: Forever Hotfixes for November 23, 2026",
-  "resumen": "Blizzard has announced hotfixes for today, which includes more class and profession bug fixes! Continue reading »",
-  "fecha": "2026-11-24T02:10:52+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15",
-  "titulo": "WoW: Forever Hotfixes - November 23, 2026",
-  "resumen": "November 23, 2026 Classes Druid The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds. Priest Mind Vision should no longer proc effects. Shadow Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increas…",
-  "fecha": "2026-11-24T02:06:52.713000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/15",
-  "titulo": "WoW: Forever Hotfixes - November 25, 2026",
-  "resumen": "November 23, 2026 Classes Druid The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds. Priest Mind Vision should no longer proc effects. Shadow Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increas…",
-  "fecha": "2026-11-24T02:06:52.713000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://altertime.es/article/las-miticas-de-midnight-pierden-mas-de-la-mitad-de-sus-partidas-en-dos-semanas-que-papel-juega-wo-w-forever",
-  "titulo": "Las Míticas+ de Midnight pierden más de la mitad de sus partidas en dos semanas. ¿Qué papel juega WoW Forever?",
-  "resumen": "¡No te pierdas todos los datos que ha sacado recientemente Raider IO!",
-  "fecha": "2026-11-24T01:58:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=383969/players-reporting-that-sunder-armor-effects-dont-work-in-wow-forever-dungeons",
-  "titulo": "Players Reporting that Sunder Armor Effects Don't Work in WoW: Forever Dungeons",
-  "resumen": "According to the Classic WoW community Github, Sunder Armor effects don't work in WoW: Forever dungeons. Continue reading »",
-  "fecha": "2026-11-23T23:00:58+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=383968/uldaman-boss-drops-loot-again-but-item-vendor-price-nerfed",
-  "titulo": "Uldaman Boss Drops Loot Again But Item Vendor Price Nerfed",
-  "resumen": "The Obsidian Golem boss in Uldaman drops loot again, but the vendor cost of the items has been nerfed. Continue reading »",
-  "fecha": "2026-11-23T21:20:40+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
  }
 ]

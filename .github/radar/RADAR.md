@@ -1,10 +1,16 @@
-# Radar de WoW Forever · actualizado el 30-11-2026 22:15 (hora de España)
+# Radar de WoW Forever · actualizado el 01-12-2026 11:43 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
+## 01-12-2026
+
+- **00:18 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD PREPARA LAS PRUEBAS DEL FUTURO PARCHE DE WOW FOREVER Y EL MODO HARDCORE](https://www.youtube.com/watch?v=hku2Vak44Vg) — Conoce los detalles de última hora que está ocurriendo alrededor de WoW Forever con las novedades que están por llegar. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
+
 ## 30-11-2026
 
+- **23:51 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: Forever Nominated for Players' Voice Award for The Game Awards](https://www.wowhead.com/news=384025/wow-forever-nominated-for-players-voice-award-for-the-game-awards) — WoW: Forever has found its way to The Game Awards, being a contender for the Players' Voice Award, an award fully controlled by fan voters. Continue reading »
+- **22:18 · Wowhead (noticias de Forever)** (en, Web especializada): [Ion Hazzikostas is Taking Over as Executive Producer of WoW](https://www.wowhead.com/news=384026/ion-hazzikostas-is-taking-over-as-executive-producer-of-wow) — Holly Longdale has announced that she is taking on a new role at Blizzard and Ion Hazzikostas will be the new Executive Producer of WoW. Continue reading »
 - **21:07 · Wowhead (noticias de Forever)** (en, Web especializada): [Bugged Reagent Economy Legacy Talent Stops Working After Death in WoW: Forever](https://www.wowhead.com/news=384014/bugged-reagent-economy-legacy-talent-stops-working-after-death-in-wow-forever) — The Reagent Economy Legacy talent is still bugged in WoW: Forever and deactivates on death. Continue reading »
 - **19:18 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: Forever PTR Added to Battle.Net Launcher](https://www.wowhead.com/news=384019/wow-forever-ptr-added-to-battle-net-launcher) — The WoW: Forever PTR has now been added to the Battle.net Catalog, indicating that a preview of the next content update may be coming soon! Continue reading »
 - **17:00 · Kodda (lore)** (es, Creador de contenido): [Qué son REALMENTE los Calderos de la Plaga y para qué sirven?](https://www.youtube.com/watch?v=gjX2FI-BTA0) — Durante años envenenaron las granjas de Lordaeron y nadie consiguió apagar ni una. Así que el Alba Argenta probó algo más raro: cambiar lo que cocinaban. La historia completa de las calderas de la Plaga de World of Warcraft. Desde los artefactos portátiles de Ner'zhul que trajo Kel'Thuzad y la…
@@ -82,15 +88,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [All Tier 3 Blueprint Sources for Crafting in WoW: Forever](https://www.wowhead.com/news=383961/all-tier-3-blueprint-sources-for-crafting-in-wow-forever) — Tier 3 workstations are necessary for high-level crafting, so take a look at where to find all the blueprints you'll need in WoW: Forever. Continue reading »
 - **13:00 · AlterTime (web)** (es, Web especializada): [Cómo conseguir la daga que te permite usar sigilo en WoW Forever sin ser pícaro](https://altertime.es/article/como-conseguir-la-daga-que-te-permite-usar-sigilo-en-wo-w-forever-sin-ser-picaro) — ¡Conoce todos los detalles de un arma que ha sufrido cambios de Classic a Forever!
 - **12:35 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [PONTE EN SIGILO EN WOW FOREVER SIN NECESIDAD DE SER PÍCARO](https://www.youtube.com/shorts/TI0RDAcfJIs) — Conoce todos los detalles sobre una nueva daga que se puede conseugir en WoW Forever con nuestros personajes para ir en sigilo con clases que realmente no tienen esa habilidad. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…
-- **03:10 · Wowhead (noticias de Forever)** (en, Web especializada): [Class and Profession Bug Fixes - WoW: Forever Hotfixes for November 23, 2026](https://www.wowhead.com/news=383972/class-and-profession-bug-fixes-wow-forever-hotfixes-for-november-23-2026) — Blizzard has announced hotfixes for today, which includes more class and profession bug fixes! Continue reading »
-- **03:06 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - November 23, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-23-2026/2403040/15) — November 23, 2026 Classes Druid The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds. Priest Mind Vision should no longer proc effects. Shadow Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increas…
-- **03:06 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - November 25, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-25-2026/2403040/15) — November 23, 2026 Classes Druid The 4-piece Feralheart set for Druids now correctly grants 4 Energy regeneration every 1 second for 5 seconds. Priest Mind Vision should no longer proc effects. Shadow Fixed an issue where Dark Inspiration was not granting the correct amount of %Spirit increas…
-- **02:58 · AlterTime (web)** (es, Web especializada): [Las Míticas+ de Midnight pierden más de la mitad de sus partidas en dos semanas. ¿Qué papel juega WoW Forever?](https://altertime.es/article/las-miticas-de-midnight-pierden-mas-de-la-mitad-de-sus-partidas-en-dos-semanas-que-papel-juega-wo-w-forever) — ¡No te pierdas todos los datos que ha sacado recientemente Raider IO!
-- **00:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Players Reporting that Sunder Armor Effects Don't Work in WoW: Forever Dungeons](https://www.wowhead.com/news=383969/players-reporting-that-sunder-armor-effects-dont-work-in-wow-forever-dungeons) — According to the Classic WoW community Github, Sunder Armor effects don't work in WoW: Forever dungeons. Continue reading »
-
-## 23-11-2026
-
-- **22:20 · Wowhead (noticias de Forever)** (en, Web especializada): [Uldaman Boss Drops Loot Again But Item Vendor Price Nerfed](https://www.wowhead.com/news=383968/uldaman-boss-drops-loot-again-but-item-vendor-price-nerfed) — The Obsidian Golem boss in Uldaman drops loot again, but the vendor cost of the items has been nerfed. Continue reading »
 
 ## Fuentes que han fallado esta vez
 
