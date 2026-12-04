@@ -1,5 +1,167 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier",
+  "titulo": "Tier Set Bonuses Updated for WoW: Forever's First Raid Tier",
+  "resumen": "The bonuses for the upcoming WoW: Forever tier sets have been updated on live servers! Continue reading »",
+  "fecha": "2026-12-04T01:17:27+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd",
+  "titulo": "Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd",
+  "resumen": "Blizzard has posted WoW: Forever hotfixes for today, which includes a fix for Retribution Paladin's Eye for an Eye talent and the Stratholme gate not opening. Continue reading »",
+  "fecha": "2026-12-04T00:10:01+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
+  "titulo": "WoW: Forever Hotfixes - December 3, 2026",
+  "resumen": "December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them. Fixed an issue where Eye for an Eye was dealin…",
+  "fecha": "2026-12-04T00:06:30.650000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=ZLS-t-rBCS0",
+  "titulo": "BLIZZARD ANUNCIA UNA NUEVA BANDA PIRATA PARA WOW FOREVER",
+  "resumen": "Conoce todos los detalles sobre lo que conversado Blizzard en un nuevo podcast sobre WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-03T22:42:40+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384088/dire-maul-tribute-buffs-no-longer-persist-through-death",
+  "titulo": "Dire Maul Tribute Buffs No Longer Persist Through Death",
+  "resumen": "With the latest hotfixes, Dire Maul Tribute buffs no longer persist through death. Continue reading »",
+  "fecha": "2026-12-03T21:34:53+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384076/blizzard-clarifies-onyixia-encounter-in-latest-wow-forever-podcast",
+  "titulo": "Blizzard Clarifies Onyxia Encounter in Latest WoW: Forever Podcast",
+  "resumen": "In the latest WoW: Forever Podcast, developers have clarified that Onyxia will NOT be a 1:1 of its original encounter in 2004 in WoW: Forever! Continue reading »",
+  "fecha": "2026-12-03T20:47:19+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384084/weekly-lockouts-confirmed-for-wow-forever-raids",
+  "titulo": "Weekly Lockouts Confirmed for WoW: Forever Raids",
+  "resumen": "Blizzard has confirmed that WoW: Forever raids will have a Weekly Lockout! Continue reading »",
+  "fecha": "2026-12-03T20:02:58+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911/1",
+  "titulo": "World of Warcraft: Forever Raids Go Live December 9",
+  "resumen": "[World of Warcraft: Forever Raids Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how many players you’ll need, and how to earn the Drakefire Amulet required to…",
+  "fecha": "2026-12-03T20:00:25.286000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384072/wow-forevers-first-legendary-weapon-confirmed-to-be-healer-staff",
+  "titulo": "WoW: Forever's First Legendary Weapon Confirmed to Be Healer Staff",
+  "resumen": "Blizzard has confirmed that WoW: Forever's first legendary is a healer staff! Continue reading »",
+  "fecha": "2026-12-03T19:30:16+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384074/new-pirate-themed-10-player-raid-teased-in-forever-podcast",
+  "titulo": "New Pirate-Themed 10-Player Raid Teased in Forever Podcast",
+  "resumen": "In the latest WoW: Forever Podcast, developers have teased a new 10 Player Pirate-themed raid coming in the future! Continue reading »",
+  "fecha": "2026-12-03T18:55:41+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384066/blizzard-confirms-reputation-locked-bosses-in-new-wow-forever-raid",
+  "titulo": "Blizzard Confirms Reputation Locked Bosses in New WoW: Forever Raid",
+  "resumen": "Lead Encounter Designer Michael Nuthals has confirmed that it will probably take more than a week to unlock the door to the final raid bosses in the Barrow Deeps raid. Continue reading »",
+  "fecha": "2026-12-03T18:02:31+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758/1",
+  "titulo": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
+  "resumen": "[Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast]",
+  "fecha": "2026-12-03T18:02:05.737000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/tSFdeOkjZrg",
+  "titulo": "The Barrow Deeps & Hyjal Summit have some familiar faces for Raiders to discover 👁️",
+  "resumen": "See what’s coming in the latest episode of the WoW: Forever Podcast, live on our channel!",
+  "fecha": "2026-12-03T17:38:51+00:00",
+  "fuente": "World of Warcraft (YouTube oficial)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=dHjbjHEVsCQ",
+  "titulo": "Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast",
+  "resumen": "Join Host ‪@countdowntoclassic, Senior Game Designers Jay Hartman & Rowan Ryder, Lead Encounter Designer Michael Nuthals, and special guest Joardee for a conversation diving into WoW: Forever’s Raid design, Bosses, Legendaries, and more! And on December 9, you can start your Raiding journey,…",
+  "fecha": "2026-12-03T17:22:51+00:00",
+  "fuente": "World of Warcraft (YouTube oficial)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384064/wow-forever-podcast-episode-9-get-ready-for-raiding",
+  "titulo": "WoW: Forever Podcast Episode 9: Get Ready for Raiding",
+  "resumen": "The latest episode of the WoW: Forever podcast has been released, covering everything about raids! Continue reading »",
+  "fecha": "2026-12-03T17:06:00+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=oxwwBABNNfI",
+  "titulo": "La guerra que obligó a la Alianza a destruir su propio camino a casa",
+  "resumen": "Un ejército cruzó el Portal Oscuro para acabar con la Horda en su propio mundo… y terminó volándolo desde dentro, con sus cinco jefes atrapados al otro lado. La guerra de Más allá del Portal Oscuro en World of Warcraft, movimiento a movimiento sobre el mapa. Ner'zhul, Teron y los caballeros de la…",
+  "fecha": "2026-12-03T15:30:21+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384055/break-into-alcaz-prison-new-dungeon-in-wow-forever",
+  "titulo": "Break Into Alcaz Prison: New Dungeon in WoW: Forever",
+  "resumen": "Alcaz Prison is a new dungeon that challenges players in the Level 48-53 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »",
+  "fecha": "2026-12-03T15:00:00+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/Ycy8m4Mcvr0",
+  "titulo": "EL TRUCO PARA INVOCAR ESTE BOSS DE WOW FOREVER",
+  "resumen": "Conoce todos los detalles sobre cómo realizar de forma rápida de invocar uno de los encuentros de Templo Sumergido. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-03T12:44:59+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.youtube.com/watch?v=WL8sCkE45HM",
   "titulo": "Qué HABIA ANTES en el Monasterio Escarlata?",
   "resumen": "Un monasterio levantado para guardar libros y formar paladines acabó escondiendo, detrás de su propio altar, al hombre que lo había visto todo. La historia del Monasterio Escarlata de World of Warcraft, desde antes de vestirse de rojo hasta quién ha vuelto a cruzar sus puertas. 🎮 Este vídeo está…",
@@ -319,69 +481,6 @@
   "titulo": "EL TROLLEO MÁS GRANDE REALIZADO EN WOW FOREVER",
   "resumen": "Conoce todos los detalles sobre un trolleo realizado por la comunidad en una de las ciudades neutrales de World of Warcraft. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
   "fecha": "2026-11-27T13:38:53+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.youtube.com/watch?v=CViR59HTECA",
-  "titulo": "LOS CAZADORES Y LA ALIANZA GANAN EN LOS PERSONAJES CREADOS EN WOW FOREVER",
-  "resumen": "Conoce todos datos sobre WoW Forever que han sido publicados recientemente y que nos hace un balance de lo que podemos ver actualmente en el juego. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…",
-  "fecha": "2026-11-26T22:35:26+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.youtube.com/watch?v=8tvBMRTOs1Y",
-  "titulo": "Onyxia's Lair Attunement Guide for WoW Forever (Alliance & Horde)",
-  "resumen": "EXITLAG BLACK FRIDAY | https://exitl.ag/MRGMwow - SUB NOW & Get +90 DAYS FREE* Reduce Lag, Disconnects, and High Ping Smooth gameplay in +4000 PC and Mobile games Always play on the fastest and most stable routes SUB NOW at 50% OFF* and test it risk-free for 7 DAYS*. Check terms. Twitter…",
-  "fecha": "2026-11-26T17:56:24+00:00",
-  "fuente": "MrGM",
-  "idioma": "en",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://altertime.es/article/como-ver-quien-tira-por-necesidad-en-wo-w-forever-con-el-addon-need",
-  "titulo": "Cómo ver quién tira por necesidad en WoW Forever con el addon Need",
-  "resumen": "¡No te pierdas este maravilloso addon que te ayudará en el día a día de Forever!",
-  "fecha": "2026-11-26T16:08:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=6xGUOfdepHQ",
-  "titulo": "Por qué se construyó KARAZHAN?",
-  "resumen": "Una madre levantó una torre para que nadie pudiera controlar a su hijo, sin saber que el enemigo ya vivía dentro de él. Karazhan y la caída de Medivh, el último Guardián de Tirisfal, en World of Warcraft. De la guadaña Ulthalesh y Sataiel al duelo de Aegwynn contra Sargeras en Rasganorte, la torre…",
-  "fecha": "2026-11-26T16:00:15+00:00",
-  "fuente": "Kodda (lore)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.youtube.com/watch?v=z4xEzH8gSW8",
-  "titulo": "Teaching New Players How To Tank In WoW Forever",
-  "resumen": "💜Twitch https://www.twitch.tv/jokerdtv 💙Twitter https://twitter.com/Jokereed 🧡Instagram https://www.instagram.com/jokerdttv/ 🖤Discord https://discordapp.com/invite/jokerdtv Subscribe for more WoW Classic TBC-WotLK Highlights:…",
-  "fecha": "2026-11-26T16:00:04+00:00",
-  "fuente": "Jokerd",
-  "idioma": "en",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://altertime.es/article/como-despejar-el-minimapa-de-wo-w-forever-con-minimap-button-bag-reborn",
-  "titulo": "Cómo despejar el minimapa de WoW Forever con MinimapButtonBag Reborn",
-  "resumen": "¡Conoce todos los detalles sobre este addon para que no te sobrecarga el mini mapa de WoW!",
-  "fecha": "2026-11-26T14:59:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/8LX_aWS5POU",
-  "titulo": "FARMEA ESTE OBJETO PARA CONSEGUIR UNA BUENA SUMA DE ORO EN WOW FOREVER",
-  "resumen": "Acude a Tierras Altas de Arathi para conseguir algunos objetos comerciables que se venden bien en la casa de subastas de WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-11-26T14:52:50+00:00",
   "fuente": "AlterTime WoW Forever (YouTube)",
   "idioma": "es",
   "fiabilidad": "creador"
