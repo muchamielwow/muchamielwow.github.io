@@ -2,6 +2,15 @@
  "fuente": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts",
  "avisos": [
   {
+   "id": 2438880,
+   "titulo": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
+   "url": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880",
+   "autor": "BlizzardEntertainment",
+   "fecha": "2026-12-04T18:00:16.628Z",
+   "resumen": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore…",
+   "foro": "Noticias"
+  },
+  {
    "id": 2437911,
    "titulo": "World of Warcraft: Forever Raids Go Live December 9",
    "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911",
@@ -17,69 +26,6 @@
    "autor": "Kaivax",
    "fecha": "2026-12-03T18:02:05.737Z",
    "resumen": "[Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast]",
-   "foro": "Forever"
-  },
-  {
-   "id": 2429074,
-   "titulo": "Alterac Valley Adjustments - November 25",
-   "url": "https://us.forums.blizzard.com/en/wow/t/alterac-valley-adjustments-november-25/2429074",
-   "autor": "Kaivax",
-   "fecha": "2026-11-25T19:42:28.736Z",
-   "resumen": "We’ve seen that players in Alterac Valley were frequently completing the battleground without capturing the objectives, so we’ve made some adjustments to incentivize a focus on the objectives rather than rushing to kill…",
-   "foro": "Forever"
-  },
-  {
-   "id": 2429017,
-   "titulo": "WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW…",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-celebration-pass-wow-forevers-alaketh-rising-comic-december-trading-post-and-more-in-wow%E2%80%A6/2429017",
-   "autor": "BlizzardEntertainment",
-   "fecha": "2026-11-25T18:40:39.509Z",
-   "resumen": "[WoW Celebration Pass, WoW Forever's \"Al'Aketh Rising\" Comic, December Trading Post, and More in WoW…] Celebrate World of Warcraft: Forever with 365 days of WoW Game Time at a special price. This week also brings the…",
-   "foro": "Noticias"
-  },
-  {
-   "id": 2429007,
-   "titulo": "Balance Druid Adjustments - November 25",
-   "url": "https://us.forums.blizzard.com/en/wow/t/balance-druid-adjustments-november-25/2429007",
-   "autor": "Kaivax",
-   "fecha": "2026-11-25T18:32:04.328Z",
-   "resumen": "With changes that are now live, we’ve adjusted Druid talents to improve the talent flow and experience for players as they’re leveling up Balance. Classes Druid Improved Wrath is now renamed Starlight Wrath. Starlight…",
-   "foro": "Forever"
-  },
-  {
-   "id": 2427978,
-   "titulo": "Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”",
-   "url": "https://us.forums.blizzard.com/en/wow/t/don%E2%80%99t-miss-the-world-of-warcraft-forever-comic-%E2%80%9Calaketh-rising%E2%80%9D/2427978",
-   "autor": "BlizzardEntertainment",
-   "fecha": "2026-11-24T18:03:28.309Z",
-   "resumen": "[Don’t Miss the World of Warcraft: Forever Comic, “Al'Aketh Rising”] Join Constable Aonda of the Skyborne as she travels into a remote settlement in the shadow of a growing threat. To find out why, she plays along, but…",
-   "foro": "Noticias"
-  },
-  {
-   "id": 2423714,
-   "titulo": "WoW: Forever Class Design, Echoes of the Worldcore, and More in WoW Weekly",
-   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-design-echoes-of-the-worldcore-and-more-in-wow-weekly/2423714",
-   "autor": "BlizzardEntertainment",
-   "fecha": "2026-11-20T18:00:10.493Z",
-   "resumen": "[WoW: Forever Class Design, Echoes of the Worldcore, and More in WoW Weekly] From the WoW: Forever Podcast's focus on class design to the December 1 arrival of Midnight: Echoes of the Worldcore, Talebound's macabre…",
-   "foro": "Noticias"
-  },
-  {
-   "id": 2422535,
-   "titulo": "The WoW Forever Podcast: Episode 8 - Catching Up On Classes",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-8-catching-up-on-classes/2422535",
-   "autor": "Kaivax",
-   "fecha": "2026-11-19T17:35:02.043Z",
-   "resumen": "[Catching Up On Classes | Episode 8 - The WoW: Forever Podcast]",
-   "foro": "Forever"
-  },
-  {
-   "id": 2419757,
-   "titulo": "Actions For Blackmaw Hold Abuse - November 17",
-   "url": "https://us.forums.blizzard.com/en/wow/t/actions-for-blackmaw-hold-abuse-november-17/2419757",
-   "autor": "Kaivax",
-   "fecha": "2026-11-17T18:38:11.984Z",
-   "resumen": "As players continue their journey into WoW Forever’s higher-level content, we are closely monitoring the game economy to ensure that gold sources and costs are well balanced. Finding efficient farming spots has always…",
    "foro": "Forever"
   }
  ]
