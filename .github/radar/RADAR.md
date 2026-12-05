@@ -1,7 +1,15 @@
-# Radar de WoW Forever · actualizado el 05-12-2026 00:49 (hora de España)
+# Radar de WoW Forever · actualizado el 05-12-2026 08:29 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 05-12-2026
+
+- **03:16 · Wowhead (noticias de Forever)** (en, Web especializada): [Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th](https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december) — Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »
+- **03:13 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 4, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/19) — December 4, 2026 Classes Hunter Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix. Damage on all ra…
+- **03:07 · Wowhead (noticias de Forever)** (en, Web especializada): [Blizzard Fixed Game Time Purchasing Issue](https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue) — Blizzard has reported that they have resolved an issue with purchasing game time in WoW: Forever. Continue reading »
+- **03:01 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Subscription Purchase Issue - December 4](https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1) — A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account. We have resolved the issue and have seen that playe…
+- **00:57 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [GRANDES CAMBIOS A LAS CLASES ANTES DE QUE LLEGUEN LAS BANDAS A WOW FOREVER](https://www.youtube.com/watch?v=AjkdhmDtX0w) — Concoe los cambios a las clases anunciadas recientemente por Blizzard para WoW Forever. https://altertime.es/article/cambios-a-clases-para-los-dias-4-y-7-de-diciembre-en-wo-w-forever Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD…
 
 ## 04-12-2026
 
@@ -20,6 +28,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **02:17 · Wowhead (noticias de Forever)** (en, Web especializada): [Tier Set Bonuses Updated for WoW: Forever's First Raid Tier](https://www.wowhead.com/news=384092/tier-set-bonuses-updated-for-wow-forevers-first-raid-tier) — The bonuses for the upcoming WoW: Forever tier sets have been updated on live servers! Continue reading »
 - **01:10 · Wowhead (noticias de Forever)** (en, Web especializada): [Eye for an Eye Talent Fix - WoW: Forever Hotfixes for December 3rd](https://www.wowhead.com/news=384091/eye-for-an-eye-talent-fix-wow-forever-hotfixes-for-december-3rd) — Blizzard has posted WoW: Forever hotfixes for today, which includes a fix for Retribution Paladin's Eye for an Eye talent and the Stratholme gate not opening. Continue reading »
 - **01:06 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 3, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18) — December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them. Fixed an issue where Eye for an Eye was dealin…
+- **01:06 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 4, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/18) — December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them. Fixed an issue where Eye for an Eye was dealin…
 
 ## 03-12-2026
 

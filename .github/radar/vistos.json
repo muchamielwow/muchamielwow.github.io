@@ -1,5 +1,50 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december",
+  "titulo": "Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th",
+  "resumen": "Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »",
+  "fecha": "2026-12-05T02:16:01+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/19",
+  "titulo": "WoW: Forever Hotfixes - December 4, 2026",
+  "resumen": "December 4, 2026 Classes Hunter Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix. Damage on all ra…",
+  "fecha": "2026-12-05T02:13:31.925000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384109/blizzard-fixed-game-time-purchasing-issue",
+  "titulo": "Blizzard Fixed Game Time Purchasing Issue",
+  "resumen": "Blizzard has reported that they have resolved an issue with purchasing game time in WoW: Forever. Continue reading »",
+  "fecha": "2026-12-05T02:07:51+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/subscription-purchase-issue-december-4/2439601/1",
+  "titulo": "Subscription Purchase Issue - December 4",
+  "resumen": "A few hours ago, some players encountered an issue while attempting to purchase game time in World of Warcraft: Forever. The issue resulted in a very long delay between the completion of the purchase and the game time being applied to the account. We have resolved the issue and have seen that playe…",
+  "fecha": "2026-12-05T02:01:39.472000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=AjkdhmDtX0w",
+  "titulo": "GRANDES CAMBIOS A LAS CLASES ANTES DE QUE LLEGUEN LAS BANDAS A WOW FOREVER",
+  "resumen": "Concoe los cambios a las clases anunciadas recientemente por Blizzard para WoW Forever. https://altertime.es/article/cambios-a-clases-para-los-dias-4-y-7-de-diciembre-en-wo-w-forever Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD…",
+  "fecha": "2026-12-04T23:57:10+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-%E2%80%93-december-4-7/2438971/537",
   "titulo": "Class Tuning Incoming – December 4, 7",
   "resumen": "Fixed the typo there. One of those changes is to Garrote.",
@@ -128,6 +173,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-3-2026/2403040/18",
   "titulo": "WoW: Forever Hotfixes - December 3, 2026",
+  "resumen": "December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them. Fixed an issue where Eye for an Eye was dealin…",
+  "fecha": "2026-12-04T00:06:30.650000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-4-2026/2403040/18",
+  "titulo": "WoW: Forever Hotfixes - December 4, 2026",
   "resumen": "December 3, 2026 Classes Fixed an issue where Dire Maul Tribute buffs were persisting through death. Paladin Retribution Fixed an issue where Eye for an Eye was dealing damage to the Paladin’s current target, instead of the target that struck them. Fixed an issue where Eye for an Eye was dealin…",
   "fecha": "2026-12-04T00:06:30.650000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
