@@ -1,10 +1,12 @@
-# Radar de WoW Forever · actualizado el 05-12-2026 18:04 (hora de España)
+# Radar de WoW Forever · actualizado el 06-12-2026 00:09 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 05-12-2026
 
+- **21:15 · Kodda (lore)** (es, Creador de contenido): [La MONTAÑA que NUNCA dejó de estar en GUERRA](https://www.youtube.com/watch?v=YEuDMdCZA9I) — Sobre la lava de la Montaña Roca Negra cuelga una roca sujeta con cadenas, y casi nadie se ha preguntado qué hay dentro. Enanos abajo, orcos en medio y dragones arriba: así acabaron tres pueblos enemigos viviendo en el mismo volcán de World of Warcraft. De las Profundidades de Roca Negra a la…
+- **18:33 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL DRAMA CON LA POBLACIÓN DE WOW FOREVER HA COMENZADO](https://www.youtube.com/watch?v=Sn2a4oUo4Uc) — Repasamos el drama que está sacudiendo ahora mismo la comunidad de World of Warcraft Forever y damos un poco de contexto. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **18:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Discover the Shapers' Terrace: New Dungeon in WoW: Forever](https://www.wowhead.com/news=384058/discover-the-shapers-terrace-new-dungeon-in-wow-forever) — The Shapers' Terrace is a new dungeon that challenges players in the Level 57-60 bracket in WoW: Forever - take a look at the quests and rewards you'll find inside! Continue reading »
 - **14:28 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LAS CAPAS DE WOW FOREVER HACEN SU MAGIA](https://www.youtube.com/shorts/RFuVih_UUoA) — Conoce uno de los curiosos sucesos que le ha pasado a un jugador recientemente en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **03:16 · Wowhead (noticias de Forever)** (en, Web especializada): [Hunter Nerfs and Blackmaw Hold Purge Change - WoW: Forever Hotfixes for December 4th](https://www.wowhead.com/news=384110/hunter-nerfs-and-blackmaw-hold-purge-change-wow-forever-hotfixes-for-december) — Blizzard has posted hotfixes for today, which includes the Hunter nerfs from earlier and a small change to Blackmaw Hold. Continue reading »
