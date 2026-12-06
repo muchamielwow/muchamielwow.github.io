@@ -1,10 +1,11 @@
-# Radar de WoW Forever · actualizado el 06-12-2026 17:59 (hora de España)
+# Radar de WoW Forever · actualizado el 07-12-2026 00:15 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 06-12-2026
 
+- **23:04 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [MERECE LA PENA PAGAR UN AÑO DE WOW FOREVER?](https://www.youtube.com/watch?v=2UpxLYmkqEA) — Conoce todos los detalles para conseguir un año de tiempo de juego gratis en WoW Forever. Tienes hasta el 31 de diciembre. Sorteo anterior: https://youtu.be/hB_uJ90Jsyw Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego…
 - **17:00 · Kodda (lore)** (es, Creador de contenido): [La SACERDOTISA que podía VENCER a la MUERTE](https://www.youtube.com/watch?v=lyFqBaHko1c) — Casi todo el que cae en Warcraft se queda en el suelo. Ella no: devolvía la vida a los suyos y volvía después de cada derrota. La historia de Sally Whitemane, la alta inquisidora Melenablanca de World of Warcraft, desde los juegos de una niña en Costasur hasta la Capilla de la Esperanza de la Luz.…
 - **14:06 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL JUGADOR CON PEOR SUERTE DE WOW FOREVER](https://www.youtube.com/shorts/eNfYhFIOFY8) — Conoce la historia de un jugador de WoW Forever y lo que le sucedió con un BOE que le salió en el mundo. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
@@ -90,10 +91,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **16:43 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTOS JUGADORES CONSIGUEN MÁS DE CIEN OROS A LA HORA EN WOW FOREVER](https://www.youtube.com/shorts/0C8QCrMbzUU) — Conoce todos los detalles sobre un nuevo farmeo que ha aparecido en una de las mazmorras de WoW Forever para conseguir oro. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays](https://www.wowhead.com/news=383263/black-friday-sale-goodies-review-of-gear-store-merch-for-the-holidays) — Looking to do some early holiday shopping? Black Friday and Cyber Monday are some of the best ways to do it - check out our reviews of some popular Blizzard Gear Store goodies! Continue reading »
 - **01:04 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [PREPÁRATE PARA LA LLEGADA DE LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=BzAbVNO-LXo) — Conoce todos los detalles sobre cómo se desbloquean las banda sde WoW Forever y una pequeña ayuda par alas mazmorras de WoW. ForeverDungeonRoutesHelper - Forever Dungeon Routes: https://www.curseforge.com/wow/addons/foreverdungeonrouteshelper /…
-
-## 29-11-2026
-
-- **18:00 · Jokerd** (en, Creador de contenido): [Tank Shamans Might Make a Comeback In WoW Forever...](https://www.youtube.com/watch?v=bybkEkPY8Mo) — 💜Twitch https://www.twitch.tv/jokerdtv 💙Twitter https://twitter.com/Jokereed 🧡Instagram https://www.instagram.com/jokerdttv/ 🖤Discord https://discordapp.com/invite/jokerdtv Subscribe for more WoW Classic TBC-WotLK Highlights:…
 
 ## Fuentes que han fallado esta vez
 
