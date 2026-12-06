@@ -1,7 +1,12 @@
-# Radar de WoW Forever · actualizado el 06-12-2026 08:16 (hora de España)
+# Radar de WoW Forever · actualizado el 06-12-2026 17:59 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 06-12-2026
+
+- **17:00 · Kodda (lore)** (es, Creador de contenido): [La SACERDOTISA que podía VENCER a la MUERTE](https://www.youtube.com/watch?v=lyFqBaHko1c) — Casi todo el que cae en Warcraft se queda en el suelo. Ella no: devolvía la vida a los suyos y volvía después de cada derrota. La historia de Sally Whitemane, la alta inquisidora Melenablanca de World of Warcraft, desde los juegos de una niña en Costasur hasta la Capilla de la Esperanza de la Luz.…
+- **14:06 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL JUGADOR CON PEOR SUERTE DE WOW FOREVER](https://www.youtube.com/shorts/eNfYhFIOFY8) — Conoce la historia de un jugador de WoW Forever y lo que le sucedió con un BOE que le salió en el mundo. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 05-12-2026
 
@@ -89,8 +94,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 ## 29-11-2026
 
 - **18:00 · Jokerd** (en, Creador de contenido): [Tank Shamans Might Make a Comeback In WoW Forever...](https://www.youtube.com/watch?v=bybkEkPY8Mo) — 💜Twitch https://www.twitch.tv/jokerdtv 💙Twitter https://twitter.com/Jokereed 🧡Instagram https://www.instagram.com/jokerdttv/ 🖤Discord https://discordapp.com/invite/jokerdtv Subscribe for more WoW Classic TBC-WotLK Highlights:…
-- **17:00 · Kodda (lore)** (es, Creador de contenido): [Todos conocen este CASTILLO, pero nadie conoce su verdadero ORIGEN](https://www.youtube.com/watch?v=6Fjyt1CSghU) — Antes de los huargen, de los fantasmas y de Arugal, Colmillo Oscuro tenía otro nombre y otro dueño. Entramos en el castillo más famoso del Bosque de Argénteos como si fuera la primera vez, para ver qué era cuando todavía era una casa de World of Warcraft. El castillo del barón Filargenta era el…
-- **16:46 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE GRATIS UNA MOCHILA GRANDE EN WOW FOREVER](https://www.youtube.com/shorts/InKZKV1qRC8) — Conoce todos los detalles sobre cómo conseguir una de las mochilas grandes de WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime…
 
 ## Fuentes que han fallado esta vez
 
