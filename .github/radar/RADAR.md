@@ -1,7 +1,11 @@
-# Radar de WoW Forever · actualizado el 07-12-2026 00:15 (hora de España)
+# Radar de WoW Forever · actualizado el 07-12-2026 08:51 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 07-12-2026
+
+- **01:06 · Wowhead (noticias de Forever)** (en, Web especializada): [Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video](https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on) — According to a video on Dave on Dev's YouTube channel, you can still activate some old, removed talents using a macro in WoW: Forever. Continue reading »
 
 ## 06-12-2026
 
@@ -90,7 +94,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **17:00 · Kodda (lore)** (es, Creador de contenido): [Qué son REALMENTE los Calderos de la Plaga y para qué sirven?](https://www.youtube.com/watch?v=gjX2FI-BTA0) — Durante años envenenaron las granjas de Lordaeron y nadie consiguió apagar ni una. Así que el Alba Argenta probó algo más raro: cambiar lo que cocinaban. La historia completa de las calderas de la Plaga de World of Warcraft. Desde los artefactos portátiles de Ner'zhul que trajo Kel'Thuzad y la…
 - **16:43 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTOS JUGADORES CONSIGUEN MÁS DE CIEN OROS A LA HORA EN WOW FOREVER](https://www.youtube.com/shorts/0C8QCrMbzUU) — Conoce todos los detalles sobre un nuevo farmeo que ha aparecido en una de las mazmorras de WoW Forever para conseguir oro. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Black Friday Sale Goodies: Review of Gear Store Merch for the Holidays](https://www.wowhead.com/news=383263/black-friday-sale-goodies-review-of-gear-store-merch-for-the-holidays) — Looking to do some early holiday shopping? Black Friday and Cyber Monday are some of the best ways to do it - check out our reviews of some popular Blizzard Gear Store goodies! Continue reading »
-- **01:04 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [PREPÁRATE PARA LA LLEGADA DE LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=BzAbVNO-LXo) — Conoce todos los detalles sobre cómo se desbloquean las banda sde WoW Forever y una pequeña ayuda par alas mazmorras de WoW. ForeverDungeonRoutesHelper - Forever Dungeon Routes: https://www.curseforge.com/wow/addons/foreverdungeonrouteshelper /…
 
 ## Fuentes que han fallado esta vez
 
