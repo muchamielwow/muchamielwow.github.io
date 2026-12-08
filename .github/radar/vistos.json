@@ -1,5 +1,86 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384145/blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot",
+  "titulo": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
+  "resumen": "In Blizzard's new dungeon dynamics video, they discuss the \"Honor System\" of loot and define when to Need on an item and when to Greed on an item in WoW: Forever. Continue reading »",
+  "fecha": "2026-12-08T19:34:26+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/xvit2frXFFA",
+  "titulo": "Dungeon Dynamics",
+  "resumen": "Gear, loot, bosses, quests…friendship? Watch our full WoW: Forever dungeon running guide on our channel!",
+  "fecha": "2026-12-08T19:12:37+00:00",
+  "fuente": "World of Warcraft (YouTube oficial)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=pgyvNJhMLNw",
+  "titulo": "Dungeon Dynamics | World of Warcraft: Forever",
+  "resumen": "Party up and fight through the depths to earn powerful items…welcome to dungeon crawling in WoW: Forever! On your journeys through Azeroth, these instanced adventures will pit you against packs of enemies, bosses, and surprises lurking in the dark. Learn more at:…",
+  "fecha": "2026-12-08T19:10:15+00:00",
+  "fuente": "World of Warcraft (YouTube oficial)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384144/claim-new-in-game-rewards-by-viewing-account-stats-on-timewalking-battle-net",
+  "titulo": "Claim New In-Game Rewards by Viewing Account Stats on Timewalking Battle.net Site",
+  "resumen": "View your Battle.net account stats for all Blizzard games on the updated Timewalking site and claim in-game rewards. Continue reading »",
+  "fecha": "2026-12-08T19:04:36+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384140/complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest",
+  "titulo": "Complete All 3 Blackrock Dungeons for New Weekly Gold Quest",
+  "resumen": "This week's weekly quest requires players to complete the three Blackrock dungeons for a chance at 100 gold! Continue reading »",
+  "fecha": "2026-12-08T16:45:01+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384139/wow-forever-maintenance-extended-december-8th",
+  "titulo": "WoW: Forever Maintenance Extended - December 8th",
+  "resumen": "Blizzard has extended NA maintenance for WoW: Forever on December 8th, 2026. Continue reading »",
+  "fecha": "2026-12-08T16:04:15+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=tw1m4cSl_lM",
+  "titulo": "La prisión más PELIGROSA de Ventormenta",
+  "resumen": "Una cárcel bajo los canales de Ventormenta que ha vivido dos motines. Los presos echaron a los guardias y se quedaron con la prisión. ¿Cómo se le quita una cárcel entera a sus guardias desde dentro? La historia de las Mazmorras de World of Warcraft, de Classic a Cataclysm. La Hermandad Defias y el…",
+  "fecha": "2026-12-08T16:00:01+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
+  "titulo": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
+  "resumen": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid. Continue reading »",
+  "fecha": "2026-12-08T16:00:00+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/uSdluTYOy-M",
+  "titulo": "EL TRUCO PARA INVOCAR MÁS RÁPIDO A ESTE JEFE DE WOW FOREVER",
+  "resumen": "Conoce todos los destalles sobre cómo conseguir invocar más rápido a unos de los jefes de Cumbre de Roca Negra superior. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-08T13:50:01+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
   "titulo": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
   "resumen": "Blizzard has revealed new World of Warcraft stats for all three versions of the game! Continue reading »",
@@ -601,50 +682,5 @@
   "fuente": "Blizzard (mensajes del equipo)",
   "idioma": "en",
   "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.wowhead.com/news=384036/no-onyxia-changes-and-possible-rep-locked-bosses-blizzard-releases-raid-teaser",
-  "titulo": "No Onyxia Changes and Possible Rep-Locked Bosses: Blizzard Releases Raid Teaser for WoW: Forever",
-  "resumen": "In a new Blizzard video, Blizzard provides an overview of WoW: Forever's first raids, which includes no Onyxia changes and possible rep-locked bosses. Continue reading »",
-  "fecha": "2026-12-01T18:20:52+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=SiSLScfbQmQ",
-  "titulo": "Forever’s First Raids | World of Warcraft: Forever",
-  "resumen": "On December 9, level 60 players in WoW: Forever can put their preparation, teamwork, and mastery of their classes to the test in three raids: Barrow Deeps, Hyjal Summit, and Onyxia’s Lair. Across these 10, 20, and 40-player encounters, you’ll face meaningful challenges with rewards to match. Learn…",
-  "fecha": "2026-12-01T18:00:37+00:00",
-  "fuente": "World of Warcraft (YouTube oficial)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.wowhead.com/news=384030/same-weekly-max-level-gold-quest-as-last-week-in-wow-forever",
-  "titulo": "Same Weekly Max-Level Gold Quest as Last Week in WoW: Forever",
-  "resumen": "With the weekly reset in WoW: Forever, the new gold weekly quest is now available and it's the same one as last week! Continue reading »",
-  "fecha": "2026-12-01T16:59:18+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384011/all-known-biomes-in-wow-forever-where-to-find-them-how-to-gear-for-them",
-  "titulo": "All Known Biomes in WoW: Forever - Where to Find Them, How to Gear For Them",
-  "resumen": "In WoW: Forever, many items, such as trinkets, have power increases linked to the biome that the player is in. We've documented all known biomes and their items in our newest guide! Continue reading »",
-  "fecha": "2026-12-01T15:00:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/0oAnOCn5UFU",
-  "titulo": "LA MISIÓN QUE RECOMPENSA CON UN COLECCIONABLE EN EL PANTANO DE LAS PENAS",
-  "resumen": "Conoce todos los detalles sobre dónde se encuentra esta misión para que puedas completarlo en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-01T13:14:42+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
  }
 ]
