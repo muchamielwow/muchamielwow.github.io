@@ -1,5 +1,77 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384155/stormshroud-pants-now-available-in-wow-forever",
+  "titulo": "Stormshroud Pants Now Available in WoW: Forever",
+  "resumen": "After over a month of searching, the pattern for Stormshroud Pants has randomly shown up on the original Classic vendors. Continue reading »",
+  "fecha": "2026-12-09T04:10:38+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384156/massive-crafting-cost-nerfs-in-wow-forever",
+  "titulo": "Massive Crafting Cost Nerfs in WoW: Forever",
+  "resumen": "In the latest hotfixes to live servers, over 150 crafting recipes have had their crafting cost reduced. Continue reading »",
+  "fecha": "2026-12-09T02:53:23+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384153/buffs-to-pet-health-and-changes-to-writs-wow-forever-hotfixes-for-december-8",
+  "titulo": "Buffs to Pet Health and Changes to Writs - WoW: Forever Hotfixes for December 8, 2026",
+  "resumen": "Blizzard has posted hotfixes for today, with buffs to pet health and changes to writs in WoW: Forever. Continue reading »",
+  "fecha": "2026-12-09T01:13:08+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
+  "titulo": "WoW: Forever Hotfixes - December 8, 2026",
+  "resumen": "December 8, 2026 Classes Hunter Fixed an issue where Hunter pets were not gaining the correct amount of hit from their master. Hunter pets were gaining too much hit chance, and now they gain hit chance from the Hunter’s Ranged Hit Chance. Fixed an issue where Summon Hawk’s damage was previously …",
+  "fecha": "2026-12-09T01:09:16.081000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604/16",
+  "titulo": "Darkmoon decks still cant be used?",
+  "resumen": "We’ve double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.",
+  "fecha": "2026-12-09T00:14:23.686000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/N2y5GaOt0m0",
+  "titulo": "Por qué Entrañas está BAJO TIERRA?",
+  "resumen": "",
+  "fecha": "2026-12-08T22:45:32+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over",
+  "titulo": "Purple Campfire Toy Removed from Players - WoW: Forever Launch Celebration Over",
+  "resumen": "With the weekly reset today, say goodbye to the Pouch of Violet Dust toy and purple campfires. Continue reading »",
+  "fecha": "2026-12-08T22:30:41+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=jzC8fpNH3kQ",
+  "titulo": "TODO LO QUE DEBES SABER SOBRE LAS BANDAS EN WOW FOREVER",
+  "resumen": "Conoce todo lo que necesitas saber sobre las bandas de World of Warcraft Forever de la mano de AlterTime. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-08T22:25:10+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.wowhead.com/news=384145/blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot",
   "titulo": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
   "resumen": "In Blizzard's new dungeon dynamics video, they discuss the \"Honor System\" of loot and define when to Need on an item and when to Greed on an item in WoW: Forever. Continue reading »",
@@ -101,6 +173,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
   "titulo": "WoW: Forever Hotfixes - December 7, 2026",
+  "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
+  "fecha": "2026-12-08T01:19:46.047000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/20",
+  "titulo": "WoW: Forever Hotfixes - December 8, 2026",
   "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
   "fecha": "2026-12-08T01:19:46.047000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -281,6 +362,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/19",
   "titulo": "WoW: Forever Hotfixes - December 7, 2026",
+  "resumen": "December 4, 2026 Classes Hunter Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix. Damage on all ra…",
+  "fecha": "2026-12-05T02:13:31.925000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/19",
+  "titulo": "WoW: Forever Hotfixes - December 8, 2026",
   "resumen": "December 4, 2026 Classes Hunter Developers’ notes: We’re reducing the damage done by all Hunter specs. This will also reduce their burst potential in PvP. Strider Kick now shares a cooldown with Aimed Shot and Multi-Shot. The tooltip for these will be updated in a future hotfix. Damage on all ra…",
   "fecha": "2026-12-05T02:13:31.925000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -655,32 +745,5 @@
   "fuente": "MrGM",
   "idioma": "en",
   "fiabilidad": "creador"
- },
- {
-  "url": "https://www.youtube.com/watch?v=o99Meykp4yY",
-  "titulo": "ION HAZZIKOSTAS ES UN PELIGRO PARA WOW FOREVER?",
-  "resumen": "Conoce todos los detalles sobre lo que está siendo el debate sobre la sucesión de Holly Longdale y la llegada de Ion Hazzikostas como máximo responsable de World of Warcraft. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…",
-  "fecha": "2026-12-01T23:21:15+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384039/more-health-from-stamina-and-more-powerful-food-wow-forever-hotfixes-for",
-  "titulo": "More Health from Stamina & More Powerful Food - WoW: Forever Hotfixes for December 1st",
-  "resumen": "Blizzard has buffed the health gained from Stamina, while also increasing creature damage in WoW: Forever. In addition, eating or drinking food now restores 25% more health or mana. Continue reading »",
-  "fecha": "2026-12-01T22:03:48+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-1-2026/2403040/17",
-  "titulo": "WoW: Forever Hotfixes - December 1, 2026",
-  "resumen": "December 1, 2026 Classes Stamina now provides 15 health per point (was 10 health per point) of Stamina above 20 points of Stamina. Health granted by bandages, food, and healing potions (including rejuvenation and discolored potions) increased by 25%. Mana gained from drinks increased by 25%. Deve…",
-  "fecha": "2026-12-01T21:58:48.088000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
  }
 ]
