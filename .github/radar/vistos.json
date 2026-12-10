@@ -1,5 +1,86 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
+  "titulo": "Emergency Realm Maintenance Tonight for WoW: Forever",
+  "resumen": "Blizzard has announced emergency WoW: Forever realm maintenance tonight to fix a critical issue. Continue reading »",
+  "fecha": "2026-12-10T05:45:05+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
+  "titulo": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
+  "resumen": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
+  "fecha": "2026-12-10T03:39:34+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
+  "titulo": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
+  "resumen": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
+  "fecha": "2026-12-10T03:20:45+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
+  "titulo": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
+  "resumen": "Before you start killing bosses in the Barrow Deeps raid, you can farm trash for Friendly reputation to get closer to unlocking the final bosses. Continue reading »",
+  "fecha": "2026-12-10T02:40:50+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384171/tier-token-groupings-in-wow-forever",
+  "titulo": "Tier Token Groupings in WoW: Forever",
+  "resumen": "Find out which classes you're competing against for your tier tokens in WoW: Forever! Continue reading »",
+  "fecha": "2026-12-10T00:25:53+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384169/new-cloth-healing-pants-grant-double-spell-power-at-night-in-wow-forever",
+  "titulo": "New Cloth Healing Pants Grant Double Spell Power at Night in WoW: Forever",
+  "resumen": "One of the new items from the WoW: Forever raids is cloth healing pants that double their spell power at night. Continue reading »",
+  "fecha": "2026-12-10T00:04:00+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
+  "titulo": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
+  "resumen": "All capital cities will now apply World Buffs instead of the low-level questing zones, such as The Barrens. Continue reading »",
+  "fecha": "2026-12-09T22:00:39+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
+  "titulo": "WoW: Forever Hotfixes - December 9, 2026",
+  "resumen": "December 9, 2026 Dungeons Stratholme Premium Grimm Tobacco should now consistently spawn Ezra Grimm. Grand Crusader Dathrohan should now always transform when his health reaches 40%. Items and Spells The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buf…",
+  "fecha": "2026-12-09T21:48:47.393000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/character-gone/2443444/53",
+  "titulo": "Character Gone",
+  "resumen": "WoW: Forever should be back up and running in this region. Please – if you experienced this issue with missing characters, are you now seeing them and able to play them in-game?",
+  "fecha": "2026-12-09T21:04:01.762000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
   "url": "https://www.youtube.com/watch?v=QTlTWR1g9Aw",
   "titulo": "¿Por qué ALTERAC terminó en RUINAS?",
   "resumen": "Un rey humano de la Alianza se reunió de noche con Orgrim Martillo Maldito y le abrió los pasos de sus montañas. Pero lo que acabó borrando el reino de Alterac del mapa de World of Warcraft llegó años después de esa noche. La historia completa del reino de Alterac: el pacto de Aiden Perenolde con…",
@@ -110,6 +191,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/21",
   "titulo": "WoW: Forever Hotfixes - December 8, 2026",
+  "resumen": "December 8, 2026 Classes Hunter Fixed an issue where Hunter pets were not gaining the correct amount of hit from their master. Hunter pets were gaining too much hit chance, and now they gain hit chance from the Hunter’s Ranged Hit Chance. Fixed an issue where Summon Hawk’s damage was previously …",
+  "fecha": "2026-12-09T01:09:16.081000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/21",
+  "titulo": "WoW: Forever Hotfixes - December 9, 2026",
   "resumen": "December 8, 2026 Classes Hunter Fixed an issue where Hunter pets were not gaining the correct amount of hit from their master. Hunter pets were gaining too much hit chance, and now they gain hit chance from the Hunter’s Ranged Hit Chance. Fixed an issue where Summon Hawk’s damage was previously …",
   "fecha": "2026-12-09T01:09:16.081000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -272,6 +362,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/20",
   "titulo": "WoW: Forever Hotfixes - December 8, 2026",
+  "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
+  "fecha": "2026-12-08T01:19:46.047000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/20",
+  "titulo": "WoW: Forever Hotfixes - December 9, 2026",
   "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
   "fecha": "2026-12-08T01:19:46.047000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
