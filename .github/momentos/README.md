@@ -4,6 +4,7 @@ Una lista por directo, la más nueva arriba. La hace sola la tarea «Mejores mom
 
 | Directo | Lista | Momentos |
 |---|---|---|
+| 10-12-2026 23:24 | [2026-12-10-twitch](2026-12-10-twitch.md) | 8 |
 | 07-12-2026 00:33 | [2026-12-07-twitch](2026-12-07-twitch.md) | 3 |
 | 06-12-2026 18:24 | [2026-12-06-twitch](2026-12-06-twitch.md) | 17 |
 | 04-12-2026 19:56 | [2026-12-04-twitch](2026-12-04-twitch.md) | 11 |
