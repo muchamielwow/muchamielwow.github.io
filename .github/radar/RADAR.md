@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 13-12-2026 18:26 (hora de España)
+# Radar de WoW Forever · actualizado el 14-12-2026 08:42 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -146,12 +146,13 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL CURIOSO DETALLE DE ESTA CIENEMÁTICA DE WORLD OF WARCRAFT](https://www.youtube.com/shorts/L-OaMHwMJd4) — Conoce uno de los detalles que oculta una de las cinemáticas de WoW Forever de la mano de AlterTime en castellano. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **13:00 · AlterTime (web)** (es, Web especializada): [Como conseguir el abalorio La rosa del desierto en World of Warcraft Forever](https://altertime.es/article/como-conseguir-el-abalorio-la-rosa-del-desierto-en-world-of-warcraft-forever) — ¡Hazte con el!
 - **10:53 · AlterTime (web)** (es, Web especializada): [Consigue todas las recompensas de la Feria de la Luna Negra en WoW Forever](https://altertime.es/article/consigue-todas-las-recompensas-de-la-feria-de-la-luna-negra-en-wo-w-forever) — ¡No te pierdas ni una!
-- **01:06 · Wowhead (noticias de Forever)** (en, Web especializada): [Removed and Hidden Talents Can Be Activated on WoW: Forever According to Dave on Dev YouTube Video](https://www.wowhead.com/news=384119/removed-and-hidden-talents-can-be-activated-on-wow-forever-according-to-dave-on) — According to a video on Dave on Dev's YouTube channel, you can still activate some old, removed talents using a macro in WoW: Forever. Continue reading »
-
-## 06-12-2026
-
-- **23:04 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [MERECE LA PENA PAGAR UN AÑO DE WOW FOREVER?](https://www.youtube.com/watch?v=2UpxLYmkqEA) — Conoce todos los detalles para conseguir un año de tiempo de juego gratis en WoW Forever. Tienes hasta el 31 de diciembre. Sorteo anterior: https://youtu.be/hB_uJ90Jsyw Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego…
 
 ## Fuentes que han fallado esta vez
 
+- Wowhead (YouTube): HTTP Error 503: Service Unavailable
+- MrGM: HTTP Error 503: Service Unavailable
+- Quissy: HTTP Error 503: Service Unavailable
+- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
+- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
+- Kodda (lore): HTTP Error 503: Service Unavailable
