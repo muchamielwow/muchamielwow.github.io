@@ -1,5 +1,77 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
+  "titulo": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
+  "resumen": "Blizzard has announced that they are buffing PvP gear soon in WoW: Forever. Continue reading »",
+  "fecha": "2026-12-15T03:28:18+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/is-pvp-gear-going-to-be-updated-as-well/2450860/2",
+  "titulo": "Is PvP Gear going to be updated as well?",
+  "resumen": "Yes. We’ve been working on updates to PvP items. The summary of that work is: Adjusting epic PvP armor to be iLvl 68 Adusting epic PvP chests and legs to be iLvl 70 Adjusting Rank 14 (High Warlord / Grand Marshal) weapons to be iLvl 68 Redistributing the stats on Rank 14 weapons toward Stamina On…",
+  "fecha": "2026-12-15T03:21:30.247000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384230/patch-wow-forever-hotfixes-december-14-2026",
+  "titulo": "Raid Fixes - WoW: Forever Hotfixes for December 14, 2026",
+  "resumen": "Blizzard has posted hotfixes for today, which include fixes to raid and raid item buffs! Continue reading »",
+  "fecha": "2026-12-15T01:12:12+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
+  "titulo": "WoW: Forever Hotfixes - December 14, 2026",
+  "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
+  "fecha": "2026-12-15T01:09:30.465000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384221/rallying-cry-of-the-dragonslayer-world-buff-is-fantastic-for-leveling-in-forever",
+  "titulo": "Rallying Cry of the Dragonslayer World Buff is Fantastic for Leveling in Forever",
+  "resumen": "The Rallying Cry of the Dragonslayer World Buff in Forever provides more stats than the Classic version and is especially potent for leveling! Continue reading »",
+  "fecha": "2026-12-15T00:14:32+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/389",
+  "titulo": "WoW Forever Raid Items Update Incoming",
+  "resumen": "This change is now live, and all raid drops that we intended to update have now been updated.",
+  "fecha": "2026-12-14T21:12:01.330000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384226/over-350-items-buffed-from-onyxia-barrow-deeps-hyjal-summit-in-wow-forever",
+  "titulo": "Over 350 Items Buffed from Raids and End-Game in WoW: Forever",
+  "resumen": "Blizzard has buffed over 350 items from the endgame in WoW: Forever. Check out all the changes here! Continue reading »",
+  "fecha": "2026-12-14T21:07:14+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update",
+  "titulo": "[FIXED] Players Unable to Log into WoW: Forever After Patch Update",
+  "resumen": "Players who have updated to a new WoW: Forever patch are unable to log in. Continue reading »",
+  "fecha": "2026-12-14T19:12:06+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.youtube.com/watch?v=6WT4hAmwSJw",
   "titulo": "¿Qué guardan los CENTAUROS bajo Maraudon?",
   "resumen": "Los centauros de Desolace juran por el nombre del padre al que mataron sus propios clanes, y guardan su tumba con la vida. En el fondo de Maraudon, en World of Warcraft, el único sitio verde en kilómetros crece encima de esa tumba. Bajamos a Maraudon por capas: Zaetar, el primogénito de Cenarius, y…",
@@ -146,6 +218,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
   "titulo": "WoW: Forever Hotfixes - December 11, 2026",
+  "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
+  "fecha": "2026-12-12T01:07:21.021000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/24",
+  "titulo": "WoW: Forever Hotfixes - December 14, 2026",
   "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
   "fecha": "2026-12-12T01:07:21.021000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -934,176 +1015,5 @@
   "fuente": "AlterTime WoW Forever (YouTube)",
   "idioma": "es",
   "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384135/blizzard-reveals-new-wow-stats-for-wow-forever-midnight-and-mop-classic",
-  "titulo": "Blizzard Reveals New WoW Stats for WoW: Forever, Midnight and MoP Classic",
-  "resumen": "Blizzard has revealed new World of Warcraft stats for all three versions of the game! Continue reading »",
-  "fecha": "2026-12-08T02:37:10+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384134/off-screen-talents-fixed-class-tuning-now-live-wow-forever-hotfixes-for-december",
-  "titulo": "Off-Screen Talents Fixed, Class Tuning Now Live - WoW: Forever Hotfixes for December 7, 2026",
-  "resumen": "Blizzard has posted hotfixes for today, which includes fixing the off-screen talents bug, setting the class tuning live, spawning more buzzards in Badlands, and more! Continue reading »",
-  "fecha": "2026-12-08T01:23:29+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-7-2026/2403040/20",
-  "titulo": "WoW: Forever Hotfixes - December 7, 2026",
-  "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
-  "fecha": "2026-12-08T01:19:46.047000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-8-2026/2403040/20",
-  "titulo": "WoW: Forever Hotfixes - December 8, 2026",
-  "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
-  "fecha": "2026-12-08T01:19:46.047000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/20",
-  "titulo": "WoW: Forever Hotfixes - December 9, 2026",
-  "resumen": "December 7, 2026 Classes Fixed an issue where some Priest and Hunter talents from the early development of Forever were unintentionally accessible. Talent points spent on these talents have been refunded. Developers’ notes: Over the last couple of weeks, we’ve seen an increasing number of WoW: Fo…",
-  "fecha": "2026-12-08T01:19:46.047000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/watch?v=03-nkHBRDec",
-  "titulo": "BLIZZARD ANUNCIA CUÁNDO TENDREMOS NOVEDADES SOBRE WOW FOREVER",
-  "resumen": "Conoce las últimas novedades anunciadas por Blizzard para saber cuándo podremos ver novedades sobre WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-07T23:04:22+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384132/vendor-price-nerfed-on-some-end-game-dungeon-crafting-materials-in-wow-forever",
-  "titulo": "Vendor Price Nerfed on Some End-Game Dungeon Crafting Materials in WoW: Forever",
-  "resumen": "With the latest hotfixes to WoW: Forever, some end-game dungeon crafting materials have had their vendor price nerfed. Continue reading »",
-  "fecha": "2026-12-07T22:52:53+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/como-filtrar-y-encontrar-jugadores-por-nombre-zona-o-clase-en-world-of-warcraft-forever",
-  "titulo": "Como filtrar y encontrar jugadores por nombre, zona o clase en World of Warcraft Forever",
-  "resumen": "¡Te contamos como hacerlo!",
-  "fecha": "2026-12-07T20:00:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/no-te-pierdas-el-relato-corto-el-camino-hacia-la-eternidad-de-wow-forever",
-  "titulo": "No te pierdas el relato corto «El camino hacia la eternidad» de WoW: Forever",
-  "resumen": "Acompaña al Rey Salvaje Endrino en la narración especial de nuestro último relato corto. Descubre el verdadero precio del poder y lo que hace falta para convertirse en el Rey Salvaje.",
-  "fecha": "2026-12-07T18:09:02+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384127/watch-the-wow-forever-short-story-the-road-to-eternity-world-of-warcraft",
-  "titulo": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
-  "resumen": "Blizzard released a new WoW: Forever short story, \"The Road to Eternity,\" featuring the Wild King Blackthorne. Continue reading »",
-  "fecha": "2026-12-07T18:05:56+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384126/blizzcon-returns-on-november-18th-and-19th-2028",
-  "titulo": "BlizzCon Returns on November 18th and 19th, 2028",
-  "resumen": "BlizzCon is returning on November 18th and 19th, 2028! Continue reading »",
-  "fecha": "2026-12-07T18:01:56+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/watch-the-wow-forever-short-story-%E2%80%9Cthe-road-to-eternity%E2%80%9D/2442441/1",
-  "titulo": "Watch the WoW: Forever Short Story, “The Road to Eternity”",
-  "resumen": "[Watch the WoW: Forever Short Story, “The Road to Eternity”] Join Wild King Blackthorne for a special reading of our latest short story. Uncover the true cost of power—and what it takes to become the Wild King. View Full Article",
-  "fecha": "2026-12-07T18:01:31.786000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/watch?v=kuB1dkCGJjg",
-  "titulo": "“The Road to Eternity” | World of Warcraft: Forever",
-  "resumen": "Amidst the majestic Mount Hyjal, the charismatic leader, Blackthorne, rallies his followers with promises of destiny, freedom, and eternal life. As faith in his vision grows, so too do the questions about the true cost of power and what it truly takes to be the Wild King. Join the Wild King…",
-  "fecha": "2026-12-07T18:00:27+00:00",
-  "fuente": "World of Warcraft (YouTube oficial)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/watch?v=k5ss3DlkaVI",
-  "titulo": "Tirion: de Exiliado a LEYENDA",
-  "resumen": "Era uno de los primeros paladines de la Mano de Plata y Uther le arrancó la Luz con sus propias manos. Años después, ese mismo hombre partió la Agonía de Escarcha en el Trono Helado. La historia de Tirion en World of Warcraft, del juicio de Stratholme a Corona de Hielo. Eitrigg, el orco viejo que…",
-  "fecha": "2026-12-07T17:00:30+00:00",
-  "fuente": "Kodda (lore)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384115/how-consumables-stack-in-wow-forever",
-  "titulo": "How Consumables Stack in WoW: Forever",
-  "resumen": "In WoW: Forever consumables can be a little bit more complex than just buying a couple of Flasks and a stack of potions before a raid. Take a look at what does and doesn't stack! Continue reading »",
-  "fecha": "2026-12-07T16:00:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/como-conseguir-la-mascota-dracochorro-carmesi-diminuto-en-wo-w-forever",
-  "titulo": "Como conseguir la mascota Dracochorro carmesí diminuto en WoW Forever",
-  "resumen": "¡Hazte ya con ella!",
-  "fecha": "2026-12-07T16:00:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/L-OaMHwMJd4",
-  "titulo": "EL CURIOSO DETALLE DE ESTA CIENEMÁTICA DE WORLD OF WARCRAFT",
-  "resumen": "Conoce uno de los detalles que oculta una de las cinemáticas de WoW Forever de la mano de AlterTime en castellano. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-07T12:30:13+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://altertime.es/article/como-conseguir-el-abalorio-la-rosa-del-desierto-en-world-of-warcraft-forever",
-  "titulo": "Como conseguir el abalorio La rosa del desierto en World of Warcraft Forever",
-  "resumen": "¡Hazte con el!",
-  "fecha": "2026-12-07T12:00:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/consigue-todas-las-recompensas-de-la-feria-de-la-luna-negra-en-wo-w-forever",
-  "titulo": "Consigue todas las recompensas de la Feria de la Luna Negra en WoW Forever",
-  "resumen": "¡No te pierdas ni una!",
-  "fecha": "2026-12-07T09:53:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
  }
 ]
