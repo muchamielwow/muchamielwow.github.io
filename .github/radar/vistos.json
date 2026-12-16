@@ -1,5 +1,131 @@
 [
  {
+  "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142/1",
+  "titulo": "The WoW Forever Patch 1.60.2 Public Test Realm",
+  "resumen": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW Forever playscreen, and changing your game version to PTR (WoW: Forever). [image…",
+  "fecha": "2026-12-16T00:04:43.476000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384253/sd-models-for-skyborne-and-skyborne-druid-forms-revealed-on-forever-ptr",
+  "titulo": "SD Models for Skyborne and Skyborne Druid Forms Revealed on Forever PTR",
+  "resumen": "The Forever PTR is now available, and the SD models for Skyborne and their Druid forms have been revealed! Continue reading »",
+  "fecha": "2026-12-15T23:59:18+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=QtLQijMt6_k",
+  "titulo": "BLIZZARD SIGUE SIMPLIFICANDO EL CONTENIDO DE ALTO NIVEL DE WOW FOREVER",
+  "resumen": "Conoce todos los detalles sobre los cambios que han llegado a WoW Forever para las bandas recientes que salieron esta semana. https://altertime.es/article/blizzard-aplica-nuevos-nerfeos-a-las-bandas-de-wo-w-forever…",
+  "fecha": "2026-12-15T21:58:17+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384248/health-and-damage-nerfs-to-barrow-deeps-and-hyjal-summit-raids-wow-forever",
+  "titulo": "Health and Damage Nerfs to Barrow Deeps and Hyjal Summit Raids - WoW: Forever Hotfixes for December 15, 2026",
+  "resumen": "Blizzard has posted the official hotfixes for today, which includes health and damage nerfs to the Barrow Deeps and Hyjal Summit raids. Continue reading »",
+  "fecha": "2026-12-15T21:53:02+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/26",
+  "titulo": "WoW: Forever Hotfixes - December 15, 2026",
+  "resumen": "December 15, 2026 Classes Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in PvP situations where several abilities were underperforming. …",
+  "fecha": "2026-12-15T21:50:23.043000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384247/hidden-ninth-boss-discovered-in-barrow-deeps-raid-wow-forever",
+  "titulo": "Hidden Ninth Boss Discovered in Barrow Deeps Raid - WoW: Forever",
+  "resumen": "A hidden ninth boss has been discovered in Barrow Deeps after you defeat Sonya Darkhollow! Continue reading »",
+  "fecha": "2026-12-15T20:48:21+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384168/how-to-open-the-locked-doors-in-barrow-deeps-to-fight-final-raid-bosses",
+  "titulo": "How to Open the Locked Doors in Barrow Deeps to Fight Final Raid Bosses",
+  "resumen": "Here's how to open the locked doors in the Barrow Deeps raid to encounter the final raid bosses. Continue reading »",
+  "fecha": "2026-12-15T20:41:40+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384244/ice-bear-claims-world-first-22-22-raid-tier-completion-in-wow-forever",
+  "titulo": "Ice Bear Claims World First 22/22 Raid Tier Completion in WoW: Forever",
+  "resumen": "Congratulations to Ice Bear, who has claimed the World First 22/22 raid tier completion in WoW: Forever! Continue reading »",
+  "fecha": "2026-12-15T18:51:15+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384243/the-wild-king-nerfed-barrow-deeps-and-hyjal-summit-raid-nerfs-in-wow-forever",
+  "titulo": "Final Boss Nerfed - Barrow Deeps and Hyjal Summit Raid Nerfs in WoW: Forever",
+  "resumen": "Some stealth nerfs have hit the new WoW: Forever raids with the weekly reset, which include a nerf to the final boss of Hyjal Summit. Continue reading »",
+  "fecha": "2026-12-15T18:45:28+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384242/backpedal-as-fast-as-a-mount-with-new-trinket-initial-look-at-items-from-final",
+  "titulo": "Backpedal as Fast as a Mount with New Trinket - Initial Items from Final Bosses of Barrow Deeps Raid",
+  "resumen": "As the final bosses of the Barrow Deeps are now available, new items have been revealed, including an item that lets you backpedal much faster! Continue reading »",
+  "fecha": "2026-12-15T17:59:55+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384237/weekly-gold-quest-returns-to-blackmaw-hold-sunken-temple-and-shapers-terrace-in",
+  "titulo": "Weekly Gold Quest Returns to Blackmaw Hold, Sunken Temple and Shaper's Terrace in WoW: Forever",
+  "resumen": "After a week off, the Weekly Gold quest has returned to some of the least run end-game dungeons in WoW: Forever. Continue reading »",
+  "fecha": "2026-12-15T16:15:19+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=DPoSqozdf_M",
+  "titulo": "GNOMEREGAN sigue en PIE… ¿por qué los gnomos NO VUELVEN?",
+  "resumen": "Gnomeregan sigue en pie, a un paseo de Forjaz, y nadie la ha derribado. Entonces, ¿por qué la raza más lista de World of Warcraft sigue durmiendo a la puerta de su propia casa? De la ciudad más avanzada de Azeroth a los troggs que salieron de Uldaman, el plan de Sicco Thermaplugg, el gas radiactivo…",
+  "fecha": "2026-12-15T15:30:23+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=5QCnfdPpDMo",
+  "titulo": "Complete Guide to Winter Veil in WoW Forever",
+  "resumen": "Twitter (https://twitter.com/MrGMYT) Twitch (https://www.twitch.tv/mrgm) TikTok (https://www.tiktok.com/@mrgmyt) Instagram (https://www.instagram.com/mrgm_wow/) Patreon (https://www.patreon.com/mrgm) Discord (https://discord.gg/MrGM) Second YouTube Channel https://www.youtube.com/c/MoreMrGM) Music…",
+  "fecha": "2026-12-15T14:29:23+00:00",
+  "fuente": "MrGM",
+  "idioma": "en",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/5lkPmX7pHdY",
+  "titulo": "LA MEJOR RUTINA DE ESTE TENISTA CON WOW FOREVER",
+  "resumen": "Conoce esta curiosidad sobre un famoso tenista y su día a día con WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime Web:…",
+  "fecha": "2026-12-15T13:24:21+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.wowhead.com/news=384232/blizzard-buffing-pvp-gear-soon-in-wow-forever",
   "titulo": "Blizzard Buffing PvP Gear Soon in WoW: Forever",
   "resumen": "Blizzard has announced that they are buffing PvP gear soon in WoW: Forever. Continue reading »",
@@ -29,6 +155,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/25",
   "titulo": "WoW: Forever Hotfixes - December 14, 2026",
+  "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
+  "fecha": "2026-12-15T01:09:30.465000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/25",
+  "titulo": "WoW: Forever Hotfixes - December 15, 2026",
   "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
   "fecha": "2026-12-15T01:09:30.465000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -70,6 +205,42 @@
   "fuente": "Wowhead (noticias de Forever)",
   "idioma": "en",
   "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=m4on_J62taI",
+  "titulo": "CONSIGUE TU ANILLO ÉPICO CON LA REPUTACIÓN DE *LOS OBSERVADORES* DE WOW FOREVER",
+  "resumen": "Conoce todos los detalles sobre la reputación de \"Los Observadores\" y todo lo que debes conocer Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-14T16:22:52+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=pxnyCNT_DzY",
+  "titulo": "¿Por qué los OGROS abandonaron a la HORDA?",
+  "resumen": "En Warcraft 2 los ogros eran la primera línea de la Horda. En Warcraft 3, cuando la Horda se juega el mundo contra la Legión, no queda ni uno a su lado. ¿Qué pasó entre medias? Del imperio goriano de Draenor, en el que los esclavos de las arenas eran los orcos, a la oferta de Puño Negro, los ogros…",
+  "fecha": "2026-12-14T14:45:34+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/4LMVrpGVpXc",
+  "titulo": "ASÍ PUEDES CONSEGUIR EL PRIMER LEGENDARIO DE WOW FOREVER",
+  "resumen": "Conoce todos los detalles sobre cómo conseguir el legendario de WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime Web:…",
+  "fecha": "2026-12-14T13:00:16+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=o4v218ZzTd0",
+  "titulo": "BLIZZARD SOLO HACE CASO A LOS LLOROS DE LA COMUNIDAD?",
+  "resumen": "Conoce la respuesta que ha dado Blizzard a una pregunta bastante tendenciosa de la comunidad sobre si la empresa hace caso o no a la comunidad de World of Warcraft. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más…",
+  "fecha": "2026-12-13T21:44:20+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
  },
  {
   "url": "https://www.youtube.com/watch?v=6WT4hAmwSJw",
@@ -227,6 +398,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/24",
   "titulo": "WoW: Forever Hotfixes - December 14, 2026",
+  "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
+  "fecha": "2026-12-12T01:07:21.021000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/24",
+  "titulo": "WoW: Forever Hotfixes - December 15, 2026",
   "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
   "fecha": "2026-12-12T01:07:21.021000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -889,131 +1069,5 @@
   "fuente": "Blizzard (mensajes del equipo)",
   "idioma": "en",
   "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/darkmoon-decks-still-cant-be-used/2443604/16",
-  "titulo": "Darkmoon decks still cant be used?",
-  "resumen": "We’ve double-checked this and it is set to become active and available tomorrow, about two hours before the raids go live.",
-  "fecha": "2026-12-09T00:14:23.686000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/shorts/N2y5GaOt0m0",
-  "titulo": "Por qué Entrañas está BAJO TIERRA?",
-  "resumen": "",
-  "fecha": "2026-12-08T22:45:32+00:00",
-  "fuente": "Kodda (lore)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384148/purple-campfire-toy-removed-from-players-wow-forever-launch-celebration-over",
-  "titulo": "Purple Campfire Toy Removed from Players - WoW: Forever Launch Celebration Over",
-  "resumen": "With the weekly reset today, say goodbye to the Pouch of Violet Dust toy and purple campfires. Continue reading »",
-  "fecha": "2026-12-08T22:30:41+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=jzC8fpNH3kQ",
-  "titulo": "TODO LO QUE DEBES SABER SOBRE LAS BANDAS EN WOW FOREVER",
-  "resumen": "Conoce todo lo que necesitas saber sobre las bandas de World of Warcraft Forever de la mano de AlterTime. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-08T22:25:10+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384145/blizzard-posts-dungeon-dynamics-video-making-a-party-survival-tips-and-loot",
-  "titulo": "Blizzard Posts Dungeon Dynamics Video: Making a Party, Survival Tips, and Loot \"Honor System\" Commentary",
-  "resumen": "In Blizzard's new dungeon dynamics video, they discuss the \"Honor System\" of loot and define when to Need on an item and when to Greed on an item in WoW: Forever. Continue reading »",
-  "fecha": "2026-12-08T19:34:26+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/xvit2frXFFA",
-  "titulo": "Dungeon Dynamics",
-  "resumen": "Gear, loot, bosses, quests…friendship? Watch our full WoW: Forever dungeon running guide on our channel!",
-  "fecha": "2026-12-08T19:12:37+00:00",
-  "fuente": "World of Warcraft (YouTube oficial)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/watch?v=pgyvNJhMLNw",
-  "titulo": "Dungeon Dynamics | World of Warcraft: Forever",
-  "resumen": "Party up and fight through the depths to earn powerful items…welcome to dungeon crawling in WoW: Forever! On your journeys through Azeroth, these instanced adventures will pit you against packs of enemies, bosses, and surprises lurking in the dark. Learn more at:…",
-  "fecha": "2026-12-08T19:10:15+00:00",
-  "fuente": "World of Warcraft (YouTube oficial)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.wowhead.com/news=384144/claim-new-in-game-rewards-by-viewing-account-stats-on-timewalking-battle-net",
-  "titulo": "Claim New In-Game Rewards by Viewing Account Stats on Timewalking Battle.net Site",
-  "resumen": "View your Battle.net account stats for all Blizzard games on the updated Timewalking site and claim in-game rewards. Continue reading »",
-  "fecha": "2026-12-08T19:04:36+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384140/complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest",
-  "titulo": "Complete All 3 Blackrock Dungeons for New Weekly Gold Quest",
-  "resumen": "This week's weekly quest requires players to complete the three Blackrock dungeons for a chance at 100 gold! Continue reading »",
-  "fecha": "2026-12-08T16:45:01+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384139/wow-forever-maintenance-extended-december-8th",
-  "titulo": "WoW: Forever Maintenance Extended - December 8th",
-  "resumen": "Blizzard has extended NA maintenance for WoW: Forever on December 8th, 2026. Continue reading »",
-  "fecha": "2026-12-08T16:04:15+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=tw1m4cSl_lM",
-  "titulo": "La prisión más PELIGROSA de Ventormenta",
-  "resumen": "Una cárcel bajo los canales de Ventormenta que ha vivido dos motines. Los presos echaron a los guardias y se quedaron con la prisión. ¿Cómo se le quita una cárcel entera a sus guardias desde dentro? La historia de las Mazmorras de World of Warcraft, de Classic a Cataclysm. La Hermandad Defias y el…",
-  "fecha": "2026-12-08T16:00:01+00:00",
-  "fuente": "Kodda (lore)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=383962/how-to-earn-tier-0-5-gear-in-wow-forever-gear-up-for-raid",
-  "titulo": "How to Earn Tier 0.5 Gear in WoW: Forever - Gear Up for Raid",
-  "resumen": "As players get ready for raiding tomorrow, many are gearing and chasing Tier 0.5 (also known as Dungeon Set 2). This is a long, expensive, and often difficult quest chain with some changes for Forever - take a look at what to do and how to get ready to raid. Continue reading »",
-  "fecha": "2026-12-08T16:00:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/como-conseguir-el-juguete-piccolo-de-la-llama-ardiente-en-wo-w-forever",
-  "titulo": "Como conseguir el juguete Piccolo de la Llama Ardiente en WoW Forever",
-  "resumen": "¡Prueba tu suerte y hazte con él!",
-  "fecha": "2026-12-08T14:00:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/uSdluTYOy-M",
-  "titulo": "EL TRUCO PARA INVOCAR MÁS RÁPIDO A ESTE JEFE DE WOW FOREVER",
-  "resumen": "Conoce todos los destalles sobre cómo conseguir invocar más rápido a unos de los jefes de Cumbre de Roca Negra superior. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-08T13:50:01+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
  }
 ]
