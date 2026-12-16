@@ -2,6 +2,24 @@
  "fuente": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts",
  "avisos": [
   {
+   "id": 2452302,
+   "titulo": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "autor": "Kaivax",
+   "fecha": "2026-12-16T02:13:28.609Z",
+   "resumen": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply,…",
+   "foro": "Forever"
+  },
+  {
+   "id": 2452142,
+   "titulo": "The WoW Forever Patch 1.60.2 Public Test Realm",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142",
+   "autor": "Kaivax",
+   "fecha": "2026-12-16T00:04:43.476Z",
+   "resumen": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW…",
+   "foro": "Noticias"
+  },
+  {
    "id": 2447984,
    "titulo": "WoW Forever Class Tuning Incoming - December 15",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984",
@@ -90,15 +108,6 @@
    "fecha": "2026-12-03T20:00:25.286Z",
    "resumen": "[World of Warcraft: Forever Raids Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how…",
    "foro": "Noticias"
-  },
-  {
-   "id": 2437758,
-   "titulo": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758",
-   "autor": "Kaivax",
-   "fecha": "2026-12-03T18:02:05.737Z",
-   "resumen": "[Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast]",
-   "foro": "Forever"
   }
  ]
 }
