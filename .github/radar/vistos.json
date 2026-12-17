@@ -1,5 +1,50 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
+  "titulo": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
+  "resumen": "Blizzard has announced absolutely massive nerfs to Barrow Deeps and Hyjal Summit, which include a 60% health nerf to the Wild King. Continue reading »",
+  "fecha": "2026-12-17T01:48:40+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
+  "titulo": "WoW: Forever Hotfixes - December 16, 2026",
+  "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
+  "fecha": "2026-12-17T01:45:41.221000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing",
+  "titulo": "Blizzard Confirms Raid Lockouts Reset Correctly Despite Group Finder UI Showing Otherwise",
+  "resumen": "Blizzard has confirmed that raid lockouts have reset correctly, despite the group finder UI showing otherwise. Continue reading »",
+  "fecha": "2026-12-17T00:17:58+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
+  "titulo": "All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
+  "resumen": "The final four bosses of Barrow Deeps were released yesterday, which revealed many new items! Check out what has been revealed so far. Continue reading »",
+  "fecha": "2026-12-16T22:39:23+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=NxXDqQ1glIQ",
+  "titulo": "BLIZZARD ANUNCIA EL HARDCORE DE FOREVER PARA EL 4 Y 5 DE FEBRERO",
+  "resumen": "Conoce todos los detalles que ha anunciado Blizzard para la llegada de WoW Hardcore durante el mes de febrero. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-16T22:23:01+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
   "titulo": "Hardcore WoW: Forever Now Available for PTR Testing - Patch 1.60.2 Development Notes",
   "resumen": "Blizzard has announced that Hardcore WoW: Forever is available for PTR testing in today's development notes. Continue reading »",
@@ -216,6 +261,15 @@
   "fiabilidad": "oficial"
  },
  {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/26",
+  "titulo": "WoW: Forever Hotfixes - December 16, 2026",
+  "resumen": "December 15, 2026 Classes Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in PvP situations where several abilities were underperforming. …",
+  "fecha": "2026-12-15T21:50:23.043000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
   "url": "https://altertime.es/article/blizzard-aplica-nuevos-nerfeos-a-las-bandas-de-wo-w-forever",
   "titulo": "Blizzard aplica nuevos nerfeos a las bandas de WoW Forever",
   "resumen": "¡No te pierdas todos los cambios que se han descubierto hasta ahora!",
@@ -371,6 +425,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/25",
   "titulo": "WoW: Forever Hotfixes - December 15, 2026",
+  "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
+  "fecha": "2026-12-15T01:09:30.465000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/25",
+  "titulo": "WoW: Forever Hotfixes - December 16, 2026",
   "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
   "fecha": "2026-12-15T01:09:30.465000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -1114,68 +1177,5 @@
   "fuente": "Wowhead (noticias de Forever)",
   "idioma": "en",
   "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/wo-w-forever-ya-se-puede-jugar-gratis-hasta-el-nivel-10",
-  "titulo": "WoW Forever ya se puede jugar gratis hasta el nivel 10",
-  "resumen": "¡No te pierdas todos los detalles de la prueba gratuita de WoW Forever!",
-  "fecha": "2026-12-10T01:33:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384171/tier-token-groupings-in-wow-forever",
-  "titulo": "Tier Token Groupings in WoW: Forever",
-  "resumen": "Find out which classes you're competing against for your tier tokens in WoW: Forever! Continue reading »",
-  "fecha": "2026-12-10T00:25:53+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384169/new-cloth-healing-pants-grant-double-spell-power-at-night-in-wow-forever",
-  "titulo": "New Cloth Healing Pants Grant Double Spell Power at Night in WoW: Forever",
-  "resumen": "One of the new items from the WoW: Forever raids is cloth healing pants that double their spell power at night. Continue reading »",
-  "fecha": "2026-12-10T00:04:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/las-bandas-de-world-of-warcraft-forever-ya-estan-disponibles",
-  "titulo": "¡Las bandas de World of Warcraft: Forever ya están disponibles!",
-  "resumen": "Las Cavernas del Túmulo, la Cima Hyjal y la Guarida de Onyxia ya están disponibles. Descubre dónde se encuentran estas bandas de nivel 60, cuántos jugadores harán falta y cómo conseguir el amuleto Pirodraco necesario para entrar en la Guarida de Onyxia.",
-  "fecha": "2026-12-09T23:09:02+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384166/world-buffs-apply-in-all-capital-cities-wow-forever-hotfixes-for-december-9th",
-  "titulo": "World Buffs Apply in All Capital Cities - WoW: Forever Hotfixes for December 9th, 2026",
-  "resumen": "All capital cities will now apply World Buffs instead of the low-level questing zones, such as The Barrens. Continue reading »",
-  "fecha": "2026-12-09T22:00:39+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-9-2026/2403040/22",
-  "titulo": "WoW: Forever Hotfixes - December 9, 2026",
-  "resumen": "December 9, 2026 Dungeons Stratholme Premium Grimm Tobacco should now consistently spawn Ezra Grimm. Grand Crusader Dathrohan should now always transform when his health reaches 40%. Items and Spells The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buf…",
-  "fecha": "2026-12-09T21:48:47.393000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040/22",
-  "titulo": "WoW: Forever Hotfixes - December 10, 2026",
-  "resumen": "December 9, 2026 Dungeons Stratholme Premium Grimm Tobacco should now consistently spawn Ezra Grimm. Grand Crusader Dathrohan should now always transform when his health reaches 40%. Items and Spells The Warchief’s Blessing, Might of Stormwind, and Rallying Cry of the Dragonslayer world buf…",
-  "fecha": "2026-12-09T21:48:47.393000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
  }
 ]
