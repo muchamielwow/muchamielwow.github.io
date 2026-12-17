@@ -103,6 +103,14 @@
   .compartir{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
   .cmp{display:block;text-align:center;padding:10px 2px;border:0;border-radius:10px;color:#fff;font:inherit;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer}
   .compartir.off .cmp{opacity:.4;pointer-events:none}
+  .btn-story{display:block;width:100%;margin-top:8px;padding:12px;border:0;border-radius:12px;font:inherit;font-size:15px;font-weight:800;color:#fff;cursor:pointer;background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)}
+  .compartir.off + .btn-story{opacity:.4;pointer-events:none}
+  .story-capa{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.85);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}
+  .story-capa.on{display:flex}
+  .story-capa img{max-height:72vh;max-width:100%;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+  .story-capa .fila{width:100%;max-width:420px}
+  .story-capa .fila>*{flex:1;text-align:center;padding:12px;border-radius:12px;font-weight:800;text-decoration:none;border:0;font:inherit;cursor:pointer}
+  .story-capa small{color:var(--sub);text-align:center;max-width:420px}
   .cmp-aviso{margin:8px 0 0 !important;font-size:12px !important;text-align:center;min-height:16px}
   .btn2{background:var(--card2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:0 14px;font:inherit;font-size:14px;cursor:pointer}
   .acepto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px;color:var(--txt)}
@@ -127,6 +135,14 @@
   #resultado ul{margin:8px 0 0;padding:0;list-style:none}
   #resultado li{display:flex;justify-content:space-between;padding:4px 0;border-top:1px solid rgba(255,255,255,.06)}
   #resultado li b{color:var(--txt)}
+  .top{margin:0;padding:0;list-style:none;counter-reset:pos}
+  .top li{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid rgba(255,255,255,.06);font-size:14px;counter-increment:pos}
+  .top li::before{content:counter(pos);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--card2);color:var(--sub);font-weight:800;font-size:13px;flex:none}
+  .top li:first-child::before{background:var(--oro);color:#1b1204}
+  .top li span{flex:1;min-width:0;overflow-wrap:anywhere;color:var(--txt)}
+  .top li b{color:var(--oro)}
+  .top li.yo span{color:var(--oro2);font-weight:800}
+  .top-hora{margin:6px 0 0 !important;font-size:12px !important;text-align:right}
   .tarea.pago .check{border-style:dashed;opacity:.5}
   .sinapuntar{display:block;margin:10px 0 0;padding:10px 12px;border-radius:12px;background:rgba(230,70,70,.12);border:1px solid rgba(230,70,70,.45);color:#ffd2d2;font-size:13px;text-decoration:none;text-align:center}
   .sinapuntar b{color:#fff}
@@ -204,7 +220,14 @@
       <button class="cmp" id="c-dc" type="button" style="background:#5865f2">Discord</button>
       <button class="cmp" id="c-mas" type="button" style="background:var(--card2);border:1px solid var(--line)">Más…</button>
     </div>
+    <button class="btn-story" id="c-story" type="button">📸 Mi tarjeta para stories</button>
     <p class="cmp-aviso" id="cmp-aviso"></p>
+  </div>
+
+  <div class="caja" id="ranking" style="display:none">
+    <p><b style="color:var(--txt)">🏆 Top 10 invitadores</b> · el que más amigos traiga gana <b style="color:var(--txt)">GTA 6 o 1 año de WoW</b>, a elegir, sin sorteo. Solo cuentan los amigos que se apuntan y me siguen en todo, YouTube incluido.</p>
+    <ol class="top" id="top"></ol>
+    <p class="top-hora" id="top-hora"></p>
   </div>
 
   <h2>5 · Apúntate</h2>
@@ -232,6 +255,7 @@
         <li><b>Ganador:</b> tiene 7 días para escribir desde su cuenta (susurro de Twitch a muchamiel, Discord o muchamielcc@gmail.com) con el premio elegido y sus datos de envío; si no, pasa al suplente. Envío a cargo del organizador.</li>
         <li><b>Impuestos:</b> el ingreso a cuenta del IRPF lo paga el organizador; el ganador declara el premio.</li>
         <li><b>Datos:</b> el correo y los usuarios se usan solo para este sorteo y se borran al terminar (los del ganador, también para Hacienda). No se ceden.</li>
+        <li><b>Mejor invitador:</b> quien tenga más amigos válidos (apuntados con su enlace o usuario y que siguen en todas las redes, YouTube incluido) al cerrar el sorteo gana, sin sorteo, GTA 6 o 1 año de WoW, a elegir. Si hay empate, gana quien llegó antes a esa cifra. En la página se ve el Top 10 con el usuario de cada uno.</li>
         <li>Participar es aceptar estas bases. Se descalifica a quien haga trampas (multicuentas, bots, usuarios falsos).</li>
       </ol>
     </details>
@@ -243,6 +267,7 @@
     <div class="big">🎟️</div>
     <h3>¡Estás dentro!</h3>
     <p>Tienes <b id="final">0</b> papeletas. Vuelve cada día de directo con la palabra secreta (!palabra en el chat) e invita a tus amigos con tu enlace para sumar más.</p>
+    <button class="btn-story" type="button" onclick="tarjetaStory()">📸 Presume en stories con tu tarjeta</button>
     <p>Tus papeletas exactas salen arriba, en «Mira tus papeletas». Puedes volver cuando quieras: la página se acuerda de lo que ya has hecho.</p>
   </div>
 
@@ -398,6 +423,7 @@ async function misPapeletas(u){
   try {
     const d = await (await fetch(API + "?u=" + encodeURIComponent(u))).json();
     if (!d.ok) { R.textContent = d.error || "No te encuentro."; return; }
+    ULT.puntos = Number(d.puntos) || null;
     R.innerHTML = `<div class="tot">${d.puntos}<small>papeletas de ${esc(d.usuario)}</small></div>
       <ul>${d.detalle.map(x => `<li><span>${esc(x[0])}</span><b>+${x[1]}</b></li>`).join("")}</ul>` +
       (d.amigos_sin_todo ? `<p style="margin:8px 0 0">${d.amigos_sin_todo} amigo(s) aún no me siguen en todo: cuando lo hagan, +2 cada uno.</p>` : "");
@@ -408,6 +434,80 @@ $("ver").onclick = () => misPapeletas($("miuser").value);
 $("miuser").addEventListener("keydown", e => { if (e.key === "Enter") misPapeletas($("miuser").value); });
 if (S.enviado && $("miuser").value) misPapeletas($("miuser").value);
 
+/* === TARJETA PARA STORIES: imagen vertical 1080x1920 con sus papeletas y la barra de los 100K === */
+var ULT = {subs: null, puntos: null};   // lo último que se ha leído: suscriptores y papeletas exactas
+function tarjetaStory(){
+  const u = (S.twitch || S.youtube || "").replace(/^@/, "").trim();
+  if (!u) { $("cmp-aviso").textContent = "Pon tu usuario abajo (paso 5) para hacer tu tarjeta."; return; }
+  const pap = ULT.puntos != null ? ULT.puntos : cuenta();
+  const subs = ULT.subs || DESDE, meta = 100000;
+  const W = 1080, H = 1920, c = document.createElement("canvas"); c.width = W; c.height = H;
+  const x = c.getContext("2d"), F = (p, w) => `${w || 800} ${p}px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif`;
+  const navi = document.body.classList.contains("navidad");
+  let g = x.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, navi ? "#3b1212" : "#2a1f0c"); g.addColorStop(.45, "#0d0b14"); g.addColorStop(1, navi ? "#0f2a19" : "#0d0b14");
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  if (navi) { const col = ["#ff4d4d", "#3ddc84", "#f2c14e", "#6fb6ff"];
+    for (let i = 0; i < 18; i++) { x.fillStyle = col[i % 4]; x.shadowColor = col[i % 4]; x.shadowBlur = 25;
+      x.beginPath(); x.ellipse(40 + i * 59, 46, 14, 22, 0, 0, 7); x.fill(); }
+    x.shadowBlur = 0; x.fillStyle = "rgba(255,255,255,.55)";
+    for (let i = 0; i < 70; i++) { x.beginPath(); x.arc((i * 397) % W, 120 + (i * 263) % (H - 160), 2 + (i % 5), 0, 7); x.fill(); } }
+  x.textAlign = "center"; x.textBaseline = "alphabetic";
+  const t = (s, y, p, col, w) => { x.font = F(p, w); x.fillStyle = col; x.fillText(s, W / 2, y); };
+  const oro = (y0, y1) => { const o = x.createLinearGradient(0, y0, 0, y1); o.addColorStop(0, "#ffdf8a"); o.addColorStop(.6, "#f2c14e"); o.addColorStop(1, "#c48a1c"); return o; };
+  t("MUCHAMIEL", 230, 70, "#f3eefc", 900);
+  t("SORTEO DE LOS", 360, 84, "#f3eefc", 900);
+  t("100K", 540, 200, oro(380, 540), 900);
+  if (navi) t("🎄 Especial Navidad 🎁", 630, 44, "#ffd7d7", 700);
+  if (pap > 0) {
+    t("Llevo", 790, 60, "#a99fbf", 700);
+    t(String(pap), 1000, 230, oro(820, 1000), 900);
+    t(pap === 1 ? "papeleta" : "papeletas", 1080, 60, "#f3eefc", 800);
+  } else { t("¡Ya estoy", 900, 110, "#f3eefc", 900); t("dentro!", 1040, 130, oro(920, 1040), 900); }
+  t("@" + u.slice(0, 24), 1150, 44, "#a99fbf", 600);
+  t("🎮 PS5  ·  🕹️ Xbox  ·  💻 Portátil", 1270, 50, "#f3eefc", 800);
+  // barra de los 100K
+  const bx = 120, bw = W - 240, by = 1360, bh = 40, pct = Math.max(0, Math.min(1, (subs - DESDE) / (meta - DESDE)));
+  x.fillStyle = "#1f1a2b"; x.beginPath(); x.roundRect(bx, by, bw, bh, 20); x.fill();
+  const gb = x.createLinearGradient(bx, 0, bx + bw, 0); gb.addColorStop(0, "#c48a1c"); gb.addColorStop(1, "#ffdf8a");
+  x.fillStyle = gb; x.beginPath(); x.roundRect(bx, by, Math.max(bh, bw * pct), bh, 20); x.fill();
+  t(`${fmt(subs)} / 100.000 suscriptores`, by + 110, 44, "#f2c14e", 800);
+  t("Apúntate con mi enlace y los dos", 1640, 52, "#f3eefc", 800);
+  t("sumamos papeletas 👇", 1710, 52, "#f3eefc", 800);
+  t("Gratis · cualquier país", 1830, 36, "#a99fbf", 600);
+  c.toBlob(b => {
+    const file = new File([b], "sorteo-100k-muchamiel.png", {type: "image/png"}), url = URL.createObjectURL(b);
+    let capa = $("story-capa");
+    if (!capa) { capa = document.createElement("div"); capa.id = "story-capa"; capa.className = "story-capa"; document.body.appendChild(capa); }
+    const puede = navigator.canShare && navigator.canShare({files: [file]});
+    capa.innerHTML = `<img src="${url}" alt="Tu tarjeta del sorteo">
+      <div class="fila">${puede ? '<button id="st-share" style="background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af);color:#fff">Compartir</button>' : ""}
+      <a id="st-save" href="${url}" download="sorteo-100k-muchamiel.png" style="background:var(--oro);color:#1b1204">Guardar</a>
+      <button id="st-cerrar" style="background:var(--card2);color:var(--txt)">Cerrar</button></div>
+      <small>Súbela a tu story y añade el sticker de enlace con tu enlace del sorteo (ya lo tienes copiado).</small>`;
+    capa.classList.add("on");
+    navigator.clipboard && navigator.clipboard.writeText($("milink").value).catch(() => {});
+    if (puede) $("st-share").onclick = () => navigator.share({files: [file], text: MSG + " " + $("milink").value}).catch(() => {});
+    $("st-cerrar").onclick = () => { capa.classList.remove("on"); URL.revokeObjectURL(url); };
+  }, "image/png");
+}
+$("c-story").onclick = tarjetaStory;
+/* === TOP 10 INVITADORES: lo da el script de Google con ?top=10 → {ok:true, top:[{usuario, amigos}]}.
+   Mientras el script no lo tenga, la sección no se ve. === */
+async function leerTop(){
+  try {
+    const d = await (await fetch(API + "?top=10")).json();
+    if (!d || !d.ok || !Array.isArray(d.top) || !d.top.length) return;
+    const yo = (S.twitch || S.youtube || "").replace(/^@/, "").toLowerCase();
+    $("top").innerHTML = d.top.slice(0, 10).map(r => {
+      const u = String(r.usuario || "").replace(/^@/, "");
+      return `<li class="${yo && u.toLowerCase() === yo ? "yo" : ""}"><span>${esc(u)}</span><b>${Number(r.amigos) || 0} amigo${Number(r.amigos) === 1 ? "" : "s"}</b></li>`;
+    }).join("");
+    $("top-hora").textContent = "actualizado " + new Date().toLocaleTimeString("es-ES", {hour: "2-digit", minute: "2-digit"});
+    $("ranking").style.display = "block";
+  } catch (e) {}
+}
+leerTop(); setInterval(leerTop, 300000);
 /* === CAMINO A LOS 100K: suscriptores públicos de YouTube, se actualiza cada minuto === */
 const DESDE = 85000;
 const NIVELES = [
@@ -431,6 +531,7 @@ async function leerSubs(){
     const d = await (await fetch("https://api.socialcounts.org/youtube-live-subscriber-count/UCLKDtwQj4YDatBOQPkOlDlA")).json();
     const subs = Number(d && d.counters && d.counters.api && d.counters.api.subscriberCount);
     if (!subs) return;
+    ULT.subs = subs;
     $("subs-num").textContent = fmt(subs);
     $("subs-hora").textContent = "actualizado " + new Date().toLocaleTimeString("es-ES", {hour:"2-digit", minute:"2-digit"});
     pintaCamino(subs);
