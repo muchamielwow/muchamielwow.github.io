@@ -100,6 +100,10 @@
   input:focus{border-color:var(--oro)}
   .fila{display:flex;gap:8px}
   .fila input{flex:1}
+  .compartir{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
+  .cmp{display:block;text-align:center;padding:10px 2px;border:0;border-radius:10px;color:#fff;font:inherit;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer}
+  .compartir.off .cmp{opacity:.4;pointer-events:none}
+  .cmp-aviso{margin:8px 0 0 !important;font-size:12px !important;text-align:center;min-height:16px}
   .btn2{background:var(--card2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:0 14px;font:inherit;font-size:14px;cursor:pointer}
   .acepto{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font-size:14px;color:var(--txt)}
   .acepto input{margin-top:3px;width:18px;height:18px;accent-color:var(--oro)}
@@ -193,6 +197,14 @@
       <input type="text" id="milink" readonly value="Pon tu usuario abajo para ver tu enlace">
       <button class="btn2" id="copiar" type="button">Copiar</button>
     </div>
+    <div class="compartir" id="compartir">
+      <a class="cmp" id="c-wa" target="_blank" rel="noopener" style="background:#25d366;color:#06240f">WhatsApp</a>
+      <a class="cmp" id="c-tg" target="_blank" rel="noopener" style="background:#229ed9">Telegram</a>
+      <a class="cmp" id="c-x" target="_blank" rel="noopener" style="background:#000;border:1px solid #444">X</a>
+      <button class="cmp" id="c-dc" type="button" style="background:#5865f2">Discord</button>
+      <button class="cmp" id="c-mas" type="button" style="background:var(--card2);border:1px solid var(--line)">Más…</button>
+    </div>
+    <p class="cmp-aviso" id="cmp-aviso"></p>
   </div>
 
   <h2>5 · Apúntate</h2>
@@ -309,7 +321,28 @@ $("palabra").addEventListener("input", cuenta);
 function milink(){
   const u = (S.twitch || S.youtube || "").replace(/^@/,"").trim();
   $("milink").value = u ? location.origin + location.pathname + "?ref=" + encodeURIComponent(u) : "Pon tu usuario abajo para ver tu enlace";
+  botonesCompartir(u ? $("milink").value : "");
 }
+/* === COMPARTIR DE UN TOQUE: el mensaje ya escrito con su enlace dentro === */
+const MSG = "Estoy en el sorteo de los 100K de Muchamiel: PS5, Xbox o portátil, gratis. Apúntate con mi enlace y los dos sumamos papeletas 👉";
+function botonesCompartir(url){
+  $("compartir").classList.toggle("off", !url);
+  $("cmp-aviso").textContent = url ? "" : "Pon tu usuario abajo (paso 5) y se activan los botones.";
+  if (!url) return;
+  const t = encodeURIComponent(MSG + " " + url), m = encodeURIComponent(MSG), l = encodeURIComponent(url);
+  $("c-wa").href = "https://wa.me/?text=" + t;
+  $("c-tg").href = "https://t.me/share/url?url=" + l + "&text=" + m;
+  $("c-x").href = "https://x.com/intent/post?text=" + m + "&url=" + l;
+}
+$("c-dc").onclick = () => {   // Discord no tiene enlace para compartir: se copia el mensaje y se pega en el servidor
+  navigator.clipboard && navigator.clipboard.writeText(MSG + " " + $("milink").value);
+  $("cmp-aviso").textContent = "Mensaje copiado: pégalo en tu Discord o en el chat de tu hermandad.";
+};
+$("c-mas").onclick = () => {   // en el móvil abre el menú de compartir (Instagram, TikTok, SMS…); si no hay, copia
+  const url = $("milink").value;
+  if (navigator.share) navigator.share({title: "Sorteo de los 100K de Muchamiel", text: MSG, url}).catch(() => {});
+  else { navigator.clipboard && navigator.clipboard.writeText(MSG + " " + url); $("cmp-aviso").textContent = "Mensaje copiado: pégalo donde quieras."; }
+};
 $("copiar").onclick = () => { $("milink").select(); navigator.clipboard && navigator.clipboard.writeText($("milink").value); $("copiar").textContent = "¡Copiado!"; setTimeout(()=>$("copiar").textContent="Copiar",1500); };
 
 function cuenta(){
