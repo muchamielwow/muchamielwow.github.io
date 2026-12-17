@@ -1,5 +1,14 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
+  "titulo": "Additional Changes to Last Two Bosses of Hyjal Summit",
+  "resumen": "The last two bosses for Hyjal Summit have two changes that don't match the announced nerfs. Continue reading »",
+  "fecha": "2026-12-17T07:20:49+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
   "titulo": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
   "resumen": "Blizzard has announced absolutely massive nerfs to Barrow Deeps and Hyjal Summit, which include a 60% health nerf to the Wild King. Continue reading »",
@@ -1140,42 +1149,6 @@
   "fecha": "2026-12-10T10:00:00+00:00",
   "fuente": "AlterTime (web)",
   "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384176/emergency-realm-maintenance-tonight-for-wow-forever",
-  "titulo": "Emergency Realm Maintenance Tonight for WoW: Forever",
-  "resumen": "Blizzard has announced emergency WoW: Forever realm maintenance tonight to fix a critical issue. Continue reading »",
-  "fecha": "2026-12-10T05:45:05+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384174/world-first-hyjal-summit-cleared-by-vexillum-in-wow-forever",
-  "titulo": "World First Hyjal Summit Cleared by Vexillum in WoW: Forever",
-  "resumen": "Vexillum has cleared Hyjal Summit as the World First guild in the first raid tier of WoW: Forever! Continue reading »",
-  "fecha": "2026-12-10T03:39:34+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384172/earn-new-rings-from-barrow-deeps-reputation-farming-in-wow-forever",
-  "titulo": "Earn New Rings from Barrow Deeps Reputation Farming in WoW: Forever",
-  "resumen": "A new ring can be obtained at Friendly reputation with the Watchers, which players can get from farming trash in the Barrow Deeps raid. Continue reading »",
-  "fecha": "2026-12-10T03:20:45+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384170/farm-reputation-with-trash-runs-to-unlock-later-raid-bosses-faster-in-wow",
-  "titulo": "Farm Reputation with Trash Runs to Unlock Later Raid Bosses Faster in WoW: Forever",
-  "resumen": "Before you start killing bosses in the Barrow Deeps raid, you can farm trash for Friendly reputation to get closer to unlocking the final bosses. Continue reading »",
-  "fecha": "2026-12-10T02:40:50+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
   "fiabilidad": "web"
  }
 ]
