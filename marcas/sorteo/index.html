@@ -107,6 +107,8 @@
   #resultado li{display:flex;justify-content:space-between;padding:4px 0;border-top:1px solid rgba(255,255,255,.06)}
   #resultado li b{color:var(--txt)}
   .tarea.pago .check{border-style:dashed;opacity:.5}
+  .sinapuntar{display:block;margin:10px 0 0;padding:10px 12px;border-radius:12px;background:rgba(230,70,70,.12);border:1px solid rgba(230,70,70,.45);color:#ffd2d2;font-size:13px;text-decoration:none;text-align:center}
+  .sinapuntar b{color:#fff}
   footer{text-align:center;color:#6f6688;font-size:12px;margin-top:30px}
 </style>
 </head>
@@ -135,6 +137,7 @@
     <div class="txt"><b>papeletas</b><br><span id="cuantas">0 de 10 tareas</span></div>
     <div class="barra"><i id="barra"></i></div>
   </div>
+  <a class="sinapuntar" id="sinapuntar" href="#form">⚠️ Aún no estás en el sorteo: marcar tareas no basta. Pon tu usuario y dale a <b>APUNTARME</b> (paso 5).</a>
 
   <div class="caja mias">
     <p><b style="color:var(--txt)">🔎 Mira tus papeletas exactas</b> · las que tienes de verdad en el sorteo (subs y miembros se suman a final de cada mes).</p>
@@ -291,6 +294,7 @@ function cuenta(){
   $("puntos").textContent = p;
   const n = redes.length, tot = REDES.length;
   $("cuantas").textContent = `${n} de ${tot} tareas`;
+  $("sinapuntar").style.display = S.enviado ? "none" : "block";
   $("barra").style.width = Math.round(n/tot*100) + "%";
   return p;
 }
@@ -314,7 +318,7 @@ $("enviar").onclick = () => {
   $("enviar").disabled = true; $("enviar").textContent = "Enviando…";
   let ok = false;
   $("destino").onload = () => { if (ok) return; ok = true;
-    S.enviado = new Date().toISOString(); guardar();
+    S.enviado = new Date().toISOString(); guardar(); $("sinapuntar").style.display = "none";
     $("final").textContent = cuenta();
     $("form").style.display = "none"; $("listo").style.display = "block";
     $("listo").scrollIntoView({behavior:"smooth", block:"center"});
