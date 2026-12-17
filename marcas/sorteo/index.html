@@ -106,6 +106,7 @@
   #resultado ul{margin:8px 0 0;padding:0;list-style:none}
   #resultado li{display:flex;justify-content:space-between;padding:4px 0;border-top:1px solid rgba(255,255,255,.06)}
   #resultado li b{color:var(--txt)}
+  .tarea.pago .check{border-style:dashed;opacity:.5}
   footer{text-align:center;color:#6f6688;font-size:12px;margin-top:30px}
 </style>
 </head>
@@ -239,9 +240,9 @@ const REDES = [
   {id:"discord",  nom:"Entrar al Discord",       sub:"discord.gg/U8VkN5yXJ8",     pts:1, url:"https://discord.gg/U8VkN5yXJ8", col:"#5865f2", opc:"Discord (discord.gg/U8VkN5yXJ8)"}
 ];
 const EXTRA = [
-  {id:"miembro", nom:"Miembro en YouTube",       sub:"cada mes que lo seas · opcional", pts:"+10", url:"https://www.youtube.com/@muchamiel/join", col:"#ff0000", ico:"youtube"},
-  {id:"subtw", nom:"Suscripción en Twitch (Prime vale)", sub:"cada mes · nivel 2: +20 · nivel 3: +50 · opcional", pts:"+10", url:"https://www.twitch.tv/subs/muchamiel", col:"#9146ff", ico:"twitch"},
-  {id:"regalo", nom:"Regalar subs en Twitch", sub:"por cada sub que regales · opcional", pts:"+10/sub", url:"https://www.twitch.tv/muchamiel", col:"#9146ff", ico:"twitch"}
+  {id:"miembro", nom:"Miembro en YouTube",       sub:"cada mes que lo seas · se suma solo al comprobarlo", pts:"+10", url:"https://www.youtube.com/@muchamiel/join", col:"#ff0000", ico:"youtube"},
+  {id:"subtw", nom:"Suscripción en Twitch (Prime vale)", sub:"cada mes · nivel 2: +20 · nivel 3: +50 · se suma solo al comprobarlo", pts:"+10", url:"https://www.twitch.tv/subs/muchamiel", col:"#9146ff", ico:"twitch"},
+  {id:"regalo", nom:"Regalar subs en Twitch", sub:"por cada sub que regales · se suma solo al comprobarlo", pts:"+10/sub", url:"https://www.twitch.tv/muchamiel", col:"#9146ff", ico:"twitch"}
 ];
 
 /* === ESTADO (se guarda en el móvil/PC de cada uno) === */
@@ -253,13 +254,15 @@ const guardar = () => localStorage.setItem(K, JSON.stringify(S));
 
 function pinta(cont, t, base){
   const a = document.createElement("a");
-  a.className = "tarea" + (S.hechas[t.id] ? " hecha" : "");
+  const pago = typeof t.pts !== "number";   // sub, miembro y regalos: no se marcan, se comprueban con las listas
+  a.className = "tarea" + (!pago && S.hechas[t.id] ? " hecha" : "") + (pago ? " pago" : "");
   a.href = t.url; a.target = "_blank"; a.rel = "noopener";
   a.innerHTML = `<span class="logo" style="background:${t.col};color:${t.txt||"#fff"}">${SVG[t.ico||t.id]}</span>
     <span class="que"><b>${t.nom}</b><span>${t.sub}</span></span>
     <span class="pts">${typeof t.pts==="number" ? "+"+t.pts : t.pts}</span>
     <span class="check">✓</span>`;
   a.addEventListener("click", () => {
+    if (pago) return;
     if (!S.hechas[t.id]) { S.hechas[t.id] = true; guardar();
       a.classList.add("hecha","pop"); setTimeout(()=>a.classList.remove("pop"),400); cuenta(); }
   });
@@ -285,11 +288,8 @@ function cuenta(){
   const redes = REDES.filter(t => S.hechas[t.id]);
   let p = redes.reduce((s,t)=>s+t.pts,0);
   if ($("palabra").value.trim()) p += 1;
-  if (S.hechas.subtw) p += 10;
-  if (S.hechas.miembro) p += 10;
-  if (S.hechas.regalo) p += 10;
   $("puntos").textContent = p;
-  const n = Object.keys(S.hechas).filter(k=>S.hechas[k]).length, tot = REDES.length + EXTRA.length;
+  const n = redes.length, tot = REDES.length;
   $("cuantas").textContent = `${n} de ${tot} tareas`;
   $("barra").style.width = Math.round(n/tot*100) + "%";
   return p;
