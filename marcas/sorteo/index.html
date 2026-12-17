@@ -48,6 +48,23 @@
   .premio .ico{font-size:28px}
   .premio div{font-weight:700;font-size:14px;margin-top:4px}
   .premio small{color:var(--sub);font-size:12px}
+  .camino{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 12px;margin:0 0 16px}
+  .camino .cab{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .camino .cab b{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+  .camino .cab span{font-size:12px;color:var(--sub)}
+  .camino .cifra{font-size:34px;font-weight:900;color:var(--oro);line-height:1.1;margin:4px 0 2px}
+  .camino .cifra small{font-size:14px;color:var(--sub);font-weight:600;margin-left:6px}
+  .camino .pista{position:relative;height:14px;background:var(--card2);border-radius:9px;margin:16px 0 0}
+  .camino .pista i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,#c48a1c,var(--oro),var(--oro2));transition:width 1.2s ease;box-shadow:0 0 14px rgba(242,193,78,.45)}
+  .camino .hito{position:absolute;top:-5px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:#1d1830;border:2px solid #4a3f66;display:grid;place-items:center;font-size:12px}
+  .camino .hito.ok{background:var(--oro);border-color:var(--oro2);box-shadow:0 0 12px rgba(242,193,78,.7)}
+  .camino .hito:last-child{margin-left:-24px}
+  .camino .niveles{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-top:14px}
+  .camino .nivel{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:7px 4px;text-align:center;font-size:11px;color:var(--sub);line-height:1.25}
+  .camino .nivel b{display:block;color:var(--txt);font-size:14px}
+  .camino .nivel.ok{border-color:rgba(242,193,78,.6);background:rgba(242,193,78,.1);color:var(--txt)}
+  .camino .nivel.ok b{color:var(--oro)}
+  .camino .nivel.final b{color:var(--oro)}
   .elige{text-align:center;color:var(--sub);font-size:13px;margin:0 0 16px}
 
   .marcador{position:sticky;top:0;z-index:5;background:rgba(13,11,20,.92);backdrop-filter:blur(8px);margin:0 -16px;padding:10px 16px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}
@@ -132,6 +149,12 @@
   </div>
   <p class="elige">El ganador elige uno. Se sortea en directo al llegar a 100.000 suscriptores.</p>
 
+  <div class="camino" id="camino">
+    <div class="cab"><b>📈 Camino a los 100K</b><span id="subs-hora">en directo</span></div>
+    <div class="cifra"><span id="subs-num">—</span><small>suscriptores en YouTube</small></div>
+    <div class="pista"><i id="subs-barra"></i><span id="subs-hitos"></span></div>
+    <div class="niveles" id="subs-niveles"></div>
+  </div>
   <div class="marcador">
     <div class="num" id="puntos">0</div>
     <div class="txt"><b>papeletas</b><br><span id="cuantas">0 de 10 tareas</span></div>
@@ -350,6 +373,35 @@ $("ver").onclick = () => misPapeletas($("miuser").value);
 $("miuser").addEventListener("keydown", e => { if (e.key === "Enter") misPapeletas($("miuser").value); });
 if (S.enviado && $("miuser").value) misPapeletas($("miuser").value);
 
+/* === CAMINO A LOS 100K: suscriptores públicos de YouTube, se actualiza cada minuto === */
+const DESDE = 85000;
+const NIVELES = [
+  {n: 90000,  t: "🎁 1 año de WoW"},
+  {n: 92500,  t: "🎁 Premio sorpresa"},
+  {n: 95000,  t: "🎁 Premio sorpresa"},
+  {n: 97500,  t: "🎁 Premio sorpresa"},
+  {n: 100000, t: "🏆 PS5 · Xbox · portátil", final: true}
+];
+const fmt = n => n.toLocaleString("es-ES");
+function pintaCamino(subs){
+  const hasta = NIVELES[NIVELES.length - 1].n;
+  const pct = s => Math.max(0, Math.min(100, (s - DESDE) / (hasta - DESDE) * 100));
+  $("subs-barra").style.width = pct(subs) + "%";
+  $("subs-hitos").innerHTML = NIVELES.map(v => `<span class="hito${subs >= v.n ? " ok" : ""}" style="left:${pct(v.n)}%">${subs >= v.n ? "✓" : "🎁"}</span>`).join("");
+  $("subs-niveles").innerHTML = NIVELES.map(v => `<div class="nivel${subs >= v.n ? " ok" : ""}${v.final ? " final" : ""}"><b>${v.n >= 100000 ? "100K" : fmt(v.n / 1000) + "K"}</b>${subs >= v.n ? (v.final ? "¡SORTEO!" : "¡Desbloqueado!") : v.t}</div>`).join("");
+}
+async function leerSubs(){
+  try {
+    // cifra pública de YouTube (la misma que sale en el canal), sin clave: contador público socialcounts
+    const d = await (await fetch("https://api.socialcounts.org/youtube-live-subscriber-count/UCLKDtwQj4YDatBOQPkOlDlA")).json();
+    const subs = Number(d && d.counters && d.counters.api && d.counters.api.subscriberCount);
+    if (!subs) return;
+    $("subs-num").textContent = fmt(subs);
+    $("subs-hora").textContent = "actualizado " + new Date().toLocaleTimeString("es-ES", {hour:"2-digit", minute:"2-digit"});
+    pintaCamino(subs);
+  } catch (e) {}
+}
+pintaCamino(DESDE); leerSubs(); setInterval(leerSubs, 60000);
 /* === NAVIDAD: hasta el 6/01/2027 incluido (hora de España); el 7 se quita sola === */
 if (Date.now() < Date.parse("2027-01-07T00:00:00+01:00") || new URLSearchParams(location.search).has("navidad")) {
   document.body.classList.add("navidad");
