@@ -1,10 +1,12 @@
-# Radar de WoW Forever · actualizado el 18-12-2026 20:41 (hora de España)
+# Radar de WoW Forever · actualizado el 19-12-2026 00:35 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 18-12-2026
 
+- **23:15 · Wowhead (noticias de Forever)** (en, Web especializada): [Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops](https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops) — Here are all the recent items that have been discovered from the raids, including an item that doubles healing power after standing still for 5 seconds! Continue reading »
+- **23:08 · Wowhead (noticias de Forever)** (en, Web especializada): [Another Secret Quest Chain Discovered in WoW: Forever](https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever) — The Secret Finding Discord has discovered another secret quest chain in WoW: Forever, this time leading players into the Barrow Deeps for an all-new Glaive! Continue reading »
 - **20:09 · Wowhead (noticias de Forever)** (en, Web especializada): [NA Auction House Suddenly Disabled in WoW: Forever](https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever) — The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »
 - **19:32 · Wowhead (noticias de Forever)** (en, Web especializada): [Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever](https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff) — Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »
 - **19:30 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Please change campfire buffs to not get wiped out by blessing of kings](https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732/8) — I have good news! With a hotfix that is now live, Camping buffs are no longer lost when a player receives a similar buff. Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expi…
@@ -129,14 +131,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **00:41 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [NERFEO HISTÓRICO A LOS CONSUMIBLES DE WOW FOREVER](https://www.youtube.com/watch?v=EeQpA2eX_a4) — Conoce todos los cambios que ha anunciado Blizzard recientemente a todos los consumibles a WoW Forever: Primera declaración: https://altertime.es/article/blizzard-reducira-los-materiales-necesarios-para-fabricar-consumibles-en-wo-w-forever Todos cambios:…
 - **00:36 · Wowhead (noticias de Forever)** (en, Web especializada): [Undermine Supply Crates Now Drop More Valuable Rewards](https://www.wowhead.com/news=384201/undermine-supply-crates-now-drop-more-valuable-rewards) — The Undermine Supply Crates bought with Reals are now much more lucrative and can now drop Dark Runes and Death Lotus! Continue reading »
 
-## 11-12-2026
-
-- **23:20 · AlterTime (web)** (es, Web especializada): [Blizzard reduce el coste de los consumibles de WoW Forever y aumenta la duración de los elixires](https://altertime.es/article/blizzard-reduce-el-coste-de-los-consumibles-de-wo-w-forever-y-aumenta-la-duracion-de-los-elixires) — ¡No te pierdas los cambios anunciados por Blizzard a todos los consumibles!
-- **23:16 · Wowhead (noticias de Forever)** (en, Web especializada): [Adjustments to WoW: Forever Consumables Now Live - Duration Increases and Reductions to Herb Costs](https://www.wowhead.com/news=384200/adjustments-to-wow-forever-consumables-now-live-duration-increases-and) — Blizzard has announced adjustments to WoW: Forever consumables, which increase the duration of some Elixirs and reduce the herb cost of many recipes. Continue reading »
-- **23:06 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Adjustments to Consumables are Now Live - December 11](https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1) — Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we want to keep gathering, Alchemy, and endgame dungeons meaningful. Combined with sh…
-- **22:22 · AlterTime (web)** (es, Web especializada): [Blizzard reducirá los materiales necesarios para fabricar consumibles en WoW Forever](https://altertime.es/article/blizzard-reducira-los-materiales-necesarios-para-fabricar-consumibles-en-wo-w-forever) — ¡No te pierdas los cambios anunciados por Blizzard en redes sociales!
-- **22:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Josh Greenfield Announces Significant Reduction to Consumable Cost Coming in WoW: Forever](https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in) — Josh Greenfield has announced on social media that the resource costs of many consumables will be significantly reduced soon in WoW: Forever. Continue reading »
-
 ## Fuentes que han fallado esta vez
 
-- Reddit r/wowforever (lo más votado del día): HTTP Error 429: Too Many Requests
+- Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found

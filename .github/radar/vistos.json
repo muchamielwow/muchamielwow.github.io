@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
+  "titulo": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
+  "resumen": "Here are all the recent items that have been discovered from the raids, including an item that doubles healing power after standing still for 5 seconds! Continue reading »",
+  "fecha": "2026-12-18T22:15:31+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever",
+  "titulo": "Another Secret Quest Chain Discovered in WoW: Forever",
+  "resumen": "The Secret Finding Discord has discovered another secret quest chain in WoW: Forever, this time leading players into the Barrow Deeps for an all-new Glaive! Continue reading »",
+  "fecha": "2026-12-18T22:08:31+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
   "titulo": "NA Auction House Suddenly Disabled in WoW: Forever",
   "resumen": "The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »",
@@ -940,51 +958,6 @@
   "titulo": "Undermine Supply Crates Now Drop More Valuable Rewards",
   "resumen": "The Undermine Supply Crates bought with Reals are now much more lucrative and can now drop Dark Runes and Death Lotus! Continue reading »",
   "fecha": "2026-12-11T23:36:28+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/blizzard-reduce-el-coste-de-los-consumibles-de-wo-w-forever-y-aumenta-la-duracion-de-los-elixires",
-  "titulo": "Blizzard reduce el coste de los consumibles de WoW Forever y aumenta la duración de los elixires",
-  "resumen": "¡No te pierdas los cambios anunciados por Blizzard a todos los consumibles!",
-  "fecha": "2026-12-11T22:20:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384200/adjustments-to-wow-forever-consumables-now-live-duration-increases-and",
-  "titulo": "Adjustments to WoW: Forever Consumables Now Live - Duration Increases and Reductions to Herb Costs",
-  "resumen": "Blizzard has announced adjustments to WoW: Forever consumables, which increase the duration of some Elixirs and reduce the herb cost of many recipes. Continue reading »",
-  "fecha": "2026-12-11T22:16:34+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/adjustments-to-consumables-are-now-live-december-11/2447585/1",
-  "titulo": "Adjustments to Consumables are Now Live - December 11",
-  "resumen": "Over the first 48 hours of raids and the adjustments that we made to encounters yesterday, we’ve been keeping a close eye on raid consumable usage and costs. We want preparing for raid night to feel rewarding, and we want to keep gathering, Alchemy, and endgame dungeons meaningful. Combined with sh…",
-  "fecha": "2026-12-11T22:06:43.435000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://altertime.es/article/blizzard-reducira-los-materiales-necesarios-para-fabricar-consumibles-en-wo-w-forever",
-  "titulo": "Blizzard reducirá los materiales necesarios para fabricar consumibles en WoW Forever",
-  "resumen": "¡No te pierdas los cambios anunciados por Blizzard en redes sociales!",
-  "fecha": "2026-12-11T21:22:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384199/josh-greenfield-announces-significantly-reduction-to-consumable-cost-coming-in",
-  "titulo": "Josh Greenfield Announces Significant Reduction to Consumable Cost Coming in WoW: Forever",
-  "resumen": "Josh Greenfield has announced on social media that the resource costs of many consumables will be significantly reduced soon in WoW: Forever. Continue reading »",
-  "fecha": "2026-12-11T21:00:52+00:00",
   "fuente": "Wowhead (noticias de Forever)",
   "idioma": "en",
   "fiabilidad": "web"
