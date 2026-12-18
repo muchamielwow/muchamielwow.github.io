@@ -184,7 +184,7 @@
   <a class="sinapuntar" id="sinapuntar" href="#form">⚠️ Aún no estás en el sorteo: marcar tareas no basta. Pon tu usuario y dale a <b>APUNTARME</b> (paso 5).</a>
 
   <div class="caja mias">
-    <p><b style="color:var(--txt)">🔎 Mira tus papeletas exactas</b> · las que tienes de verdad en el sorteo (subs y miembros se suman a final de cada mes).</p>
+    <p><b style="color:var(--txt)">🔎 Mira tus papeletas exactas</b> · las que tienes de verdad en el sorteo (las subs se suman a final de cada mes).</p>
     <div class="fila">
       <input type="text" id="miuser" placeholder="Tu usuario de Twitch o YouTube" autocomplete="username">
       <button class="btn2" id="ver" type="button">Ver</button>
@@ -249,7 +249,7 @@
         <li><b>Fechas:</b> desde el anuncio hasta que el canal de YouTube @muchamiel llegue a 100.000 suscriptores, y como muy tarde el 30/04/2027 a las 23:59 (hora peninsular). Si no se llega, se sortea igual ese día.</li>
         <li><b>Quién:</b> cualquier persona de cualquier país. Menores, con permiso de su padre, madre o tutor, que recibe el premio. Una persona, una participación (mismo usuario de Twitch o YouTube): las multicuentas se descalifican.</li>
         <li><b>Gratis:</b> nada de pago es obligatorio y los puntos de pago se pueden igualar gratis viniendo a los directos (palabra diaria).</li>
-        <li><b>Puntos</b> (1 punto = 1 papeleta): seguir en Twitch 3 y en YouTube 3; Kick/TikTok/Instagram/X/Facebook/Discord 1 cada una; palabra del directo (!palabra en el chat) 1 por día distinto, puesta ese mismo día; sub de Twitch 10/20/50 por mes (Prime o nivel 1/nivel 2/nivel 3) y miembro de YouTube 10 por mes y nivel, según las listas del último día de cada mes; 10 por cada sub regalada en Twitch; 2 por amigo invitado, sin límite, que se apunte con tu enlace o usuario y siga en TODAS las redes, YouTube incluido (si no, no cuenta). Los usuarios tienen que ser los tuyos. Si ya me seguías o ya estabas suscrito antes del sorteo, cuenta igual.</li>
+        <li><b>Puntos</b> (1 punto = 1 papeleta): seguir en Twitch 3 y en YouTube 3; Kick/TikTok/Instagram/X/Facebook/Discord 1 cada una; palabra del directo (!palabra en el chat) 1 por día distinto, puesta ese mismo día; sub de Twitch 10/20/50 por mes (Prime o nivel 1/nivel 2/nivel 3), según la lista del último día de cada mes; 10 por cada sub regalada en Twitch; 2 por amigo invitado, sin límite, que se apunte con tu enlace o usuario y siga en TODAS las redes, YouTube incluido (si no, no cuenta). Los usuarios tienen que ser los tuyos. Si ya me seguías o ya estabas suscrito antes del sorteo, cuenta igual.</li>
         <li><b>Premio a elegir:</b> PS5 Digital, Xbox Series S o portátil, hasta 500 € IVA incluido. No se cambia por dinero. Fuera de España, mismo tope con envío e impuestos.</li>
         <li><b>Sorteo</b> en directo en twitch.tv/muchamiel, al azar con tantas papeletas como puntos, más 5 suplentes. Se comprueba que el ganador sigue en las redes que marcó y, si tiene puntos por amigos, que esos amigos también.</li>
         <li><b>Ganador:</b> tiene 7 días para escribir desde su cuenta (susurro de Twitch a muchamiel, Discord o muchamielcc@gmail.com) con el premio elegido y sus datos de envío; si no, pasa al suplente. Envío a cargo del organizador.</li>
@@ -305,7 +305,6 @@ const REDES = [
   {id:"discord",  nom:"Entrar al Discord",       sub:"discord.gg/U8VkN5yXJ8",     pts:1, url:"https://discord.gg/U8VkN5yXJ8", col:"#5865f2", opc:"Discord (discord.gg/U8VkN5yXJ8)"}
 ];
 const EXTRA = [
-  {id:"miembro", nom:"Miembro en YouTube",       sub:"cada mes que lo seas · se suma solo al comprobarlo", pts:"+10", url:"https://www.youtube.com/@muchamiel/join", col:"#ff0000", ico:"youtube"},
   {id:"subtw", nom:"Suscripción en Twitch (Prime vale)", sub:"cada mes · nivel 2: +20 · nivel 3: +50 · se suma solo al comprobarlo", pts:"+10", url:"https://www.twitch.tv/subs/muchamiel", col:"#9146ff", ico:"twitch"},
   {id:"regalo", nom:"Regalar subs en Twitch", sub:"por cada sub que regales · se suma solo al comprobarlo", pts:"+10/sub", url:"https://www.twitch.tv/muchamiel", col:"#9146ff", ico:"twitch"}
 ];
@@ -319,7 +318,7 @@ const guardar = () => localStorage.setItem(K, JSON.stringify(S));
 
 function pinta(cont, t, base){
   const a = document.createElement("a");
-  const pago = typeof t.pts !== "number";   // sub, miembro y regalos: no se marcan, se comprueban con las listas
+  const pago = typeof t.pts !== "number";   // sub y regalos: no se marcan, se comprueban con las listas
   a.className = "tarea" + (!pago && S.hechas[t.id] ? " hecha" : "") + (pago ? " pago" : "");
   a.href = t.url; a.target = "_blank"; a.rel = "noopener";
   a.innerHTML = `<span class="logo" style="background:${t.col};color:${t.txt||"#fff"}">${SVG[t.ico||t.id]}</span>
@@ -335,7 +334,7 @@ function pinta(cont, t, base){
 }
 // arriba: YouTube gratis, YouTube pago, Twitch gratis, Twitch pago; abajo el resto de redes
 const por = id => REDES.concat(EXTRA).find(t => t.id === id);
-["youtube","miembro","twitch","subtw","regalo"].forEach(id => pinta(document.getElementById("extra"), por(id)));
+["youtube","twitch","subtw","regalo"].forEach(id => pinta(document.getElementById("extra"), por(id)));
 REDES.filter(t => t.id !== "youtube" && t.id !== "twitch").forEach(t => pinta(document.getElementById("redes"), t));
 
 const $ = id => document.getElementById(id);
