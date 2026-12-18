@@ -210,7 +210,10 @@
   <div class="caja">
     <p><b style="color:var(--txt)">👥 Invita amigos: +2 por cada uno</b>, sin límite. Comparte tu enlace. Solo cuenta si tu amigo se apunta y me sigue en <b style="color:var(--txt)">todo</b>, YouTube incluido; si no, no suma.</p>
     <div class="fila">
-      <input type="text" id="milink" readonly value="Pon tu usuario abajo para ver tu enlace">
+      <input type="text" id="invuser" placeholder="Escribe tu usuario de Twitch o YouTube" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <div class="fila" style="margin-top:8px">
+      <input type="text" id="milink" readonly value="" placeholder="↑ escribe tu usuario y aquí sale tu enlace">
       <button class="btn2" id="copiar" type="button">Copiar</button>
     </div>
     <div class="compartir" id="compartir">
@@ -342,16 +345,24 @@ const $ = id => document.getElementById(id);
 $("bases").checked = !!S.bases; $("bases").addEventListener("change", e => { S.bases = e.target.checked; guardar(); });
 $("palabra").addEventListener("input", cuenta);
 
+/* usuario escrito en «Invita amigos»: sale el enlace al momento y se copia al paso 5 (con @ = YouTube) */
+$("invuser").value = S.twitch || S.youtube || "";
+$("invuser").addEventListener("input", () => {
+  const v = $("invuser").value.trim();
+  if (v.startsWith("@")) { S.youtube = v; $("youtube").value = v; } else { S.twitch = v; $("twitch").value = v; }
+  guardar(); milink();
+});
 function milink(){
   const u = (S.twitch || S.youtube || "").replace(/^@/,"").trim();
-  $("milink").value = u ? location.origin + location.pathname + "?ref=" + encodeURIComponent(u) : "Pon tu usuario abajo para ver tu enlace";
+  if (document.activeElement !== $("invuser")) $("invuser").value = S.twitch || S.youtube || "";
+  $("milink").value = u ? location.origin + location.pathname + "?ref=" + encodeURIComponent(u) : "";
   botonesCompartir(u ? $("milink").value : "");
 }
 /* === COMPARTIR DE UN TOQUE: el mensaje ya escrito con su enlace dentro === */
 const MSG = "Estoy en el sorteo de los 100K de Muchamiel: PS5, Xbox o portátil, gratis. Apúntate con mi enlace y los dos sumamos papeletas 👉";
 function botonesCompartir(url){
   $("compartir").classList.toggle("off", !url);
-  $("cmp-aviso").textContent = url ? "" : "Pon tu usuario abajo (paso 5) y se activan los botones.";
+  $("cmp-aviso").textContent = url ? "" : "Escribe tu usuario arriba y se activan los botones.";
   if (!url) return;
   const t = encodeURIComponent(MSG + " " + url), m = encodeURIComponent(MSG), l = encodeURIComponent(url);
   $("c-wa").href = "https://wa.me/?text=" + t;
@@ -437,7 +448,7 @@ if (S.enviado && $("miuser").value) misPapeletas($("miuser").value);
 var ULT = {subs: null, puntos: null};   // lo último que se ha leído: suscriptores y papeletas exactas
 function tarjetaStory(){
   const u = (S.twitch || S.youtube || "").replace(/^@/, "").trim();
-  if (!u) { $("cmp-aviso").textContent = "Pon tu usuario abajo (paso 5) para hacer tu tarjeta."; return; }
+  if (!u) { $("cmp-aviso").textContent = "Escribe tu usuario arriba para hacer tu tarjeta."; return; }
   const pap = ULT.puntos != null ? ULT.puntos : cuenta();
   const subs = ULT.subs || DESDE, meta = 100000;
   const W = 1080, H = 1920, c = document.createElement("canvas"); c.width = W; c.height = H;
