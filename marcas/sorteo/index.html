@@ -355,15 +355,18 @@ $("invuser").addEventListener("input", () => {
 function milink(){
   const u = (S.twitch || S.youtube || "").replace(/^@/,"").trim();
   if (document.activeElement !== $("invuser")) $("invuser").value = S.twitch || S.youtube || "";
-  $("milink").value = u ? location.origin + location.pathname + "?ref=" + encodeURIComponent(u) : "";
-  botonesCompartir(u ? $("milink").value : "");
+  $("milink").value = location.origin + location.pathname + (u ? "?ref=" + encodeURIComponent(u) : "");
+  botonesCompartir($("milink").value, !!u);
 }
 /* === COMPARTIR DE UN TOQUE: el mensaje ya escrito con su enlace dentro === */
-const MSG = "Estoy en el sorteo de los 100K de Muchamiel: PS5, Xbox o portátil, gratis. Apúntate con mi enlace y los dos sumamos papeletas 👉";
-function botonesCompartir(url){
-  $("compartir").classList.toggle("off", !url);
-  $("cmp-aviso").textContent = url ? "" : "Escribe tu usuario arriba y se activan los botones.";
-  if (!url) return;
+const MSG_YO = "Estoy en el sorteo de los 100K de Muchamiel: PS5, Xbox o portátil, gratis. Apúntate con mi enlace y los dos sumamos papeletas 👉";
+const MSG_GEN = "Muchamiel sortea una PS5, una Xbox o un portátil por los 100K, gratis. Apúntate aquí 👉";
+let MSG = MSG_GEN;
+// los botones funcionan siempre; con usuario, el enlace lleva ?ref= y sus amigos le cuentan
+function botonesCompartir(url, conUsuario){
+  MSG = conUsuario ? MSG_YO : MSG_GEN;
+  $("compartir").classList.remove("off");
+  $("cmp-aviso").textContent = conUsuario ? "" : "Puedes compartirlo ya. Si pones tu usuario arriba, cada amigo que se apunte con tu enlace te da +2.";
   const t = encodeURIComponent(MSG + " " + url), m = encodeURIComponent(MSG), l = encodeURIComponent(url);
   $("c-wa").href = "https://wa.me/?text=" + t;
   $("c-tg").href = "https://t.me/share/url?url=" + l + "&text=" + m;
@@ -448,7 +451,6 @@ if (S.enviado && $("miuser").value) misPapeletas($("miuser").value);
 var ULT = {subs: null, puntos: null};   // lo último que se ha leído: suscriptores y papeletas exactas
 function tarjetaStory(){
   const u = (S.twitch || S.youtube || "").replace(/^@/, "").trim();
-  if (!u) { $("cmp-aviso").textContent = "Escribe tu usuario arriba para hacer tu tarjeta."; return; }
   const pap = ULT.puntos != null ? ULT.puntos : cuenta();
   const subs = ULT.subs || DESDE, meta = 100000;
   const W = 1080, H = 1920, c = document.createElement("canvas"); c.width = W; c.height = H;
@@ -474,7 +476,7 @@ function tarjetaStory(){
     t(String(pap), 1000, 230, oro(820, 1000), 900);
     t(pap === 1 ? "papeleta" : "papeletas", 1080, 60, "#f3eefc", 800);
   } else { t("¡Ya estoy", 900, 110, "#f3eefc", 900); t("dentro!", 1040, 130, oro(920, 1040), 900); }
-  t("@" + u.slice(0, 24), 1150, 44, "#a99fbf", 600);
+  if (u) t("@" + u.slice(0, 24), 1150, 44, "#a99fbf", 600);
   t("🎮 PS5  ·  🕹️ Xbox  ·  💻 Portátil", 1270, 50, "#f3eefc", 800);
   // barra de los 100K
   const bx = 120, bw = W - 240, by = 1360, bh = 40, pct = Math.max(0, Math.min(1, (subs - DESDE) / (meta - DESDE)));
