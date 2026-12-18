@@ -1,5 +1,32 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th",
+  "titulo": "More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th",
+  "resumen": "Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »",
+  "fecha": "2026-12-18T01:18:20+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28",
+  "titulo": "WoW: Forever Hotfixes - December 17, 2026",
+  "resumen": "December 17, 2026 Camping Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff. Classes Mage Arcane Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent. Counterspell now correctly benefits from th…",
+  "fecha": "2026-12-18T01:04:17.609000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384227/should-wow-forever-introduce-raid-consumable-vendors",
+  "titulo": "Should WoW: Forever Introduce Raid Consumable Vendors?",
+  "resumen": "Raids are finally here in WoW: Forever, and there's been lots of community discussion about difficulty, consumables, and what a raid should actually be. Should consumables be added to vendors to reduce the cost? Continue reading »",
+  "fecha": "2026-12-17T21:18:10+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.youtube.com/shorts/anmb2R7rXAc",
   "titulo": "LA MAZMORRA DE NIVEL ALTO MÁS RENTABLE PARA SACAR ORO EN WORLD OF WARCRAFT",
   "resumen": "Conoce todos los detales sobre cómo conseguir algo de oro en WoW Forever con la mazmorra más rentable. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
@@ -65,6 +92,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
   "titulo": "WoW: Forever Hotfixes - December 16, 2026",
+  "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
+  "fecha": "2026-12-17T01:45:41.221000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/27",
+  "titulo": "WoW: Forever Hotfixes - December 17, 2026",
   "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
   "fecha": "2026-12-17T01:45:41.221000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -324,6 +360,15 @@
   "fiabilidad": "oficial"
  },
  {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/26",
+  "titulo": "WoW: Forever Hotfixes - December 17, 2026",
+  "resumen": "December 15, 2026 Classes Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in PvP situations where several abilities were underperforming. …",
+  "fecha": "2026-12-15T21:50:23.043000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
   "url": "https://altertime.es/article/blizzard-aplica-nuevos-nerfeos-a-las-bandas-de-wo-w-forever",
   "titulo": "Blizzard aplica nuevos nerfeos a las bandas de WoW Forever",
   "resumen": "¡No te pierdas todos los cambios que se han descubierto hasta ahora!",
@@ -488,6 +533,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/25",
   "titulo": "WoW: Forever Hotfixes - December 16, 2026",
+  "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
+  "fecha": "2026-12-15T01:09:30.465000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/25",
+  "titulo": "WoW: Forever Hotfixes - December 17, 2026",
   "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
   "fecha": "2026-12-15T01:09:30.465000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -970,59 +1024,5 @@
   "fuente": "Blizzard (mensajes del equipo)",
   "idioma": "en",
   "fiabilidad": "oficial"
- },
- {
-  "url": "https://altertime.es/article/ajustes-a-las-bandas-de-wo-w-forever-10-de-diciembre",
-  "titulo": "Ajustes a las bandas de WoW Forever – 10 de diciembre",
-  "resumen": "¡Conoce todos los cambios que han anunciado recientemente el equipo de Blizzard!",
-  "fecha": "2026-12-10T23:56:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384190/massive-wow-forever-raid-nerfs-to-barrow-deeps-and-hyjal-summit",
-  "titulo": "Massive WoW: Forever Raid Nerfs to Barrow Deeps and Hyjal Summit - 25% Melee Damage Across the Board",
-  "resumen": "Blizzard has pushed massive nerfs to the new raids in WoW: Forever, reducing the health and damage of many enemies in the raids. Continue reading »",
-  "fecha": "2026-12-10T23:22:52+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-adjustments-%E2%80%93-december-10/2446356/1",
-  "titulo": "WoW Forever Raid Adjustments – December 10",
-  "resumen": "It was a blast opening Barrow Deeps, Hyjal Summit, and Onyxia’s Lair yesterday and seeing so many players take their best shot(s) at the new encounters. We followed the proceedings very closely, and we’ve spent the last 24 hours developing some fine tuning for a few of the bosses that need it the…",
-  "fecha": "2026-12-10T23:20:04.173000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/watch?v=ElfWth21F10",
-  "titulo": "CONFIRMADO! BLIZZARD TRAERÁ UNA NUEVA ZONA PARA MÁXIMO NIVEL A WOW FOREVER",
-  "resumen": "Conoce todos los detalles sobre lo que han conversado el equipo de desarrollo en un podcast recientemente. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-10T22:40:49+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384188/taldramir-the-whispering-wood-legendary-now-visible-in-game",
-  "titulo": "Taldramir, the Whispering Wood Legendary Now Visible in Game",
-  "resumen": "The healer legendary, Taldramir, the Whispering Wood, has been revealed! Continue reading »",
-  "fecha": "2026-12-10T22:29:54+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384180/over-300-new-items-discovered-from-the-wow-forevers-newest-raids",
-  "titulo": "Over 300 New Items Discovered from the WoW: Forever's Newest Raids",
-  "resumen": "Over 300 new items were discovered yesterday from WoW: Forever's first raid tier and we're highlighting some of the coolest new items! Continue reading »",
-  "fecha": "2026-12-10T21:43:28+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
  }
 ]
