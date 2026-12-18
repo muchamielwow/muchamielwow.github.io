@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 18-12-2026 02:25 (hora de España)
+# Radar de WoW Forever · actualizado el 18-12-2026 09:01 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -7,6 +7,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 
 - **02:18 · Wowhead (noticias de Forever)** (en, Web especializada): [More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th](https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th) — Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »
 - **02:04 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 17, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28) — December 17, 2026 Camping Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff. Classes Mage Arcane Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent. Counterspell now correctly benefits from th…
+- **01:56 · Wowhead (noticias de Forever)** (en, Web especializada): [Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers](https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers) — Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »
 
 ## 17-12-2026
 
@@ -136,10 +137,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **15:00 · Wowhead (noticias de Forever)** (en, Web especializada): [New Level 60 Only Zone Content Coming in Future Patch](https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch) — During the WoW: Forever podcast, Blizzard has teased a new level 60-only zone coming soon! Continue reading »
 - **14:52 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE OCULTA WORLD OF WARCRAFT FOREVER](https://www.youtube.com/shorts/LNmHYVIswUk) — Conoce todos los detalles sobre un memorial que oculta WoW Forever en Costasur de la mano de AlterTime. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **13:00 · AlterTime (web)** (es, Web especializada): [Descubiertos mas de 300 objetos nuevos en WoW Forever](https://altertime.es/article/descubiertos-mas-de-300-objetos-nuevos-en-wo-w-forever) — ¡No te los pierdas!
-- **04:50 · Wowhead (noticias de Forever)** (en, Web especializada): [World of Warcraft Coming to Secret Level Season 2 on Prime Video](https://www.wowhead.com/news=384193/world-of-warcraft-coming-to-secret-level-season-2-on-prime-video) — Announced at the Game Awards, World of Warcraft is coming to Season 2 of Secret Level on Prime Video! Continue reading »
-- **03:16 · Wowhead (noticias de Forever)** (en, Web especializada): [Reset Cheese Fixed on Drakkisath in UBRS - WoW: Forever Hotfixes for December 10th](https://www.wowhead.com/news=384192/reset-cheese-fixed-on-drakkisath-in-ubrs-wow-forever-hotfixes-for-december-10th) — Blizzard has posted hotfixes for today, which includes removing the reset cheese from the last boss in UBRS and nerfs to Barrow Deeps and Hyjal Summit raids. Continue reading »
-- **03:13 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 10, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-10-2026/2403040/23) — December 10, 2026 Classes Hunter Fixed an issue where Explosive Trap was not hitting consistently on targets. Fixed an issue where Explosive Trap was not able to be present on targets by multiple Hunters at the same time. Fixed an issue where Explosive Trap was not activating Entrapment. Fixed a…
-- **03:13 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 11, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/23) — December 10, 2026 Classes Hunter Fixed an issue where Explosive Trap was not hitting consistently on targets. Fixed an issue where Explosive Trap was not able to be present on targets by multiple Hunters at the same time. Fixed an issue where Explosive Trap was not activating Entrapment. Fixed a…
 
 ## Fuentes que han fallado esta vez
 
