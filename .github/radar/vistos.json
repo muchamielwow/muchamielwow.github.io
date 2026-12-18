@@ -1,5 +1,77 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever",
+  "titulo": "NA Auction House Suddenly Disabled in WoW: Forever",
+  "resumen": "The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »",
+  "fecha": "2026-12-18T19:09:48+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff",
+  "titulo": "Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever",
+  "resumen": "Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »",
+  "fecha": "2026-12-18T18:32:38+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732/8",
+  "titulo": "Please change campfire buffs to not get wiped out by blessing of kings",
+  "resumen": "I have good news! With a hotfix that is now live, Camping buffs are no longer lost when a player receives a similar buff. Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expi…",
+  "fecha": "2026-12-18T18:30:23.556000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly",
+  "titulo": "WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap",
+  "resumen": "Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »",
+  "fecha": "2026-12-18T18:09:20+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all",
+  "titulo": "Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever",
+  "resumen": "Blizzard recently posted massive nerfs for Hyjal Summit, but they didn't apply any nerfs to Elder Minderel in the game. Edit: This has now been fixed. Continue reading »",
+  "fecha": "2026-12-18T15:53:25+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=fyQWJmQ5TLM",
+  "titulo": "EL DOBLE DE PLANTAS Y MÁS LOTO NEGRO EN WOW FOREVER",
+  "resumen": "Conoce todo lo que ha sucedido recientemente con los cambios aplicados por Blizzard a World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-18T15:50:51+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/watch?v=TC5RPGxUHMs",
+  "titulo": "¿Por qué el mar se TRAGÓ esta ciudad trol? Ciudad Anegada WOW FOREVER",
+  "resumen": "Un día el océano se levantó contra una sola ciudad trol, y la leyenda nunca contó el motivo. Ahora la Ciudad Anegada ha vuelto a salir del agua en World of Warcraft, y los suyos dejaron la respuesta grabada en piedra. Esta es la historia de I'lalai, la ciudad perdida de los Gurubashi frente a la…",
+  "fecha": "2026-12-18T15:15:18+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384286/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson",
+  "titulo": "Everything About Warcraft Logs - The PULL 10 Podcast Featuring Vel and Emallson",
+  "resumen": "In the 13th episode of the PULL 10 podcast, Joardee is joined by special guests Emallson and Vel from Warcraft Logs! Continue reading »",
+  "fecha": "2026-12-18T15:00:00+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.youtube.com/shorts/2yrPaPwhkdg",
   "titulo": "CONSIGUE LA MONTURA SECRETA DE WOW FOREVER!",
   "resumen": "Conoce los detalles sobre cómo conseguir la Montura alce de druida gris de Cima Hyjal de la mano de AlterTime en castellano. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
@@ -916,68 +988,5 @@
   "fuente": "Wowhead (noticias de Forever)",
   "idioma": "en",
   "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384197/wow-forever-raids-forever-podcast-midnight-season-3-delves-wow-weekly",
-  "titulo": "WoW: Forever Raids, Forever Podcast, Midnight Season 3 Delves - WoW Weekly",
-  "resumen": "Blizzard has released a recap of the biggest WoW news this week, which includes the WoW: Forever raids, a new WoW: Forever podcast, and details about Midnight Season 3 delves. Continue reading »",
-  "fecha": "2026-12-11T18:19:48+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/esta-semana-en-wow-las-bandas-de-wow-forever-estan-disponibles-el-podcast-de-forever-las-profundidades-de-la-temporada-3-de-midnight-y-mas-cosas",
-  "titulo": "Esta semana en WoW: Las bandas de WoW: Forever están disponibles, el pódcast de Forever, las profundidades de la temporada 3 de Midnight y más cosas",
-  "resumen": "Esta semana en WoW: ¡Las bandas de World of Warcraft: Forever están disponibles! Acompaña a los desarrolladores en su charla sobre la filosofía de diseño y más cosas en el último pódcast de WoW: Forever. ¡Descubre el verdadero precio del poder en nuestro nuevo relato corto «El camino hacia la…",
-  "fecha": "2026-12-11T18:04:03+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/3vwxXeHFLJE",
-  "titulo": "The WoW: Forever design philosophy episode is live!",
-  "resumen": "Full podcast episode available on our channel ▶️",
-  "fecha": "2026-12-11T18:00:29+00:00",
-  "fuente": "World of Warcraft (YouTube oficial)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.wowhead.com/news=384196/mage-and-priest-shields-buffed-in-latest-hotfixes",
-  "titulo": "Mage and Priest Shields Buffed in Latest Hotfixes for WoW: Forever",
-  "resumen": "With hotfixes that are now on live servers, shields from Mages and Priests have been buffed. Continue reading »",
-  "fecha": "2026-12-11T17:56:44+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=Zydsa9U2IeQ",
-  "titulo": "La terrible historia detrás del Templo Sumergido",
-  "resumen": "Ysera hundió en el Pantano de las Penas el templo de un dios sangriento para que nunca volviera. Lo que dejó encerrado ahí abajo fue mucho peor. La historia completa del Templo Sumergido de World of Warcraft. Del imperio Gurubashi y la guerra contra Hakkar el Cazador de Almas, a los Atal'ai que…",
-  "fecha": "2026-12-11T16:45:37+00:00",
-  "fuente": "Kodda (lore)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://altertime.es/article/recompensas-de-la-reputacion-de-los-observadores-en-wo-w-forever",
-  "titulo": "Recompensas de la reputación de Los Observadores en WoW Forever",
-  "resumen": "¡Te contamos las novedades!",
-  "fecha": "2026-12-11T16:00:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=Mc6kulXQEy8",
-  "titulo": "BLIZZARD FULMINA LA DIFICULTAD DE LAS BANDAS EN WOW FOREVER",
-  "resumen": "Conoce todos los detalles sobre los cambios que han aplicado a las bandas de World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-11T15:27:54+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
  }
 ]
