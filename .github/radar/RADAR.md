@@ -1,10 +1,11 @@
-# Radar de WoW Forever · actualizado el 18-12-2026 09:01 (hora de España)
+# Radar de WoW Forever · actualizado el 18-12-2026 15:55 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 18-12-2026
 
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE LA MONTURA SECRETA DE WOW FOREVER!](https://www.youtube.com/shorts/2yrPaPwhkdg) — Conoce los detalles sobre cómo conseguir la Montura alce de druida gris de Cima Hyjal de la mano de AlterTime en castellano. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **02:18 · Wowhead (noticias de Forever)** (en, Web especializada): [More Mana Potions and Herbalism Changes - WoW: Forever Hotfixes for December 17th](https://www.wowhead.com/news=384290/more-mana-potions-and-herbalism-changes-wow-forever-hotfixes-for-december-17th) — Blizzard has announced hotfixes for today, which include more mana potion drops and herbalism changes! Continue reading »
 - **02:04 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 17, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/28) — December 17, 2026 Camping Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff. Classes Mage Arcane Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent. Counterspell now correctly benefits from th…
 - **01:56 · Wowhead (noticias de Forever)** (en, Web especializada): [Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers](https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers) — Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »
@@ -134,9 +135,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **17:45 · Kodda (lore)** (es, Creador de contenido): [La terrible historia detrás del Templo Sumergido](https://www.youtube.com/watch?v=Zydsa9U2IeQ) — Ysera hundió en el Pantano de las Penas el templo de un dios sangriento para que nunca volviera. Lo que dejó encerrado ahí abajo fue mucho peor. La historia completa del Templo Sumergido de World of Warcraft. Del imperio Gurubashi y la guerra contra Hakkar el Cazador de Almas, a los Atal'ai que…
 - **17:00 · AlterTime (web)** (es, Web especializada): [Recompensas de la reputación de Los Observadores en WoW Forever](https://altertime.es/article/recompensas-de-la-reputacion-de-los-observadores-en-wo-w-forever) — ¡Te contamos las novedades!
 - **16:27 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD FULMINA LA DIFICULTAD DE LAS BANDAS EN WOW FOREVER](https://www.youtube.com/watch?v=Mc6kulXQEy8) — Conoce todos los detalles sobre los cambios que han aplicado a las bandas de World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **15:00 · Wowhead (noticias de Forever)** (en, Web especializada): [New Level 60 Only Zone Content Coming in Future Patch](https://www.wowhead.com/news=384185/new-level-60-only-zone-content-coming-in-future-patch) — During the WoW: Forever podcast, Blizzard has teased a new level 60-only zone coming soon! Continue reading »
-- **14:52 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE OCULTA WORLD OF WARCRAFT FOREVER](https://www.youtube.com/shorts/LNmHYVIswUk) — Conoce todos los detalles sobre un memorial que oculta WoW Forever en Costasur de la mano de AlterTime. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **13:00 · AlterTime (web)** (es, Web especializada): [Descubiertos mas de 300 objetos nuevos en WoW Forever](https://altertime.es/article/descubiertos-mas-de-300-objetos-nuevos-en-wo-w-forever) — ¡No te los pierdas!
 
 ## Fuentes que han fallado esta vez
 
