@@ -2,6 +2,15 @@
  "fuente": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts",
  "avisos": [
   {
+   "id": 2455660,
+   "titulo": "A Letter From the WoW Forever Team",
+   "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660",
+   "autor": "Kaivax",
+   "fecha": "2026-12-19T01:26:25.028Z",
+   "resumen": "Greetings! As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to…",
+   "foro": "Forever"
+  },
+  {
    "id": 2452302,
    "titulo": "WoW: Forever Additional Raid Adjustments - December 16",
    "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
@@ -98,15 +107,6 @@
    "autor": "BlizzardEntertainment",
    "fecha": "2026-12-04T18:00:16.628Z",
    "resumen": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore…",
-   "foro": "Noticias"
-  },
-  {
-   "id": 2437911,
-   "titulo": "World of Warcraft: Forever Raids Go Live December 9",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911",
-   "autor": "BlizzardEntertainment",
-   "fecha": "2026-12-03T20:00:25.286Z",
-   "resumen": "[World of Warcraft: Forever Raids Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how…",
    "foro": "Noticias"
   }
  ]
