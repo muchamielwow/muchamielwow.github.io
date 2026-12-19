@@ -1,5 +1,41 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
+  "titulo": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
+  "resumen": "The latest Forever hotfixes have been announced, and they include a fix for Paladins and Warlocks who were missing their free apprentice riding skill. Continue reading »",
+  "fecha": "2026-12-19T01:52:49+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
+  "titulo": "Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team",
+  "resumen": "The WoW Forever team has made a statement, noting that the frequency and magnitude of recent changes will not be the norm going forwards. Continue reading »",
+  "fecha": "2026-12-19T01:28:19+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
+  "titulo": "A Letter From the WoW Forever Team",
+  "resumen": "Greetings! As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to take a moment to let you know that it’s our intention that the magnitude and freq…",
+  "fecha": "2026-12-19T01:26:25.028000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29",
+  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
+  "resumen": "December 18, 2026 Camping Camping buffs are no longer lost when a player receives a similar buff. Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expire…",
+  "fecha": "2026-12-19T01:17:20.721000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
   "url": "https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops",
   "titulo": "Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops",
   "resumen": "Here are all the recent items that have been discovered from the raids, including an item that doubles healing power after standing still for 5 seconds! Continue reading »",
@@ -117,6 +153,15 @@
   "fiabilidad": "oficial"
  },
  {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/28",
+  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
+  "resumen": "December 17, 2026 Camping Fixed an issue where Leader of the Pack and Moonkin Aura were stacking with the Camp Chair camping buff. Classes Mage Arcane Arcane Wrath now correctly benefits from the Gnome racial Eureka! and the Arcane Subtlety talent. Counterspell now correctly benefits from th…",
+  "fecha": "2026-12-18T01:04:17.609000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
   "url": "https://www.wowhead.com/news=384289/massive-buffs-to-herbalism-in-wow-forever-black-lotus-from-random-flowers",
   "titulo": "Massive Buffs to Herbalism in WoW: Forever - Black Lotus from Random Flowers",
   "resumen": "Herbalism has just received a massive buff in WoW: Forever, as Black Lotus is dropping from random flowers and nodes are granting more herbs! Continue reading »",
@@ -209,6 +254,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/27",
   "titulo": "WoW: Forever Hotfixes - December 17, 2026",
+  "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
+  "fecha": "2026-12-17T01:45:41.221000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/27",
+  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
   "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
   "fecha": "2026-12-17T01:45:41.221000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -477,6 +531,15 @@
   "fiabilidad": "oficial"
  },
  {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/26",
+  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
+  "resumen": "December 15, 2026 Classes Developers’ notes: We previewed the following class changes on Friday, December 11, as an effort to improve the healing of three classes who have fallen behind in group content, as well as a pass on Warriors in PvP situations where several abilities were underperforming. …",
+  "fecha": "2026-12-15T21:50:23.043000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
   "url": "https://altertime.es/article/blizzard-aplica-nuevos-nerfeos-a-las-bandas-de-wo-w-forever",
   "titulo": "Blizzard aplica nuevos nerfeos a las bandas de WoW Forever",
   "resumen": "¡No te pierdas todos los cambios que se han descubierto hasta ahora!",
@@ -650,6 +713,15 @@
  {
   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/25",
   "titulo": "WoW: Forever Hotfixes - December 17, 2026",
+  "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
+  "fecha": "2026-12-15T01:09:30.465000+00:00",
+  "fuente": "Blizzard (mensajes del equipo)",
+  "idioma": "en",
+  "fiabilidad": "oficial"
+ },
+ {
+  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/25",
+  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
   "resumen": "December 14, 2026 Classes Mage Winter’s Chill’s chance to apply with Frostbolt is based on the cast time of the Frostbolt spell compared to the maximum cast time of Frostbolt. Developers’ notes: This means that a 1-second cast Frostbolt has a 40% chance to apply Winter’s Chill if talented into …",
   "fecha": "2026-12-15T01:09:30.465000+00:00",
   "fuente": "Blizzard (mensajes del equipo)",
@@ -871,95 +943,5 @@
   "fuente": "Blizzard (mensajes del equipo)",
   "idioma": "en",
   "fiabilidad": "oficial"
- },
- {
-  "url": "https://altertime.es/article/correcciones-en-vivo-de-wo-w-forever-del-11-12-de-diciembre-de-2026",
-  "titulo": "Correcciones en vivo de WoW Forever del 11/12 de diciembre de 2026",
-  "resumen": "¡Conoce todos los cambios aplicados a WoW Forever en castellano!",
-  "fecha": "2026-12-12T03:01:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/blizzard-mejorara-el-botin-de-las-bandas-de-wo-w-forever-el-proximo-14-de-diciembre",
-  "titulo": "Blizzard mejorará el botín de las bandas de WoW Forever el próximo 14 de diciembre",
-  "resumen": "¡No te pierdas todo lo que ha mencionado Blizzard recientemente!",
-  "fecha": "2026-12-12T02:37:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384203/more-changes-to-anara-chillwind-in-hyjal-summit-wow-forever-hotfixes-for",
-  "titulo": "More Changes to Anara Chillwind in Hyjal Summit - WoW: Forever Hotfixes for December 11th",
-  "resumen": "Blizzard has posted hotfixes for today, which include more changes to the Anara Chillwind encounter in Hyjal Summit. Continue reading »",
-  "fecha": "2026-12-12T02:24:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384202/blizzard-increasing-item-level-of-some-drops-in-barrow-deeps-and-hyjal-summit",
-  "titulo": "Blizzard Increasing Item Level of Some Drops in Barrow Deeps and Hyjal Summit Raids",
-  "resumen": "Blizzard has announced that they are improving the item level of drops in the latter half of Barrow Deeps and Hyjal Summit, and improving the usefulness of items in the first half of the raids. Continue reading »",
-  "fecha": "2026-12-12T01:37:25+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-raid-items-update-incoming/2447823/1",
-  "titulo": "WoW Forever Raid Items Update Incoming",
-  "resumen": "As soon as players began finishing the encounters in the new raids, we started to see a great deal of feedback on the desirability and usefulness of the loot that was dropping. This caused us to work to see where we can make improvements to raid drops so that many of them could be a better fit for…",
-  "fecha": "2026-12-12T01:35:54.070000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-11-2026/2403040/24",
-  "titulo": "WoW: Forever Hotfixes - December 11, 2026",
-  "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
-  "fecha": "2026-12-12T01:07:21.021000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-14-2026/2403040/24",
-  "titulo": "WoW: Forever Hotfixes - December 14, 2026",
-  "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
-  "fecha": "2026-12-12T01:07:21.021000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040/24",
-  "titulo": "WoW: Forever Hotfixes - December 15, 2026",
-  "resumen": "December 11, 2026 Classes Developers’ notes: Several damage absorb spells and Drain Life have been increased in effectiveness for their lower-rank versions, to better reflect current player Health calculations. The intent is to improve leveling gameplay without increasing player power at level 60…",
-  "fecha": "2026-12-12T01:07:21.021000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.youtube.com/watch?v=EeQpA2eX_a4",
-  "titulo": "NERFEO HISTÓRICO A LOS CONSUMIBLES DE WOW FOREVER",
-  "resumen": "Conoce todos los cambios que ha anunciado Blizzard recientemente a todos los consumibles a WoW Forever: Primera declaración: https://altertime.es/article/blizzard-reducira-los-materiales-necesarios-para-fabricar-consumibles-en-wo-w-forever Todos cambios:…",
-  "fecha": "2026-12-11T23:41:24+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384201/undermine-supply-crates-now-drop-more-valuable-rewards",
-  "titulo": "Undermine Supply Crates Now Drop More Valuable Rewards",
-  "resumen": "The Undermine Supply Crates bought with Reals are now much more lucrative and can now drop Dark Runes and Death Lotus! Continue reading »",
-  "fecha": "2026-12-11T23:36:28+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
  }
 ]
