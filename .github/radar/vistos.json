@@ -1,5 +1,14 @@
 [
  {
+  "url": "https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series",
+  "titulo": "Xbox Announces Warcraft Television Series in Development",
+  "resumen": "Xbox has announced that a Warcraft television series is in the works! This series will be produced by Kilter Films, known for producing the popular TV series Westworld and Fallout. Continue reading »",
+  "fecha": "2026-12-19T06:24:25+00:00",
+  "fuente": "Wowhead (noticias de Forever)",
+  "idioma": "en",
+  "fiabilidad": "web"
+ },
+ {
   "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
   "titulo": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
   "resumen": "The latest Forever hotfixes have been announced, and they include a fix for Paladins and Warlocks who were missing their free apprentice riding skill. Continue reading »",
@@ -898,50 +907,5 @@
   "fuente": "AlterTime WoW Forever (YouTube)",
   "idioma": "es",
   "fiabilidad": "creador"
- },
- {
-  "url": "https://altertime.es/article/las-libranzas-de-artesano-dejan-de-ser-diarias-y-dan-mas-reputacion-en-wo-w-forever",
-  "titulo": "Las libranzas de artesano dejan de ser diarias y dan más reputación en WoW Forever",
-  "resumen": "¡Conoce ahora todo lo que puedes conseguir con las libranzas de artesano tras el cambio!",
-  "fecha": "2026-12-12T10:00:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://altertime.es/article/blizzard-anuncia-importantes-mejoras-para-cuatro-clases-de-wo-w-forever-15-16-de-diciembre",
-  "titulo": "Blizzard anuncia importantes mejoras para cuatro clases de WoW Forever (15/16 de diciembre)",
-  "resumen": "¡No te pierdas todos los cambios que ha anunciado recientemente Blizzard para las clases en WoW Forever!",
-  "fecha": "2026-12-12T09:01:00+00:00",
-  "fuente": "AlterTime (web)",
-  "idioma": "es",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384207/holy-paladin-and-restoration-shaman-buffs-coming-next-week-upcoming-wow-forever",
-  "titulo": "Holy Paladin, Restoration Shaman and Warrior Buffs Coming Next Week - Upcoming WoW: Forever Class Tuning Incoming",
-  "resumen": "Blizzard has announced some large Holy Paladin and Restoration Shaman buffs coming next week, alongside some warrior buffs. Continue reading »",
-  "fecha": "2026-12-12T05:56:26+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2",
-  "titulo": "WoW Forever Class Tuning Incoming - December 15",
-  "resumen": "We’re working on shoring up Warrior performance, especially in PvP situations where several spells are underperforming. With scheduled weekly maintenance next week, we’ll make the following changes. Classes Warrior Arms Spearing Strike now generates 15 Rage (was a 15 Rage cost). Spearing Strike…",
-  "fecha": "2026-12-12T05:56:24.500000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1",
-  "titulo": "WoW Forever Class Tuning Incoming - December 15",
-  "resumen": "With scheduled weekly maintenance next week, we’re looking improve the healing of three classes who have fallen behind in group content at max level. Classes Paladin Holy Shock base healing (before spell power) increased by 100%. Oath of Light bonus to Holy Shock increased by 74%, making the bon…",
-  "fecha": "2026-12-12T05:55:21.882000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
  }
 ]
