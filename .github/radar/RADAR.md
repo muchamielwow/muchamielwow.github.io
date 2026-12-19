@@ -1,10 +1,12 @@
-# Radar de WoW Forever · actualizado el 19-12-2026 11:38 (hora de España)
+# Radar de WoW Forever · actualizado el 19-12-2026 16:49 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 19-12-2026
 
+- **16:00 · Kodda (lore)** (es, Creador de contenido): [¿Qué pasó realmente en Uldaman? La verdad revelada](https://www.youtube.com/watch?v=f6UDgLYJkEg) — Los enanos de Forjaz bajaron a Uldaman buscando su origen, y lo que despertaron acabó con casi toda la expedición. Pero ¿para qué levantaron los titanes una cámara así en World of Warcraft, y a quién dejaron dormido dentro? De la nota de Grez Piemartillo y el prospector Ryedol a la cámara de los…
+- **15:18 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL COLECCIONABLE QUE TE DARÁ UNA BUENA CANTIDAD DE ORO EN WOW FOREVER](https://www.youtube.com/shorts/j7yIhjeUPag) — Conoce todos los detalles sobre cómo conseguir uno de los dragones mascotas en WoW Forever para unirlo a la colección o comprarlo por algo de oro. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
 - **07:24 · Wowhead (noticias de Forever)** (en, Web especializada): [Xbox Announces Warcraft Television Series in Development](https://www.wowhead.com/news=384308/xbox-announces-warcraft-television-series) — Xbox has announced that a Warcraft television series is in the works! This series will be produced by Kilter Films, known for producing the popular TV series Westworld and Fallout. Continue reading »
 - **02:52 · Wowhead (noticias de Forever)** (en, Web especializada): [Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes](https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes) — The latest Forever hotfixes have been announced, and they include a fix for Paladins and Warlocks who were missing their free apprentice riding skill. Continue reading »
 - **02:28 · Wowhead (noticias de Forever)** (en, Web especializada): [Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team](https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from) — The WoW Forever team has made a statement, noting that the frequency and magnitude of recent changes will not be the norm going forwards. Continue reading »
@@ -125,8 +127,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 ## 12-12-2026
 
 - **17:00 · Kodda (lore)** (es, Creador de contenido): [Qué hay REALMENTE Monte HYJAL?](https://www.youtube.com/watch?v=ZnkLq9X-Ijo) — Malfurion salvó Hyjal y el mundo entero se lo agradece. Un elfo de miles de años no: lleva desde entonces culpándole de lo que perdió ese día, y ahora es el último jefe de la banda nueva de World of Warcraft: Forever. Valdrus, el Rey Salvaje, reúne al Pacto Endrino junto a una hoguera en el Monte…
-- **16:16 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD MEJORA LAS CLASES Y LOS OBJETOS DE BANDA EN WOW FOREVER](https://www.youtube.com/watch?v=dOuckKkZ9OI) — Conoce todos los detalles con todos los cambios anunciados por Blizzard para WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime…
-- **14:06 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE UN EXTRA DE ORO EN WOW FOREVER CON ESTOS CAJONES](https://www.youtube.com/shorts/AL5kdCikNzA) — Conoce una de las formas de conseguir oro en WoW Forever de forma sencilla. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime Web:…
 
 ## Fuentes que han fallado esta vez
 
