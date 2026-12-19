@@ -196,7 +196,7 @@
   <h2>1 · YouTube y Twitch <em>(lo que más suma)</em></h2>
   <div id="extra"></div>
 
-  <h2>2 · Sígueme en el resto <em>(una vez)</em></h2>
+  <h2>2 · Historias y el resto de redes <em>(una vez)</em></h2>
   <div id="redes"></div>
 
   <h2>3 · Cada día de directo <em>(+1 al día)</em></h2>
@@ -252,7 +252,7 @@
         <li><b>Fechas:</b> desde el anuncio hasta que el canal de YouTube @muchamiel llegue a 100.000 suscriptores, y como muy tarde el 30/04/2027 a las 23:59 (hora peninsular). Si no se llega, se sortea igual ese día.</li>
         <li><b>Quién:</b> cualquier persona de cualquier país. Menores, con permiso de su padre, madre o tutor, que recibe el premio. Una persona, una participación (mismo usuario de Twitch o YouTube): las multicuentas se descalifican.</li>
         <li><b>Gratis:</b> nada de pago es obligatorio y los puntos de pago se pueden igualar gratis viniendo a los directos (palabra diaria).</li>
-        <li><b>Puntos</b> (1 punto = 1 papeleta): seguir en Twitch 3 y en YouTube 3; Kick/TikTok/Instagram/X/Facebook/Discord 1 cada una; palabra del directo (!palabra en el chat) 1 por día distinto, puesta ese mismo día; sub de Twitch 10/20/50 por mes (Prime o nivel 1/nivel 2/nivel 3), según la lista del último día de cada mes; 10 por cada sub regalada en Twitch; 2 por amigo invitado, sin límite, que se apunte con tu enlace o usuario y siga en TODAS las redes, YouTube incluido (si no, no cuenta). Los usuarios tienen que ser los tuyos. Si ya me seguías o ya estabas suscrito antes del sorteo, cuenta igual.</li>
+        <li><b>Puntos</b> (1 punto = 1 papeleta): seguir en Twitch 3 y en YouTube 3; Kick/TikTok/Instagram/X/Facebook/Discord 1 cada una; subir el sorteo a tus historias de Instagram mencionando a @muchamiel_ 3, una vez; palabra del directo (!palabra en el chat) 1 por día distinto, puesta ese mismo día; sub de Twitch 10/20/50 por mes (Prime o nivel 1/nivel 2/nivel 3), según la lista del último día de cada mes; 10 por cada sub regalada en Twitch; 2 por amigo invitado, sin límite, que se apunte con tu enlace o usuario y siga en TODAS las redes, YouTube incluido (si no, no cuenta). Los usuarios tienen que ser los tuyos. Si ya me seguías o ya estabas suscrito antes del sorteo, cuenta igual.</li>
         <li><b>Premio a elegir:</b> PS5 Digital, Xbox Series S o portátil, hasta 500 € IVA incluido. No se cambia por dinero. Fuera de España, mismo tope con envío e impuestos.</li>
         <li><b>Sorteo</b> en directo en twitch.tv/muchamiel, al azar con tantas papeletas como puntos, más 5 suplentes. Se comprueba que el ganador sigue en las redes que marcó y, si tiene puntos por amigos, que esos amigos también.</li>
         <li><b>Ganador:</b> tiene 7 días para escribir desde su cuenta (susurro de Twitch a muchamiel, Discord o muchamielcc@gmail.com) con el premio elegido y sus datos de envío; si no, pasa al suplente. Envío a cargo del organizador.</li>
@@ -307,6 +307,9 @@ const REDES = [
   {id:"facebook", nom:"Seguir en Facebook",      sub:"página Muchamiel",          pts:1, url:"https://www.facebook.com/profile.php?id=61595512418363", col:"#1877f2", opc:"Facebook (página Muchamiel)"},
   {id:"discord",  nom:"Entrar al Discord",       sub:"discord.gg/U8VkN5yXJ8",     pts:1, url:"https://discord.gg/U8VkN5yXJ8", col:"#5865f2", opc:"Discord (discord.gg/U8VkN5yXJ8)"}
 ];
+const OTRAS = [   // tareas que no son seguir (no cuentan para «sigue en todo»)
+  {id:"historia", nom:"Súbelo a tus historias de Instagram", sub:"pulsa, sube tu tarjeta y menciona a @muchamiel_", pts:3, url:"https://www.instagram.com/muchamiel_", col:"linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)", ico:"instagram", opc:"Historia de Instagram (mencionando a @muchamiel_)"}
+];
 const EXTRA = [
   {id:"subtw", nom:"Suscripción en Twitch (Prime vale)", sub:"cada mes · nivel 2: +20 · nivel 3: +50 · se suma solo al comprobarlo", pts:"+10", url:"https://www.twitch.tv/subs/muchamiel", col:"#9146ff", ico:"twitch"},
   {id:"regalo", nom:"Regalar subs en Twitch", sub:"por cada sub que regales · se suma solo al comprobarlo", pts:"+10/sub", url:"https://www.twitch.tv/muchamiel", col:"#9146ff", ico:"twitch"}
@@ -328,17 +331,18 @@ function pinta(cont, t, base){
     <span class="que"><b>${t.nom}</b><span>${t.sub}</span></span>
     <span class="pts">${typeof t.pts==="number" ? "+"+t.pts : t.pts}</span>
     <span class="check">✓</span>`;
-  a.addEventListener("click", () => {
+  a.addEventListener("click", ev => {
     if (pago) return;
+    if (t.id === "historia") { ev.preventDefault(); tarjetaStory(); }
     if (!S.hechas[t.id]) { S.hechas[t.id] = true; guardar();
       a.classList.add("hecha","pop"); setTimeout(()=>a.classList.remove("pop"),400); cuenta(); }
   });
   cont.appendChild(a);
 }
 // arriba: YouTube gratis, YouTube pago, Twitch gratis, Twitch pago; abajo el resto de redes
-const por = id => REDES.concat(EXTRA).find(t => t.id === id);
+const por = id => REDES.concat(EXTRA, OTRAS).find(t => t.id === id);
 ["youtube","twitch","subtw","regalo"].forEach(id => pinta(document.getElementById("extra"), por(id)));
-REDES.filter(t => t.id !== "youtube" && t.id !== "twitch").forEach(t => pinta(document.getElementById("redes"), t));
+OTRAS.concat(REDES.filter(t => t.id !== "youtube" && t.id !== "twitch")).forEach(t => pinta(document.getElementById("redes"), t));
 
 const $ = id => document.getElementById(id);
 ["twitch","youtube","correo","invito"].forEach(k => { $(k).value = S[k] || ""; $(k).addEventListener("input", () => { S[k] = $(k).value.trim(); guardar(); milink(); }); });
@@ -384,11 +388,11 @@ $("c-mas").onclick = () => {   // en el móvil abre el menú de compartir (Insta
 $("copiar").onclick = () => { $("milink").select(); navigator.clipboard && navigator.clipboard.writeText($("milink").value); $("copiar").textContent = "¡Copiado!"; setTimeout(()=>$("copiar").textContent="Copiar",1500); };
 
 function cuenta(){
-  const redes = REDES.filter(t => S.hechas[t.id]);
+  const redes = REDES.concat(OTRAS).filter(t => S.hechas[t.id]);
   let p = redes.reduce((s,t)=>s+t.pts,0);
   if ($("palabra").value.trim()) p += 1;
   $("puntos").textContent = p;
-  const n = redes.length, tot = REDES.length;
+  const n = redes.length, tot = REDES.length + OTRAS.length;
   $("cuantas").textContent = `${n} de ${tot} tareas`;
   $("sinapuntar").style.display = S.enviado ? "none" : "block";
   $("barra").style.width = Math.round(n/tot*100) + "%";
@@ -406,7 +410,7 @@ $("enviar").onclick = () => {
   const add = (n,v) => { const i = document.createElement("input"); i.name = n; i.value = v; f.appendChild(i); };
   add("emailAddress", S.correo);
   add(E.twitch, S.twitch); add(E.youtube, S.youtube);
-  REDES.filter(t => S.hechas[t.id]).forEach(t => add(E.redes, t.opc));
+  REDES.concat(OTRAS).filter(t => S.hechas[t.id]).forEach(t => add(E.redes, t.opc));
   add(E.palabra, $("palabra").value.trim());
   add(E.invito, S.invito || "");
   add(E.bases, "He leído y acepto las bases");
