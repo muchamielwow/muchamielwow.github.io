@@ -202,7 +202,11 @@
   <h2>3 · Cada día de directo <em>(+1 al día)</em></h2>
   <div class="caja">
     <p>Entra a mi directo y escribe <b style="color:var(--txt)">!palabra</b> en el chat: te sale la palabra secreta de hoy. Ponla aquí ese mismo día y suma 1 papeleta más. Vuelve todos los días.</p>
-    <input type="text" id="palabra" placeholder="Palabra secreta de hoy" autocomplete="off">
+    <div class="fila">
+      <input type="text" id="palabra" placeholder="Palabra secreta de hoy" autocomplete="off">
+      <button class="btn2" id="enviarpal" type="button">✅ Enviar palabra</button>
+    </div>
+    <p id="avisopal" style="margin:8px 0 0"></p>
   </div>
 
   <h2>4 · Invita amigos</h2>
@@ -398,6 +402,38 @@ function cuenta(){
   $("barra").style.width = Math.round(n/tot*100) + "%";
   return p;
 }
+
+/* palabra del día con su propio botón: manda la misma participación de siempre con la palabra (cuenta 1 por día y usuario) */
+$("enviarpal").onclick = () => {
+  const av = $("avisopal"), pal = $("palabra").value.trim();
+  av.style.color = ""; av.textContent = "";
+  if (!pal) { av.textContent = "Escribe primero la palabra secreta de hoy (!palabra en el chat del directo)."; $("palabra").focus(); return; }
+  const listo = (S.twitch || S.youtube) && /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(S.correo || "") && S.bases;
+  if (!S.enviado || !listo) {
+    av.textContent = "Aún no estás apuntado: rellena el paso 5 y pulsa APUNTARME (la palabra va incluida).";
+    $("form").scrollIntoView({behavior:"smooth", block:"center"}); return;
+  }
+  const f = document.createElement("form");
+  f.method = "POST"; f.action = FORM; f.target = "destino"; f.style.display = "none";
+  const add = (n,v) => { const i = document.createElement("input"); i.name = n; i.value = v; f.appendChild(i); };
+  add("emailAddress", S.correo);
+  add(E.twitch, S.twitch); add(E.youtube, S.youtube);
+  REDES.concat(OTRAS).filter(t => S.hechas[t.id]).forEach(t => add(E.redes, t.opc));
+  add(E.palabra, pal);
+  add(E.invito, S.invito || "");
+  add(E.bases, "He leído y acepto las bases");
+  document.body.appendChild(f);
+  const b = $("enviarpal"); b.disabled = true; b.textContent = "Enviando…";
+  let ok = false;
+  $("destino").onload = () => { if (ok) return; ok = true;
+    b.disabled = false; b.textContent = "✅ Enviar palabra";
+    av.style.color = "#5fd38d";
+    av.textContent = "¡Hecho! Palabra de hoy enviada: +1 papeleta. Vuelve mañana con la nueva.";
+    $("miuser").value = S.twitch || S.youtube; setTimeout(() => misPapeletas($("miuser").value), 4000);
+  };
+  f.submit();
+  setTimeout(() => { if (!ok) { b.disabled = false; b.textContent = "✅ Enviar palabra"; av.textContent = "No se ha podido enviar. Prueba otra vez en un momento."; } }, 15000);
+};
 
 $("enviar").onclick = () => {
   const av = $("aviso"); av.textContent = "";
