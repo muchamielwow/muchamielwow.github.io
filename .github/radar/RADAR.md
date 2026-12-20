@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 20-12-2026 02:48 (hora de España)
+# Radar de WoW Forever · actualizado el 20-12-2026 08:55 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -127,4 +127,11 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 
 ## Fuentes que han fallado esta vez
 
+- World of Warcraft (YouTube oficial): HTTP Error 503: Service Unavailable
+- Wowhead (YouTube): HTTP Error 503: Service Unavailable
+- MrGM: HTTP Error 503: Service Unavailable
+- Quissy: HTTP Error 503: Service Unavailable
+- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
+- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
+- Kodda (lore): HTTP Error 503: Service Unavailable
