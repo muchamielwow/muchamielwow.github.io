@@ -2,31 +2,31 @@
  "fuente": "https://us.forums.blizzard.com/en/wow/groups/blizzard-tracker/posts",
  "avisos": [
   {
-   "id": 2438880,
-   "titulo": "Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW…",
-   "url": "https://us.forums.blizzard.com/en/wow/t/discover-midnight-echoes-of-the-worldcore-talebound-the-wow-forever-podcast-and-more-in-wow%E2%80%A6/2438880",
-   "autor": "BlizzardEntertainment",
-   "fecha": "2026-12-04T18:00:16.628Z",
-   "resumen": "[Discover Midnight: Echoes of the Worldcore, Talebound, the WoW: Forever Podcast, and More in WoW Weekly] Midnight: Echoes of the Worldcore is live! Head back to Dornogal to learn what’s beneath the Coreway, explore…",
-   "foro": "Noticias"
-  },
-  {
-   "id": 2437911,
-   "titulo": "World of Warcraft: Forever Raids Go Live December 9",
-   "url": "https://us.forums.blizzard.com/en/wow/t/world-of-warcraft-forever-raids-go-live-december-9/2437911",
-   "autor": "BlizzardEntertainment",
-   "fecha": "2026-12-03T20:00:25.286Z",
-   "resumen": "[World of Warcraft: Forever Raids Go Live December 9] Barrow Deeps, Hyjal Summit, and Onyxia’s Lair unlock in World of Warcraft: Forever on December 9 at 3:00 pm PST globally. Learn where to find each level 60 raid, how…",
-   "foro": "Noticias"
-  },
-  {
-   "id": 2437758,
-   "titulo": "The WoW Forever Podcast: Episode 9 - Get Ready for Raiding ft. ‪@Joardee",
-   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-podcast-episode-9-get-ready-for-raiding-ft-%E2%80%AAjoardee/2437758",
+   "id": 2455660,
+   "titulo": "A Letter From the WoW Forever Team",
+   "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660",
    "autor": "Kaivax",
-   "fecha": "2026-12-03T18:02:05.737Z",
-   "resumen": "[Get Ready for Raiding ft. @Joardee | Episode 9 - The WoW: Forever Podcast]",
+   "fecha": "2026-12-19T01:26:25.028Z",
+   "resumen": "Greetings! As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to…",
    "foro": "Forever"
+  },
+  {
+   "id": 2452302,
+   "titulo": "WoW: Forever Additional Raid Adjustments - December 16",
+   "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302",
+   "autor": "Kaivax",
+   "fecha": "2026-12-16T02:13:28.609Z",
+   "resumen": "Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply,…",
+   "foro": "Forever"
+  },
+  {
+   "id": 2452142,
+   "titulo": "The WoW Forever Patch 1.60.2 Public Test Realm",
+   "url": "https://us.forums.blizzard.com/en/wow/t/the-wow-forever-patch-1602-public-test-realm/2452142",
+   "autor": "Kaivax",
+   "fecha": "2026-12-16T00:04:43.476Z",
+   "resumen": "Today, we’ve opened the WoW Forever 1.60.2 PTR for testing of upcoming WoW Forever content. To get started testing the PTR, first install its unique client by going to your Battle.net Launcher app, selecting the WoW…",
+   "foro": "Noticias"
   }
  ]
 }
