@@ -4,6 +4,7 @@ Una lista por directo, la más nueva arriba. La hace sola la tarea «Mejores mom
 
 | Directo | Lista | Momentos |
 |---|---|---|
+| 19-12-2026 21:26 | [2026-12-19-twitch](2026-12-19-twitch.md) | 1 |
 | 18-12-2026 22:45 | [2026-12-18-twitch](2026-12-18-twitch.md) | 10 |
 | 17-12-2026 22:00 | [2026-12-17-twitch](2026-12-17-twitch.md) | 17 |
 | 16-12-2026 17:16 | [[LIVE🔴] HOY RAID STREAMER CON SALSEO POR EL LOOT, VUELVE DRAMA⚔️ 0 LLOROS VIVA EL WOW⚔️ | MUCHAMIEL](2026-12-16--XXDYFug8Tw.md) | 9 |
