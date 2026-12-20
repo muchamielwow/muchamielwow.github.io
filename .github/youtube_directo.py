@@ -44,7 +44,8 @@ def suscriptores():
                                  'Accept-Language': 'es-ES,es;q=0.9', 'Cookie': 'CONSENT=YES+1; SOCS=CAI'})
     with urllib.request.urlopen(req, timeout=30) as r:
         h = r.read().decode('utf-8', 'replace')
-    m = re.search(r'"content":"([\d.,]+)\s*(K|M|mil)?\s*suscriptores"', h)
+    # 20-12: YouTube lo pasó de "content":"83,1 K suscriptores" a "accessibilityLabel":"89,5 mil suscriptores y 4 K vídeos"; valen los dos
+    m = re.search(r'"(?:content|accessibilityLabel)":"([\d.,]+)\s*(K|M|mil)?\s*suscriptores\b', h)
     if not m:
         return 0
     n = float(m[1].replace('.', '').replace(',', '.')) if m[2] else float(m[1].replace('.', '').replace(',', ''))
