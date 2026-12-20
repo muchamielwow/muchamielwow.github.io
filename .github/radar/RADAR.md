@@ -1,10 +1,12 @@
-# Radar de WoW Forever · actualizado el 20-12-2026 15:22 (hora de España)
+# Radar de WoW Forever · actualizado el 20-12-2026 20:14 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 20-12-2026
 
+- **17:36 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD HA SECUESTRADO MI PERSONAJE EN WOW FOREVER](https://www.youtube.com/watch?v=u98Qvm7S_RU) — Conoce y no te pierdas un error bastante importante sobre WoW Forever y las mejores guías para derrotar los encuentros de banda. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
+- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement](https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions) — Taliesin and Evitel check out the latest news for both Forever and Retail, take a look at what's coming in 12.2, and get into what Ion's announcement may mean for content and bugs going forward. Continue reading »
 - **14:12 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE LA MEJOR BOLSA PARA TU PERSONAJE EN WOW FOREVER](https://www.youtube.com/shorts/0cUdp72RCtA) — Conoce la mejor bolsa de World of Warcraft Forever que puedes conseguir actualmente con tu personaje para el inventario. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 19-12-2026
@@ -124,10 +126,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 ## 13-12-2026
 
 - **22:44 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD SOLO HACE CASO A LOS LLOROS DE LA COMUNIDAD?](https://www.youtube.com/watch?v=o4v218ZzTd0) — Conoce la respuesta que ha dado Blizzard a una pregunta bastante tendenciosa de la comunidad sobre si la empresa hace caso o no a la comunidad de World of Warcraft. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más…
-- **18:20 · Kodda (lore)** (es, Creador de contenido): [¿Qué guardan los CENTAUROS bajo Maraudon?](https://www.youtube.com/watch?v=6WT4hAmwSJw) — Los centauros de Desolace juran por el nombre del padre al que mataron sus propios clanes, y guardan su tumba con la vida. En el fondo de Maraudon, en World of Warcraft, el único sitio verde en kilómetros crece encima de esa tumba. Bajamos a Maraudon por capas: Zaetar, el primogénito de Cenarius, y…
-- **17:30 · AlterTime (web)** (es, Web especializada): [¿Hasta qué punto influye la comunidad en las decisiones de Blizzard sobre WoW Forever?](https://altertime.es/article/hasta-que-punto-influye-la-comunidad-en-las-decisiones-de-blizzard-sobre-wo-w-forever) — ¡No te pierdas la respuesta que ha dado un desarrollador de Blizzard!
-- **16:36 · AlterTime (web)** (es, Web especializada): [Las nuevas monturas de WoW Forever están prácticamente igual desarrolladas que las de WoW Retail](https://altertime.es/article/las-nuevas-monturas-de-wo-w-forever-estan-practicamente-igual-desarrolladas-que-las-de-wo-w-retail) — ¡No te pierdas algunas del as nuevas monturas que llegan a Forever próximamente!
-- **16:23 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LA HABILIDAD QUE ANIQUILA A TODOS LOS JUGADORES DE WOW FOREVER](https://www.youtube.com/shorts/TjXpyxIP49Q) — No te pierdas esto que ha sucedido con un jugador y una habilidad en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime Web:…
 
 ## Fuentes que han fallado esta vez
 
