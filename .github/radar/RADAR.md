@@ -1,10 +1,11 @@
-# Radar de WoW Forever · actualizado el 21-12-2026 06:19 (hora de España)
+# Radar de WoW Forever · actualizado el 21-12-2026 15:55 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 21-12-2026
 
+- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [UNO DE LOS MEJORES FARMEOS DE ORO EN WOW FOREVER PARA MUNDO ABIERTO](https://www.youtube.com/shorts/bZjW9MmMiCI) — Conoce todos los detalles sobre uno de los mejores farmeos de mundo abierto con el que puedes conseguir unas 50 monedas de oro por hora. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **00:17 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL TOKEN DE WOW Y MONTURAS EXCLUSIVAS LLEGAN A WOW FOREVER?](https://www.youtube.com/watch?v=-ExAfMVvUkQ) — Conoce la información que está apareciendo en redes sobre el Token de WoW en Forever y sobre las nuevas monturas exclusivas. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 20-12-2026
@@ -124,9 +125,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **20:12 · Wowhead (noticias de Forever)** (en, Web especializada): [[FIXED] Players Unable to Log into WoW: Forever After Patch Update](https://www.wowhead.com/news=384223/players-unable-to-log-into-wow-forever-after-patch-update) — Players who have updated to a new WoW: Forever patch are unable to log in. Continue reading »
 - **17:22 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE TU ANILLO ÉPICO CON LA REPUTACIÓN DE *LOS OBSERVADORES* DE WOW FOREVER](https://www.youtube.com/watch?v=m4on_J62taI) — Conoce todos los detalles sobre la reputación de "Los Observadores" y todo lo que debes conocer Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **17:00 · AlterTime (web)** (es, Web especializada): [Como obtener los encantamientos arcanos de casco y piernas en WoW Forever](https://altertime.es/article/como-obtener-los-encantamientos-arcanos-de-casco-y-piernas-en-wo-w-forever) — ¡Te contamos como obtenerlos!
-- **15:45 · Kodda (lore)** (es, Creador de contenido): [¿Por qué los OGROS abandonaron a la HORDA?](https://www.youtube.com/watch?v=pxnyCNT_DzY) — En Warcraft 2 los ogros eran la primera línea de la Horda. En Warcraft 3, cuando la Horda se juega el mundo contra la Legión, no queda ni uno a su lado. ¿Qué pasó entre medias? Del imperio goriano de Draenor, en el que los esclavos de las arenas eran los orcos, a la oferta de Puño Negro, los ogros…
-- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ASÍ PUEDES CONSEGUIR EL PRIMER LEGENDARIO DE WOW FOREVER](https://www.youtube.com/shorts/4LMVrpGVpXc) — Conoce todos los detalles sobre cómo conseguir el legendario de WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime Web:…
-- **13:00 · AlterTime (web)** (es, Web especializada): [Algunos jugadores ya han comenzado las cadenas de misiones para conseguir el baston legendario Taldramir en WoW Forever](https://altertime.es/article/algunos-jugadores-ya-han-comenzado-las-cadenas-de-misiones-para-conseguir-el-baston-legendario-taldramir-en-wo-w-forever) — ¡Comienza la aventura para la búsqueda del bastón!
 
 ## Fuentes que han fallado esta vez
 
