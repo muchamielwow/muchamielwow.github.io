@@ -1,7 +1,11 @@
-# Radar de WoW Forever · actualizado el 23-12-2026 08:06 (hora de España)
+# Radar de WoW Forever · actualizado el 23-12-2026 15:50 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 23-12-2026
+
+- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTE OBJETO HARÁ CRECER A TU PERSONAJE EN WOW FOREVER](https://www.youtube.com/shorts/uypm2PFEy9M) — Conoce uno de los nuevos objetos que están disponibles en WoW Forever con la nueva raid y que hará crecer a tu personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 22-12-2026
 
@@ -91,19 +95,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **17:35 · Wowhead (noticias de Forever)** (en, Web especializada): [Earn 12 Legacy Points from Upcoming Hardcore Legacy Achievements in WoW: Forever](https://www.wowhead.com/news=384263/earn-12-legacy-points-from-upcoming-hardcore-legacy-achievements-in-wow-forever) — We've learned of 12 new Legacy achievements you can complete in the Hardcore ruleset. Continue reading »
 - **17:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué hay REALMENTE dentro de la Guarida de Onyxia](https://www.youtube.com/watch?v=_3hcYMFn_zE) — Onyxia tenía un palacio: vivía en Ventormenta como lady Katrana Prestor, susurrándole al rey al oído. Entonces, ¿por qué la hija de Alamuerte se cavó una guarida en mitad de un pantano de World of Warcraft? La Guarida de Onyxia en el Marjal Revolcafango: los ogros Quebrantarrocas que la vieron…
 - **17:00 · AlterTime (web)** (es, Web especializada): [Completa la misión semanal de Templo Sumergido en WoW Forever rápidamente gracias a este truco](https://altertime.es/article/completa-la-mision-semanal-de-templo-sumergido-en-wo-w-forever-rapidamente-gracias-a-este-truco) — ¡Atentos a este estupendo truco!
-- **14:34 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD ADMITE SU GRAN ERROR CON LAS PRIMERAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=SU8n4BQNePc) — Conoce todo lo que ha mencionado Blizzard sobre las bandas de WoW Forever y el anuncio de que se han equivocado y piensan nerfearlo. https://altertime.es/article/blizzard-reducira-la-dificultad-de-cima-hyjal-y-las-cavernas-del-tumulo-en-wo-w-forever…
-- **13:00 · AlterTime (web)** (es, Web especializada): [Un chaman consigue tanquear a los cinco jefes de Cavernas del Túmulo en WoW Forever](https://altertime.es/article/un-chaman-consigue-tanquear-a-los-cinco-jefes-de-cavernas-del-tumulo-en-wo-w-forever) — ¡No te lo pierdas!
-- **10:36 · AlterTime (web)** (es, Web especializada): [Primer vistazo a los modelos SD de los Cielonatos en WoW Forever](https://altertime.es/article/primer-vistazo-a-los-modelos-sd-de-los-cielonatos-en-wo-w-forever) — ¡No te pierdas esta incorporación que hemos visto en los Reinos de Pruebas de Forever!
-- **10:19 · AlterTime (web)** (es, Web especializada): [Correcciones en vivo de WoW Forever del 15/16 de diciembre de 2026](https://altertime.es/article/correcciones-en-vivo-de-wo-w-forever-del-15-16-de-diciembre-de-2026) — ¡Concoe los cambios aplicados durante esta madrugada a WoW Forever!
-- **09:47 · AlterTime (web)** (es, Web especializada): [WoW Forever mejora 310 objetos de JcJ y JcE, incluidos los conjuntos de clase y las armas de rango 14](https://altertime.es/article/wo-w-forever-mejora-310-objetos-de-jc-j-y-jc-e-incluidos-los-conjuntos-de-clase-y-las-armas-de-rango-14) — ¡No te pierdas todos los cambios que han llegado a una buena cantidad de objetos en World of Warcraft!
-- **09:29 · AlterTime (web)** (es, Web especializada): [Blizzard reducirá la dificultad de Cima Hyjal y las Cavernas del Túmulo en WoW Forever](https://altertime.es/article/blizzard-reducira-la-dificultad-de-cima-hyjal-y-las-cavernas-del-tumulo-en-wo-w-forever) — ¡Conoce todos los detalles que ha mencionado Blizzard en los foros oficiales!
 
 ## Fuentes que han fallado esta vez
 
-- Wowhead (YouTube): HTTP Error 503: Service Unavailable
-- MrGM: HTTP Error 503: Service Unavailable
-- Quissy: HTTP Error 503: Service Unavailable
-- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
-- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
-- Kodda (lore): HTTP Error 503: Service Unavailable
