@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 23-12-2026 01:22 (hora de España)
+# Radar de WoW Forever · actualizado el 23-12-2026 08:06 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -97,10 +97,13 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **10:19 · AlterTime (web)** (es, Web especializada): [Correcciones en vivo de WoW Forever del 15/16 de diciembre de 2026](https://altertime.es/article/correcciones-en-vivo-de-wo-w-forever-del-15-16-de-diciembre-de-2026) — ¡Concoe los cambios aplicados durante esta madrugada a WoW Forever!
 - **09:47 · AlterTime (web)** (es, Web especializada): [WoW Forever mejora 310 objetos de JcJ y JcE, incluidos los conjuntos de clase y las armas de rango 14](https://altertime.es/article/wo-w-forever-mejora-310-objetos-de-jc-j-y-jc-e-incluidos-los-conjuntos-de-clase-y-las-armas-de-rango-14) — ¡No te pierdas todos los cambios que han llegado a una buena cantidad de objetos en World of Warcraft!
 - **09:29 · AlterTime (web)** (es, Web especializada): [Blizzard reducirá la dificultad de Cima Hyjal y las Cavernas del Túmulo en WoW Forever](https://altertime.es/article/blizzard-reducira-la-dificultad-de-cima-hyjal-y-las-cavernas-del-tumulo-en-wo-w-forever) — ¡Conoce todos los detalles que ha mencionado Blizzard en los foros oficiales!
-- **03:14 · Wowhead (noticias de Forever)** (en, Web especializada): [Blizzard Acknowledges Consumble Issue with WoW: Forever Raids - Almost Every Encounter Will Be Nerfed Soon](https://www.wowhead.com/news=384256/blizzard-acknowledges-consumble-issue-with-wow-forever-raids-almost-every) — Blizzard has acknowledged the consumable issue with the WoW: Forever raids and almost every encounter will have "impactful reductions" the health and damage. Continue reading »
-- **03:13 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Additional Raid Adjustments - December 16](https://us.forums.blizzard.com/en/wow/t/wow-forever-additional-raid-adjustments-december-16/2452302/1) — Greetings, As many players have correctly pointed out, Hyjal Summit and Barrow Deeps have been quite challenging and prohibitively expensive when it comes to consumable usage to progress. We agree, and to put it simply, the launch difficulty of the raids missed the mark in terms of our philosophy a…
-- **02:50 · Wowhead (noticias de Forever)** (en, Web especializada): [Over 250 More Items Buffed in WoW: Forever Hotfixes - PvP Gear, Tier Gear & Barrow Deeps Rep Rings](https://www.wowhead.com/news=384255/over-250-more-items-buffed-in-wow-forever-hotfixes-pvp-gear-tier-gear-and-barrow) — Over 250 more items were buffed in today's hotfixes, including PvP Gear, Tier Gear & Barrow Deeps reputation rings. Continue reading »
 
 ## Fuentes que han fallado esta vez
 
+- Wowhead (YouTube): HTTP Error 503: Service Unavailable
+- MrGM: HTTP Error 503: Service Unavailable
+- Quissy: HTTP Error 503: Service Unavailable
+- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
+- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
+- Kodda (lore): HTTP Error 503: Service Unavailable
