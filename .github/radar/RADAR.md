@@ -1,7 +1,12 @@
-# Radar de WoW Forever · actualizado el 24-12-2026 09:42 (hora de España)
+# Radar de WoW Forever · actualizado el 24-12-2026 17:22 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 24-12-2026
+
+- **16:19 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL HARDMODE PODRÍA LLEGAR A LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=ZIroV4xzbqM) — Blizzard busca la forma en la que puede arreglar todo lo que está ocurriendo con el sistema de bandas de WoW Forever en World of Warcraft. La comunidad ya habla del hardmode. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…
+- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE GUARDA ALTERAC EN WOW FOREVER](https://www.youtube.com/shorts/pyQ8liaeXrM) — Conoce todos los detalles de un curioso NPC que se esconde en Alterac en WoW Forever y su historia que hay detrás. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 23-12-2026
 
@@ -77,7 +82,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **19:12 · Wowhead (noticias de Forever)** (en, Web especializada): [Blizzard Releases New Video Highlighting Professions and Campfire Features in WoW: Forever](https://www.wowhead.com/news=384281/blizzard-releases-new-video-highlighting-professions-and-campfire-features-in) — Blizzard has released a new video highlighting professions and campfire features in WoW: Forever. Continue reading »
 - **19:00 · World of Warcraft (YouTube oficial)** (en, Oficial de Blizzard): [Professions & Campfire Features | World of Warcraft: Forever](https://www.youtube.com/watch?v=azGecvMQKJk) — Craft valuable items, earn extra gold, and foster the appreciation of anyone who stops at your campsites in WoW: Forever. Professions, trainable trade skills, open up unique player progression tracks with worthwhile benefits unlocked along the way. Learn more at:…
 - **18:00 · Kodda (lore)** (es, Creador de contenido): [Los trols de ZUL'FARRAK eran de la SELVA… ¿por qué viven en el DESIERTO?](https://www.youtube.com/watch?v=W4EmSfWpah8) — En Zul'Farrak, caer en combate no te libra de seguir trabajando. En esta ciudad de World of Warcraft, los trols de arena levantan a los suyos de la tumba, y en el pozo del centro duerme algo que hasta ellos temen despertar. Entramos en la capital de los Furiarena, en el desierto de Tanaris: Theka…
-- **14:58 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [HACHAZO HISTÓRICO A LA DIFICULTAD DE LAS BANDAS EN WOW FOREVER](https://www.youtube.com/watch?v=ylEsdsKz_Q8) — Blizzard anuncia los cambios masivos a las bandas de WoW Forever para esta primera temporada. https://altertime.es/article/blizzard-realiza-un-nerfeo-brutal-a-los-encuentros-de-banda-en-wo-w-forever Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE…
 
 ## Fuentes que han fallado esta vez
 
