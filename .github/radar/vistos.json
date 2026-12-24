@@ -538,50 +538,5 @@
   "fuente": "Blizzard (mensajes del equipo)",
   "idioma": "en",
   "fiabilidad": "oficial"
- },
- {
-  "url": "https://www.wowhead.com/news=384272/blizzard-confirms-raid-lockouts-reset-correctly-despite-group-finder-ui-showing",
-  "titulo": "Blizzard Confirms Raid Lockouts Reset Correctly Despite Group Finder UI Showing Otherwise",
-  "resumen": "Blizzard has confirmed that raid lockouts have reset correctly, despite the group finder UI showing otherwise. Continue reading »",
-  "fecha": "2026-12-17T00:17:58+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384265/all-new-items-discovered-in-wow-forever-yesterday-barrow-deeps-final-bosses",
-  "titulo": "All New Items Discovered in WoW: Forever Yesterday - Barrow Deeps Final Bosses",
-  "resumen": "The final four bosses of Barrow Deeps were released yesterday, which revealed many new items! Check out what has been revealed so far. Continue reading »",
-  "fecha": "2026-12-16T22:39:23+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/watch?v=NxXDqQ1glIQ",
-  "titulo": "BLIZZARD ANUNCIA EL HARDCORE DE FOREVER PARA EL 4 Y 5 DE FEBRERO",
-  "resumen": "Conoce todos los detalles que ha anunciado Blizzard para la llegada de WoW Hardcore durante el mes de febrero. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-16T22:23:01+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384268/hardcore-wow-forever-now-available-for-ptr-testing-patch-1-60-2-development",
-  "titulo": "Hardcore WoW: Forever Now Available for PTR Testing - Patch 1.60.2 Development Notes",
-  "resumen": "Blizzard has announced that Hardcore WoW: Forever is available for PTR testing in today's development notes. Continue reading »",
-  "fecha": "2026-12-16T21:28:55+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/ptr-patch-1602-development-notes/2453136/1",
-  "titulo": "PTR Patch 1.60.2 Development Notes",
-  "resumen": "We’ve now enabled the Hardcore ruleset on the WoW Forever PTR for initial testing. [image] Please note that this is in an early playtesting state, and the PTR may be taken offline at any time, potentially without notice. If you encounter any issues, make sure to report them using the in-game iss…",
-  "fecha": "2026-12-16T21:18:34.986000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
  }
 ]
