@@ -493,50 +493,5 @@
   "fuente": "AlterTime WoW Forever (YouTube)",
   "idioma": "es",
   "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384276/additional-changes-to-last-two-bosses-of-hyjal-summit",
-  "titulo": "Additional Changes to Last Two Bosses of Hyjal Summit",
-  "resumen": "The last two bosses for Hyjal Summit have two changes that don't match the announced nerfs. Continue reading »",
-  "fecha": "2026-12-17T07:20:49+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384273/wild-king-nerfed-by-60-health-absolutely-massive-nerfs-to-barrow-deeps-and-hyjal",
-  "titulo": "Wild King Health Nerfed by 60% - Absolutely Massive Nerfs to Barrow Deeps and Hyjal Summit",
-  "resumen": "Blizzard has announced absolutely massive nerfs to Barrow Deeps and Hyjal Summit, which include a 60% health nerf to the Wild King. Continue reading »",
-  "fecha": "2026-12-17T01:48:40+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-16-2026/2403040/27",
-  "titulo": "WoW: Forever Hotfixes - December 16, 2026",
-  "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
-  "fecha": "2026-12-17T01:45:41.221000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-17-2026/2403040/27",
-  "titulo": "WoW: Forever Hotfixes - December 17, 2026",
-  "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
-  "fecha": "2026-12-17T01:45:41.221000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/27",
-  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
-  "resumen": "December 16, 2026 Classes Warrior Fixed an issue with the Fury Warrior Enrage talent not granting the correct damage increase from the Warrior being hit with a critical strike. Dungeons and Raids The Barrow Deeps All non-encounter enemies’ health reduced by 15% and melee damage reduced by …",
-  "fecha": "2026-12-17T01:45:41.221000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
  }
 ]
