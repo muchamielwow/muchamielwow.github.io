@@ -1,10 +1,11 @@
-# Radar de WoW Forever · actualizado el 25-12-2026 18:38 (hora de España)
+# Radar de WoW Forever · actualizado el 25-12-2026 23:45 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 25-12-2026
 
+- **20:37 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [NUEVOS PODERES DE LEGADO LLEGARÁN A WOW FOREVER](https://www.youtube.com/watch?v=156YOHdr3ZI) — Conoce los nuevos poderes de legado que podrían llegar próximamente a World of Warcraft Forever con el que mejoraremos a nuestro personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE TODOS LOS REGALOS EXCLUSIVOS EN WOW FOREVER DURANTE ESTAS NAVIDADES](https://www.youtube.com/shorts/UMURBiXlv3A) — Conoce todos los detalles sobre qué recompensas puedes encontrar debajo del árbol de navidad en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 24-12-2026
@@ -61,15 +62,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **02:28 · Wowhead (noticias de Forever)** (en, Web especializada): [Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team](https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from) — The WoW Forever team has made a statement, noting that the frequency and magnitude of recent changes will not be the norm going forwards. Continue reading »
 - **02:26 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [A Letter From the WoW Forever Team](https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1) — Greetings! As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to take a moment to let you know that it’s our intention that the magnitude and freq…
 - **02:17 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [WoW: Forever Hotfixes - December 18, 2026](https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29) — December 18, 2026 Camping Camping buffs are no longer lost when a player receives a similar buff. Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expire…
-
-## 18-12-2026
-
-- **23:15 · Wowhead (noticias de Forever)** (en, Web especializada): [Latest Items Discovered in WoW: Forever - More Barrow Deeps Raid Drops](https://www.wowhead.com/news=384295/latest-items-discovered-in-wow-forever-more-barrow-deeps-raid-drops) — Here are all the recent items that have been discovered from the raids, including an item that doubles healing power after standing still for 5 seconds! Continue reading »
-- **23:08 · Wowhead (noticias de Forever)** (en, Web especializada): [Another Secret Quest Chain Discovered in WoW: Forever](https://www.wowhead.com/news=384301/another-secret-quest-chain-discovered-in-wow-forever) — The Secret Finding Discord has discovered another secret quest chain in WoW: Forever, this time leading players into the Barrow Deeps for an all-new Glaive! Continue reading »
-- **20:09 · Wowhead (noticias de Forever)** (en, Web especializada): [NA Auction House Suddenly Disabled in WoW: Forever](https://www.wowhead.com/news=384304/auction-house-disabled-in-wow-forever) — The Auction House is currently closed on NA servers in WoW: Forever and players are unable to purchase or sell items. Continue reading »
-- **19:32 · Wowhead (noticias de Forever)** (en, Web especializada): [Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever](https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff) — Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »
-- **19:30 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Please change campfire buffs to not get wiped out by blessing of kings](https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732/8) — I have good news! With a hotfix that is now live, Camping buffs are no longer lost when a player receives a similar buff. Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expi…
-- **19:09 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap](https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly) — Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »
 
 ## Fuentes que han fallado esta vez
 
