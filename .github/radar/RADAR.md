@@ -1,7 +1,11 @@
-# Radar de WoW Forever · actualizado el 25-12-2026 11:16 (hora de España)
+# Radar de WoW Forever · actualizado el 25-12-2026 18:38 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 25-12-2026
+
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE TODOS LOS REGALOS EXCLUSIVOS EN WOW FOREVER DURANTE ESTAS NAVIDADES](https://www.youtube.com/shorts/UMURBiXlv3A) — Conoce todos los detalles sobre qué recompensas puedes encontrar debajo del árbol de navidad en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 24-12-2026
 
@@ -66,11 +70,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **19:32 · Wowhead (noticias de Forever)** (en, Web especializada): [Campfire Buffs No Longer Lost When Receiving Similar Buff in WoW: Forever](https://www.wowhead.com/news=384302/campfire-buffs-no-longer-lost-when-receiving-similar-buff) — Blizzard announced that Campfire buffs are no longer lost when receiving a similar class buff, and will return if the buff is removed. Continue reading »
 - **19:30 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Please change campfire buffs to not get wiped out by blessing of kings](https://us.forums.blizzard.com/en/wow/t/please-change-campfire-buffs-to-not-get-wiped-out-by-blessing-of-kings/2454732/8) — I have good news! With a hotfix that is now live, Camping buffs are no longer lost when a player receives a similar buff. Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expi…
 - **19:09 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: Forever Hardcore Ruleset, Midnight Season 2 Wrap-Up, Eclipse Update - WoW Weekly Recap](https://www.wowhead.com/news=384299/wow-forever-hardcore-ruleset-midnight-season-2-wrap-up-eclipse-update-wow-weekly) — Blizzard has recapped some of the important WoW news this week, including the release date of WoW: Forever Hardcore, Patch 12.2 being delayed, and more! Continue reading »
-- **16:53 · Wowhead (noticias de Forever)** (en, Web especializada): [Elder Minderel in Hyjal Summit Didn't Get Nerfed in WoW: Forever](https://www.wowhead.com/news=384294/elder-minderel-in-hyjal-summit-didnt-get-nerfed-after-all) — Blizzard recently posted massive nerfs for Hyjal Summit, but they didn't apply any nerfs to Elder Minderel in the game. Edit: This has now been fixed. Continue reading »
-- **16:50 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL DOBLE DE PLANTAS Y MÁS LOTO NEGRO EN WOW FOREVER](https://www.youtube.com/watch?v=fyQWJmQ5TLM) — Conoce todo lo que ha sucedido recientemente con los cambios aplicados por Blizzard a World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **16:15 · Kodda (lore)** (es, Creador de contenido): [¿Por qué el mar se TRAGÓ esta ciudad trol? Ciudad Anegada WOW FOREVER](https://www.youtube.com/watch?v=TC5RPGxUHMs) — Un día el océano se levantó contra una sola ciudad trol, y la leyenda nunca contó el motivo. Ahora la Ciudad Anegada ha vuelto a salir del agua en World of Warcraft, y los suyos dejaron la respuesta grabada en piedra. Esta es la historia de I'lalai, la ciudad perdida de los Gurubashi frente a la…
-- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Everything About Warcraft Logs - The PULL 10 Podcast Featuring Vel and Emallson](https://www.wowhead.com/news=384286/everything-about-warcraft-logs-the-pull-10-podcast-featuring-vel-and-emallson) — In the 13th episode of the PULL 10 podcast, Joardee is joined by special guests Emallson and Vel from Warcraft Logs! Continue reading »
-- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE LA MONTURA SECRETA DE WOW FOREVER!](https://www.youtube.com/shorts/2yrPaPwhkdg) — Conoce los detalles sobre cómo conseguir la Montura alce de druida gris de Cima Hyjal de la mano de AlterTime en castellano. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
