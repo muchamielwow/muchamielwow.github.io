@@ -313,41 +313,5 @@
   "fuente": "Wowhead (noticias de Forever)",
   "idioma": "en",
   "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384307/paladin-and-warlock-apprentice-riding-fixed-in-todays-wow-forever-hotfixes",
-  "titulo": "Paladin & Warlock Apprentice Riding Fixed in Today's WoW: Forever Hotfixes",
-  "resumen": "The latest Forever hotfixes have been announced, and they include a fix for Paladins and Warlocks who were missing their free apprentice riding skill. Continue reading »",
-  "fecha": "2026-12-19T01:52:49+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384306/magnitude-and-frequency-of-recent-changes-will-not-be-the-norm-a-message-from",
-  "titulo": "Magnitude and Frequency of Recent Changes Will Not Be the Norm - A Message from the WoW: Forever Team",
-  "resumen": "The WoW Forever team has made a statement, noting that the frequency and magnitude of recent changes will not be the norm going forwards. Continue reading »",
-  "fecha": "2026-12-19T01:28:19+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/1",
-  "titulo": "A Letter From the WoW Forever Team",
-  "resumen": "Greetings! As you’ve no doubt noticed, WoW Forever has seen a variety of sizable changes over the past few days and weeks as players took on new content for the first time and we received a lot of new data. We want to take a moment to let you know that it’s our intention that the magnitude and freq…",
-  "fecha": "2026-12-19T01:26:25.028000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
- },
- {
-  "url": "https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040/29",
-  "titulo": "WoW: Forever Hotfixes - December 18, 2026",
-  "resumen": "December 18, 2026 Camping Camping buffs are no longer lost when a player receives a similar buff. Developers’ notes: Now, the Camping buff shifts to provide 0 value while the non-Camping buff is active, but the Camping buff remains in place and resumes its effect once the non-Camping buff expire…",
-  "fecha": "2026-12-19T01:17:20.721000+00:00",
-  "fuente": "Blizzard (mensajes del equipo)",
-  "idioma": "en",
-  "fiabilidad": "oficial"
  }
 ]
