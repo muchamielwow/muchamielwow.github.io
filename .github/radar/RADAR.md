@@ -1,10 +1,11 @@
-# Radar de WoW Forever · actualizado el 26-12-2026 17:15 (hora de España)
+# Radar de WoW Forever · actualizado el 26-12-2026 21:46 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 26-12-2026
 
+- **20:30 · Kodda (lore)** (es, Creador de contenido): [¿De qué se ESCONDEN los TAUREN en las ALTURAS?](https://www.youtube.com/watch?v=DFwCZmFp3EE) — Los tauren tienen pezuñas, pesan una barbaridad y no hay nada que quieran más que la llanura. Entonces, ¿qué hace Cima del Trueno, su primera ciudad en World of Warcraft, colgada de un precipicio? De la caravana que protegió Thrall en Warcraft III al secuestro de Baine, los poblados de Las Mil…
 - **16:44 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [SOLO EL 11,3% DE LOS PERSONAJES ESTÁN A NIVEL 60 EN WOW FOREVER](https://www.youtube.com/watch?v=ZMNPx_b9r8Y) — Conoce todos los detalles sobre los datos de WoW Forever con la raza más jugada, facción, clase... para ayudarte a elegir qué jugar actualmente. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL FARMEO MÁS TOCHO Y COMPLICADO DE WOW FOREVER](https://www.youtube.com/shorts/lz8TxXSMxaQ) — Conoce todos los detalles sobre uno de los farmeos más importantes de WoW Forever y más solicitados. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
@@ -56,10 +57,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **17:36 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD HA SECUESTRADO MI PERSONAJE EN WOW FOREVER](https://www.youtube.com/watch?v=u98Qvm7S_RU) — Conoce y no te pierdas un error bastante importante sobre WoW Forever y las mejores guías para derrotar los encuentros de banda. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement](https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions) — Taliesin and Evitel check out the latest news for both Forever and Retail, take a look at what's coming in 12.2, and get into what Ion's announcement may mean for content and bugs going forward. Continue reading »
 - **14:12 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE LA MEJOR BOLSA PARA TU PERSONAJE EN WOW FOREVER](https://www.youtube.com/shorts/0cUdp72RCtA) — Conoce la mejor bolsa de World of Warcraft Forever que puedes conseguir actualmente con tu personaje para el inventario. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-
-## 19-12-2026
-
-- **17:16 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD PROMETE QUE NO HARÁ TANTOS CAMBIOS SEGUIDOS EN WOW FOREVER](https://www.youtube.com/watch?v=ZPa7PhteZHw) — Conoce todos los detalles y últimas noticias sobre World of Warcraft Forever de la mano de AlterTime. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
