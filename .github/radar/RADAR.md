@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 27-12-2026 20:37 (hora de España)
+# Radar de WoW Forever · actualizado el 28-12-2026 00:42 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -55,11 +55,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **16:15 · Kodda (lore)** (es, Creador de contenido): [¿Por qué los Gnomos y Enano son TAN AMIGOS?](https://www.youtube.com/watch?v=-CCv27FQGBk) — Enanos y gnomos no se parecen en nada, y aun así, cada vez que uno de los dos se ha hundido en World of Warcraft, el otro le ha abierto la puerta. Magni llegó a vaciar un distrito entero de Forjaz para ellos. ¿Qué le debían? Seguimos a los dos pueblos desde que se encontraron en las cavernas de Dun…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons](https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons) — Six Tier Tokens can be obtained across the three raids in WoW: Forever. Here's where to get each token! Continue reading »
 - **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [UNO DE LOS MEJORES FARMEOS DE ORO EN WOW FOREVER PARA MUNDO ABIERTO](https://www.youtube.com/shorts/bZjW9MmMiCI) — Conoce todos los detalles sobre uno de los mejores farmeos de mundo abierto con el que puedes conseguir unas 50 monedas de oro por hora. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **00:17 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL TOKEN DE WOW Y MONTURAS EXCLUSIVAS LLEGAN A WOW FOREVER?](https://www.youtube.com/watch?v=-ExAfMVvUkQ) — Conoce la información que está apareciendo en redes sobre el Token de WoW en Forever y sobre las nuevas monturas exclusivas. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-
-## 20-12-2026
-
-- **21:13 · Kodda (lore)** (es, Creador de contenido): [¿Por qué los HIERRO NEGRO asaltaron el Salón de los Feudales?](https://www.youtube.com/watch?v=OMGeeNQu1UI) — El Salón de los Feudales es donde los enanos de World of Warcraft dan sepultura a su realeza, a unos pasos del trono de Magni. Alguien acaba de entrar excavando desde el otro lado de la roca, y el único espíritu con nombre no lleva el apellido del rey. Esta es la historia de la nueva mazmorra de…
 
 ## Fuentes que han fallado esta vez
 
