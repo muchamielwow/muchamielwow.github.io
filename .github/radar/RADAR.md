@@ -1,7 +1,11 @@
-# Radar de WoW Forever · actualizado el 27-12-2026 08:02 (hora de España)
+# Radar de WoW Forever · actualizado el 27-12-2026 15:25 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 27-12-2026
+
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LA VERDADERA DIFICULTAD DE LAS BANDAS EN WOW FOREVER](https://www.youtube.com/shorts/mcRLZFP59ks) — Conoce a un jugador que ha podido completar la banda de "Cima Hyjal" a nivel 56 con su hermandad y sin problemas. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 26-12-2026
 
@@ -56,15 +60,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **21:13 · Kodda (lore)** (es, Creador de contenido): [¿Por qué los HIERRO NEGRO asaltaron el Salón de los Feudales?](https://www.youtube.com/watch?v=OMGeeNQu1UI) — El Salón de los Feudales es donde los enanos de World of Warcraft dan sepultura a su realeza, a unos pasos del trono de Magni. Alguien acaba de entrar excavando desde el otro lado de la roca, y el único espíritu con nombre no lleva el apellido del rey. Esta es la historia de la nueva mazmorra de…
 - **17:36 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD HA SECUESTRADO MI PERSONAJE EN WOW FOREVER](https://www.youtube.com/watch?v=u98Qvm7S_RU) — Conoce y no te pierdas un error bastante importante sobre WoW Forever y las mejores guías para derrotar los encuentros de banda. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [The Weekly Reset with Taliesin and Evitel: Forever, Eclipse, and the Upshot of Ion's Announcement](https://www.wowhead.com/news=384269/the-weekly-reset-with-taliesin-and-evitel-forever-eclipse-and-the-upshot-of-ions) — Taliesin and Evitel check out the latest news for both Forever and Retail, take a look at what's coming in 12.2, and get into what Ion's announcement may mean for content and bugs going forward. Continue reading »
-- **14:12 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE LA MEJOR BOLSA PARA TU PERSONAJE EN WOW FOREVER](https://www.youtube.com/shorts/0cUdp72RCtA) — Conoce la mejor bolsa de World of Warcraft Forever que puedes conseguir actualmente con tu personaje para el inventario. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
-- World of Warcraft (YouTube oficial): HTTP Error 503: Service Unavailable
-- Wowhead (YouTube): HTTP Error 503: Service Unavailable
-- MrGM: HTTP Error 503: Service Unavailable
-- Quissy: HTTP Error 503: Service Unavailable
-- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
-- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
-- Kodda (lore): HTTP Error 503: Service Unavailable
