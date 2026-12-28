@@ -1,7 +1,13 @@
-# Radar de WoW Forever · actualizado el 28-12-2026 07:01 (hora de España)
+# Radar de WoW Forever · actualizado el 28-12-2026 17:20 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 28-12-2026
+
+- **16:30 · Kodda (lore)** (es, Creador de contenido): [¿Por qué los ELFOS DE LA NOCHE NUNCA AYUDARON a los TAUREN?](https://www.youtube.com/watch?v=UGOwZJ7h_ys) — Los centauros cazaron a los tauren por todo Kalimdor durante más de mil años, justo al lado del bosque de los elfos de la noche. En World of Warcraft, esos elfos habían jurado proteger el continente entero. ¿Dónde estaban? De Theradras y Zaetar en Desolace a la larga guardia de Tyrande en Hyjal: lo…
+- **16:24 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [TE PUEDEN NINJEAR EN LAS BANDAS DE WOW FOREVER Y NO PUEDES HACER NADA](https://www.youtube.com/watch?v=ocWiwOJhnFo) — Conoce dos de los problemas principales que tiene a día de hoy WoW Forever con el sistema de profesiones y bandas del juego. 0:00 Inicio 0:34 Profesiones en Forever 5:36 Problemas con las bandas Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE…
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CUÁL SERÁ LA PRÓXIMA CLASE PARA WOW FOREVER?](https://www.youtube.com/shorts/Z19HnIu6E5s) — ¿Cuál será la siguiente clase en llegar a WoW Forever? ¿Caballero de la Muerte, Cazador de Demonios, Monje, Evocador? Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 27-12-2026
 
@@ -52,17 +58,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **19:59 · Wowhead (noticias de Forever)** (en, Web especializada): [Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever](https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset) — Blizzard has announced that mages are getting buffs with the weekly maintenance tomorrow! Continue reading »
 - **19:54 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Mage Tuning Incoming - December 22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1) — With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data. Classes Mage Pyroblast (non-periodic) base impact damage increased by 11%. Fire Blast base damage i…
 - **19:18 · Wowhead (noticias de Forever)** (en, Web especializada): [Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever](https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever) — Blizzard has addressed the rumors on social media regarding the WoW Token in Forever, once again confirming that there are no plans for the token to be added to the game. Continue reading »
-- **16:15 · Kodda (lore)** (es, Creador de contenido): [¿Por qué los Gnomos y Enano son TAN AMIGOS?](https://www.youtube.com/watch?v=-CCv27FQGBk) — Enanos y gnomos no se parecen en nada, y aun así, cada vez que uno de los dos se ha hundido en World of Warcraft, el otro le ha abierto la puerta. Magni llegó a vaciar un distrito entero de Forjaz para ellos. ¿Qué le debían? Seguimos a los dos pueblos desde que se encontraron en las cavernas de Dun…
-- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Everything About Tier 1 Tokens in WoW: Forever - Boss Drops and Required Dungeons](https://www.wowhead.com/news=384297/everything-about-tier-1-tokens-in-wow-forever-boss-drops-and-required-dungeons) — Six Tier Tokens can be obtained across the three raids in WoW: Forever. Here's where to get each token! Continue reading »
-- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [UNO DE LOS MEJORES FARMEOS DE ORO EN WOW FOREVER PARA MUNDO ABIERTO](https://www.youtube.com/shorts/bZjW9MmMiCI) — Conoce todos los detalles sobre uno de los mejores farmeos de mundo abierto con el que puedes conseguir unas 50 monedas de oro por hora. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
-- World of Warcraft (YouTube oficial): HTTP Error 503: Service Unavailable
-- Wowhead (YouTube): HTTP Error 503: Service Unavailable
-- MrGM: HTTP Error 503: Service Unavailable
-- Quissy: HTTP Error 503: Service Unavailable
-- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
-- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
-- Kodda (lore): HTTP Error 503: Service Unavailable
