@@ -1,7 +1,12 @@
-# Radar de WoW Forever · actualizado el 29-12-2026 09:09 (hora de España)
+# Radar de WoW Forever · actualizado el 29-12-2026 18:07 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 29-12-2026
+
+- **16:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD ESTARÍA TRABAJANDO EN EL SUEÑO ESMERALDA PARA WOW FOREVER](https://www.youtube.com/watch?v=FQc7y8wTSCY) — Conoce en lo que estaría trabajando Blizzard para World of Warcraft Forever a través del datamining. El Sueño Esmeralda puede llegar oficialmente. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SÍMBOLO QUE ESCONDE ORGRIMMAR EN WOW FOREVER](https://www.youtube.com/shorts/122q_QlixRA) — Conoce todos los detalles sobre uno de los lugares más emblemáticos de la capital de la Horda en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 28-12-2026
 
@@ -31,6 +36,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **19:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué hay REALMENTE bajo las Cuevas de los Lamentos?](https://www.youtube.com/watch?v=VlPjC7vKrAc) — En mitad de Los Baldíos, tierra de la Horda, un grupo de elfos de la noche bajó a una cueva para devolverle la vida al desierto. Hoy atacan a todo el que entra, y su maestro lleva desde entonces sin abrir los ojos. Esta es la historia de las Cuevas de los Lamentos, una de las primeras mazmorras de…
 - **16:19 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL HARDMODE PODRÍA LLEGAR A LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=ZIroV4xzbqM) — Blizzard busca la forma en la que puede arreglar todo lo que está ocurriendo con el sistema de bandas de WoW Forever en World of Warcraft. La comunidad ya habla del hardmode. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…
 - **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE GUARDA ALTERAC EN WOW FOREVER](https://www.youtube.com/shorts/pyQ8liaeXrM) — Conoce todos los detalles de un curioso NPC que se esconde en Alterac en WoW Forever y su historia que hay detrás. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
+- **04:00 · Kodda (lore)** (es, Creador de contenido): [¿Qué estaba TRAMANDO Nefarian en lo alto de Roca Negra?](https://www.youtube.com/watch?v=UT-1nQ0k-BY) — Un dragón rojo juró cazar a Nefarian hasta el final de sus días. Cuando llegaste a su guarida, luchaba para él. Y eso era solo la segunda sala de una de las raids más recordadas de World of Warcraft. Recorremos la Guarida de Alanegra sala a sala: los huevos de Sangrevaja, la caída de Vaelastrasz,…
 
 ## 23-12-2026
 
@@ -46,9 +52,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **19:40 · Wowhead (noticias de Forever)** (en, Web especializada): [Another Solo Farm Bites the Dust - Rogue DMT Nerfed](https://www.wowhead.com/news=384327/another-solo-farm-bites-the-dust-rogue-dmt-nerfed) — Another solo farm nerf has been reported, this time targeting Rogues soloing the Dire Maul Tribute run. Continue reading »
 - **19:00 · Kodda (lore)** (es, Creador de contenido): [¿Quién PASO REALMENTE la guerra de Battle for Azeroth?](https://www.youtube.com/watch?v=X6SmEyh_zkQ) — Una espada clavada en Silithus, un enano de diamante de rodillas y un planeta que sangra oro. Todos quisieron esa sangre y todos fueron a la guerra por ella… pero ¿quién salió ganando en World of Warcraft: Battle for Azeroth? En este viaje recorremos toda la historia de Battle for Azeroth: la…
 - **18:47 · MrGM** (en, Creador de contenido): [How to Obtain Class Tier Sets in WoW Forever](https://www.youtube.com/watch?v=rw6KkA-0G_Q) — Twitter (https://twitter.com/MrGMYT) Twitch (https://www.twitch.tv/mrgm) TikTok (https://www.tiktok.com/@mrgmyt) Instagram (https://www.instagram.com/mrgm_wow/) Patreon (https://www.patreon.com/mrgm) Discord (https://discord.gg/MrGM) Second YouTube Channel https://www.youtube.com/c/MoreMrGM) Music…
-- **17:27 · Wowhead (noticias de Forever)** (en, Web especializada): [Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever](https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever) — For the first time in WoW: Forever, the weekly gold quest asks players to complete Stratholme and Scholomance! Continue reading »
-- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever](https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever) — There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »
-- **15:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL COLECCIONABLE EXCLUSIVO QUE ESCONDE EL MONTE HYJAL EN WOW FOREVER](https://www.youtube.com/shorts/WRRq2TLuS-4) — Conoce todos los detalles sobre este coleccionable de mascota que puedes unir a la colección en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 

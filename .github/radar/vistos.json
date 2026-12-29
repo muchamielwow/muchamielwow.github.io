@@ -1,5 +1,23 @@
 [
  {
+  "url": "https://www.youtube.com/watch?v=FQc7y8wTSCY",
+  "titulo": "BLIZZARD ESTARÍA TRABAJANDO EN EL SUEÑO ESMERALDA PARA WOW FOREVER",
+  "resumen": "Conoce en lo que estaría trabajando Blizzard para World of Warcraft Forever a través del datamining. El Sueño Esmeralda puede llegar oficialmente. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…",
+  "fecha": "2026-12-29T15:30:17+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
+  "url": "https://www.youtube.com/shorts/122q_QlixRA",
+  "titulo": "EL SÍMBOLO QUE ESCONDE ORGRIMMAR EN WOW FOREVER",
+  "resumen": "Conoce todos los detalles sobre uno de los lugares más emblemáticos de la capital de la Horda en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
+  "fecha": "2026-12-29T12:30:05+00:00",
+  "fuente": "AlterTime WoW Forever (YouTube)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.youtube.com/watch?v=UGOwZJ7h_ys",
   "titulo": "¿Por qué los ELFOS DE LA NOCHE NUNCA AYUDARON a los TAUREN?",
   "resumen": "Los centauros cazaron a los tauren por todo Kalimdor durante más de mil años, justo al lado del bosque de los elfos de la noche. En World of Warcraft, esos elfos habían jurado proteger el continente entero. ¿Dónde estaban? De Theradras y Zaetar en Desolace a la larga guardia de Tyrande en Hyjal: lo…",
@@ -126,6 +144,15 @@
   "fiabilidad": "creador"
  },
  {
+  "url": "https://www.youtube.com/watch?v=UT-1nQ0k-BY",
+  "titulo": "¿Qué estaba TRAMANDO Nefarian en lo alto de Roca Negra?",
+  "resumen": "Un dragón rojo juró cazar a Nefarian hasta el final de sus días. Cuando llegaste a su guarida, luchaba para él. Y eso era solo la segunda sala de una de las raids más recordadas de World of Warcraft. Recorremos la Guarida de Alanegra sala a sala: los huevos de Sangrevaja, la caída de Vaelastrasz,…",
+  "fecha": "2026-12-24T03:00:24+00:00",
+  "fuente": "Kodda (lore)",
+  "idioma": "es",
+  "fiabilidad": "creador"
+ },
+ {
   "url": "https://www.youtube.com/watch?v=M6LP_1ICtys",
   "titulo": "¿Qué querían REALMENTE los Renegados de la Horda?",
   "resumen": "Thrall había luchado demasiadas veces contra los no-muertos como para creer en ellos, y aun así dejó entrar en la Horda a Sylvanas y a su pueblo. En World of Warcraft, pocas alianzas han empezado con tantas dudas. ¿Quién lo convenció, y quién acabó pagándolo? Desde los emisarios que nunca volvieron…",
@@ -204,33 +231,6 @@
   "fecha": "2026-12-22T17:47:04+00:00",
   "fuente": "MrGM",
   "idioma": "en",
-  "fiabilidad": "creador"
- },
- {
-  "url": "https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever",
-  "titulo": "Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever",
-  "resumen": "For the first time in WoW: Forever, the weekly gold quest asks players to complete Stratholme and Scholomance! Continue reading »",
-  "fecha": "2026-12-22T16:27:09+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever",
-  "titulo": "Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever",
-  "resumen": "There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »",
-  "fecha": "2026-12-22T15:00:00+00:00",
-  "fuente": "Wowhead (noticias de Forever)",
-  "idioma": "en",
-  "fiabilidad": "web"
- },
- {
-  "url": "https://www.youtube.com/shorts/WRRq2TLuS-4",
-  "titulo": "EL COLECCIONABLE EXCLUSIVO QUE ESCONDE EL MONTE HYJAL EN WOW FOREVER",
-  "resumen": "Conoce todos los detalles sobre este coleccionable de mascota que puedes unir a la colección en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…",
-  "fecha": "2026-12-22T14:00:37+00:00",
-  "fuente": "AlterTime WoW Forever (YouTube)",
-  "idioma": "es",
   "fiabilidad": "creador"
  }
 ]
