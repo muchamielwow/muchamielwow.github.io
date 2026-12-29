@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 29-12-2026 18:07 (hora de España)
+# Radar de WoW Forever · actualizado el 30-12-2026 00:26 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -44,14 +44,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **17:32 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD INTENTA CARGARSE LOS FARMEOS DE MAZMORRA EN WOW FOREVER](https://www.youtube.com/watch?v=zYzWXGQVviU) — Blizzard se encuentra contra su lucha personal contra el farmeo de mazmorras en World of Warcraft Forever y por el momento no le ha salido muy bien. Desde AlterTime vamos a repasar todos los detalles de lo que está ocurriendo con el oro y mazmorras de Forever. Recuerda que puedes seguirnos en…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested](https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people) — In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »
 - **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTE OBJETO HARÁ CRECER A TU PERSONAJE EN WOW FOREVER](https://www.youtube.com/shorts/uypm2PFEy9M) — Conoce uno de los nuevos objetos que están disponibles en WoW Forever con la nueva raid y que hará crecer a tu personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-
-## 22-12-2026
-
-- **21:31 · Wowhead (noticias de Forever)** (en, Web especializada): [Nerfs to Dragonbreath Chili and Oil Consumables in WoW: Forever](https://www.wowhead.com/news=384329/nerfs-to-dragonbreath-chili-and-oil-consumables-in-wow-forever) — There are some nerfs to Dragonbreath Chili and Oil consumables in WoW: Forever. Continue reading »
-- **20:20 · Wowhead (noticias de Forever)** (en, Web especializada): [Arcanum of Rapidity Enchant Buffed for Casters in WoW: Forever Hotfix](https://www.wowhead.com/news=384328/arcanum-of-rapidity-enchant-buffed-for-casters-in-wow-forever-hotfix) — In the latest hotfixes, the Arcanum of Rapidity enchant has been buffed for casters! Continue reading »
-- **19:40 · Wowhead (noticias de Forever)** (en, Web especializada): [Another Solo Farm Bites the Dust - Rogue DMT Nerfed](https://www.wowhead.com/news=384327/another-solo-farm-bites-the-dust-rogue-dmt-nerfed) — Another solo farm nerf has been reported, this time targeting Rogues soloing the Dire Maul Tribute run. Continue reading »
-- **19:00 · Kodda (lore)** (es, Creador de contenido): [¿Quién PASO REALMENTE la guerra de Battle for Azeroth?](https://www.youtube.com/watch?v=X6SmEyh_zkQ) — Una espada clavada en Silithus, un enano de diamante de rodillas y un planeta que sangra oro. Todos quisieron esa sangre y todos fueron a la guerra por ella… pero ¿quién salió ganando en World of Warcraft: Battle for Azeroth? En este viaje recorremos toda la historia de Battle for Azeroth: la…
-- **18:47 · MrGM** (en, Creador de contenido): [How to Obtain Class Tier Sets in WoW Forever](https://www.youtube.com/watch?v=rw6KkA-0G_Q) — Twitter (https://twitter.com/MrGMYT) Twitch (https://www.twitch.tv/mrgm) TikTok (https://www.tiktok.com/@mrgmyt) Instagram (https://www.instagram.com/mrgm_wow/) Patreon (https://www.patreon.com/mrgm) Discord (https://discord.gg/MrGM) Second YouTube Channel https://www.youtube.com/c/MoreMrGM) Music…
 
 ## Fuentes que han fallado esta vez
 
