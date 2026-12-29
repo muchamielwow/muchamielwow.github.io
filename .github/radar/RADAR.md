@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 29-12-2026 01:58 (hora de España)
+# Radar de WoW Forever · actualizado el 29-12-2026 09:09 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -49,7 +49,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **17:27 · Wowhead (noticias de Forever)** (en, Web especializada): [Complete Stratholme and Scholomance for This Week's Gold Quest in WoW: Forever](https://www.wowhead.com/news=384325/complete-stratholme-and-scholomance-for-this-weeks-gold-quest-in-wow-forever) — For the first time in WoW: Forever, the weekly gold quest asks players to complete Stratholme and Scholomance! Continue reading »
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever](https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever) — There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »
 - **15:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL COLECCIONABLE EXCLUSIVO QUE ESCONDE EL MONTE HYJAL EN WOW FOREVER](https://www.youtube.com/shorts/WRRq2TLuS-4) — Conoce todos los detalles sobre este coleccionable de mascota que puedes unir a la colección en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **03:58 · Wowhead (noticias de Forever)** (en, Web especializada): [Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever](https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever) — Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »
 
 ## Fuentes que han fallado esta vez
 
