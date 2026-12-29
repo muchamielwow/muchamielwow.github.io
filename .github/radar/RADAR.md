@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 28-12-2026 17:20 (hora de España)
+# Radar de WoW Forever · actualizado el 29-12-2026 01:58 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -50,14 +50,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [Rare Mount Drop from Hyjal Summit Renamed in WoW: Forever](https://www.wowhead.com/news=384296/rare-mount-drop-from-hyjal-summit-renamed-in-wow-forever) — There’s a rare mount that drops from the final boss of the Hyjal Summit raid, and it has just been renamed! Continue reading »
 - **15:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL COLECCIONABLE EXCLUSIVO QUE ESCONDE EL MONTE HYJAL EN WOW FOREVER](https://www.youtube.com/shorts/WRRq2TLuS-4) — Conoce todos los detalles sobre este coleccionable de mascota que puedes unir a la colección en WoW Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **03:58 · Wowhead (noticias de Forever)** (en, Web especializada): [Another Mage Gold Farm Removed - Shaper's Terrace Hotfixed in WoW: Forever](https://www.wowhead.com/news=384321/another-mage-gold-farm-removed-shapers-terrace-hotfixed-in-wow-forever) — Shortly after last week's Krol'dok Stronghold fix, the Mage gold farm in Shaper's Terrace has now been hotfixed in WoW: Forever. Continue reading »
-- **00:36 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD CONFIRMA LOS CAMBIOS AL MAGO Y EL RECHAZO AL TOKEN PARA WOW FOREVER](https://www.youtube.com/watch?v=yb1DocwIU30) — Conoce todo lo que ha mencionado Blizzard sobre los cambios al mago en WoW Forever y la negativa de que llegue el token de wow al juego. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-
-## 21-12-2026
-
-- **23:40 · Wowhead (noticias de Forever)** (en, Web especializada): [Eighth Boss of Barrow Deeps Nerfed in WoW: Forever](https://www.wowhead.com/news=384318/eighth-boss-of-barrow-deeps-nerfed-in-wow-forever) — The raid nerfs continue, as the eighth boss of Barrow Deeps has just been nerfed! Continue reading »
-- **19:59 · Wowhead (noticias de Forever)** (en, Web especializada): [Mage Buffs Coming Tomorrow with Weekly Reset in WoW: Forever](https://www.wowhead.com/news=384317/mage-buffs-coming-tomorrow-with-weekly-reset) — Blizzard has announced that mages are getting buffs with the weekly maintenance tomorrow! Continue reading »
-- **19:54 · Blizzard (mensajes del equipo)** (en, Oficial de Blizzard): [Mage Tuning Incoming - December 22](https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1) — With scheduled weekly maintenance in each region, we’ll implement the following adjustments to increase the damage that Mages deal with several Fire and Arcane abilities, based on preliminary data. Classes Mage Pyroblast (non-periodic) base impact damage increased by 11%. Fire Blast base damage i…
-- **19:18 · Wowhead (noticias de Forever)** (en, Web especializada): [Blizzard Once Again Confirms No Plans for WoW Token or Boost in Forever](https://www.wowhead.com/news=384316/blizzard-once-again-confirms-no-plans-for-wow-token-or-boost-in-forever) — Blizzard has addressed the rumors on social media regarding the WoW Token in Forever, once again confirming that there are no plans for the token to be added to the game. Continue reading »
 
 ## Fuentes que han fallado esta vez
 
