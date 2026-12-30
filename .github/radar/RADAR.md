@@ -1,7 +1,11 @@
-# Radar de WoW Forever · actualizado el 30-12-2026 07:00 (hora de España)
+# Radar de WoW Forever · actualizado el 30-12-2026 15:04 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 30-12-2026
+
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LA ZONA OCULTA QUE PODRÍA LLEGAR A WOW FOREVER](https://www.youtube.com/shorts/NFvjtUXfPzw) — Conoce una de las zonas que podrían llegar a WoW Forever que en su día estuvo "oculta" en vanilla. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 29-12-2026
 
@@ -43,15 +47,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **18:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué querían REALMENTE los Renegados de la Horda?](https://www.youtube.com/watch?v=M6LP_1ICtys) — Thrall había luchado demasiadas veces contra los no-muertos como para creer en ellos, y aun así dejó entrar en la Horda a Sylvanas y a su pueblo. En World of Warcraft, pocas alianzas han empezado con tantas dudas. ¿Quién lo convenció, y quién acabó pagándolo? Desde los emisarios que nunca volvieron…
 - **17:32 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD INTENTA CARGARSE LOS FARMEOS DE MAZMORRA EN WOW FOREVER](https://www.youtube.com/watch?v=zYzWXGQVviU) — Blizzard se encuentra contra su lucha personal contra el farmeo de mazmorras en World of Warcraft Forever y por el momento no le ha salido muy bien. Desde AlterTime vamos a repasar todos los detalles de lo que está ocurriendo con el oro y mazmorras de Forever. Recuerda que puedes seguirnos en…
 - **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested](https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people) — In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »
-- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [ESTE OBJETO HARÁ CRECER A TU PERSONAJE EN WOW FOREVER](https://www.youtube.com/shorts/uypm2PFEy9M) — Conoce uno de los nuevos objetos que están disponibles en WoW Forever con la nueva raid y que hará crecer a tu personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
-- World of Warcraft (YouTube oficial): HTTP Error 503: Service Unavailable
-- Wowhead (YouTube): HTTP Error 503: Service Unavailable
-- MrGM: HTTP Error 503: Service Unavailable
-- Quissy: HTTP Error 503: Service Unavailable
-- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
-- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
-- Kodda (lore): HTTP Error 503: Service Unavailable
