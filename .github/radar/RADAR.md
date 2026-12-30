@@ -1,10 +1,12 @@
-# Radar de WoW Forever · actualizado el 30-12-2026 15:04 (hora de España)
+# Radar de WoW Forever · actualizado el 30-12-2026 21:42 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
 
 ## 30-12-2026
 
+- **17:00 · Kodda (lore)** (es, Creador de contenido): [¿Quién controló REALMENTE a SYLVANAS? Historia de Sylvanas](https://www.youtube.com/watch?v=OaWxSpLJEto) — A Sylvanas la pusieron de general, la levantaron de banshee y llegó a Jefa de Guerra de la Horda por un susurro. El día que por fin la juzgan le ponen delante la excusa perfecta... y ella la rechaza. Esta es la historia completa de Sylvanas Brisaveloz en World of Warcraft, en orden. De los cuatro…
+- **16:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LOS PUNTOS DE LEGADO LLEGAN A NIVEL 10 A WOW FOREVER HARDCORE](https://www.youtube.com/watch?v=mYS_mbqhZ9E) — Conoce todos los cambios y novedades que llegan con el sistema de legado para WoW Forever en Hardcore. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LA ZONA OCULTA QUE PODRÍA LLEGAR A WOW FOREVER](https://www.youtube.com/shorts/NFvjtUXfPzw) — Conoce una de las zonas que podrían llegar a WoW Forever que en su día estuvo "oculta" en vanilla. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 29-12-2026
@@ -41,12 +43,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **16:19 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL HARDMODE PODRÍA LLEGAR A LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=ZIroV4xzbqM) — Blizzard busca la forma en la que puede arreglar todo lo que está ocurriendo con el sistema de bandas de WoW Forever en World of Warcraft. La comunidad ya habla del hardmode. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…
 - **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE GUARDA ALTERAC EN WOW FOREVER](https://www.youtube.com/shorts/pyQ8liaeXrM) — Conoce todos los detalles de un curioso NPC que se esconde en Alterac en WoW Forever y su historia que hay detrás. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 - **04:00 · Kodda (lore)** (es, Creador de contenido): [¿Qué estaba TRAMANDO Nefarian en lo alto de Roca Negra?](https://www.youtube.com/watch?v=UT-1nQ0k-BY) — Un dragón rojo juró cazar a Nefarian hasta el final de sus días. Cuando llegaste a su guarida, luchaba para él. Y eso era solo la segunda sala de una de las raids más recordadas de World of Warcraft. Recorremos la Guarida de Alanegra sala a sala: los huevos de Sangrevaja, la caída de Vaelastrasz,…
-
-## 23-12-2026
-
-- **18:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué querían REALMENTE los Renegados de la Horda?](https://www.youtube.com/watch?v=M6LP_1ICtys) — Thrall había luchado demasiadas veces contra los no-muertos como para creer en ellos, y aun así dejó entrar en la Horda a Sylvanas y a su pueblo. En World of Warcraft, pocas alianzas han empezado con tantas dudas. ¿Quién lo convenció, y quién acabó pagándolo? Desde los emisarios que nunca volvieron…
-- **17:32 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD INTENTA CARGARSE LOS FARMEOS DE MAZMORRA EN WOW FOREVER](https://www.youtube.com/watch?v=zYzWXGQVviU) — Blizzard se encuentra contra su lucha personal contra el farmeo de mazmorras en World of Warcraft Forever y por el momento no le ha salido muy bien. Desde AlterTime vamos a repasar todos los detalles de lo que está ocurriendo con el oro y mazmorras de Forever. Recuerda que puedes seguirnos en…
-- **16:00 · Wowhead (noticias de Forever)** (en, Web especializada): [WoW: China Announces Recent Action Taken Against Private Servers with 40 People Arrested](https://www.wowhead.com/news=384336/wow-china-announces-recent-action-taken-against-private-servers-with-40-people) — In a recent announcement, WoW: China has announced recent action against private servers. Continue reading »
 
 ## Fuentes que han fallado esta vez
 
