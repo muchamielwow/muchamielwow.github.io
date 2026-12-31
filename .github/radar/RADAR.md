@@ -1,7 +1,13 @@
-# Radar de WoW Forever · actualizado el 31-12-2026 10:16 (hora de España)
+# Radar de WoW Forever · actualizado el 31-12-2026 18:49 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 31-12-2026
+
+- **16:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [BLIZZARD YA TRABAJA EN EL REGRESO DE NAXXRAMAS A WOW FOREVER](https://www.youtube.com/watch?v=IGx_O_HR-tA) — Conoce todos los detalles sobre algunos cambios que está haciendo Blizzard a WoW Forever en una de sus míticas bandas de World of Warcraft. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
+- **16:30 · Kodda (lore)** (es, Creador de contenido): [GARROSH odiaba los errores de su padre… ¿por qué hizo algo PEOR?](https://www.youtube.com/watch?v=n9caMtlIU1Q) — Garrosh avisó de que entendía de guerra y casi nada de política, y Thrall le dio el mando de la Horda igualmente. Pocos años después, trols, tauren y hasta orcos rodean Orgrimmar para echarlo. Esta es la historia completa de Garrosh Grito Infernal en World of Warcraft, en orden. Del poblado de…
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [QUÉ RAZA DEBE LLEGAR A WOW FOREVER?](https://www.youtube.com/shorts/93utJNBClAQ) — ¿Qué raza debería llegar a World of Warcraft Forever? ¡Debatimos contigo sobre este tema! Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas: https://instant-gaming.com/es/?igr=altertime…
 
 ## 30-12-2026
 
@@ -40,8 +46,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 ## 24-12-2026
 
 - **19:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué hay REALMENTE bajo las Cuevas de los Lamentos?](https://www.youtube.com/watch?v=VlPjC7vKrAc) — En mitad de Los Baldíos, tierra de la Horda, un grupo de elfos de la noche bajó a una cueva para devolverle la vida al desierto. Hoy atacan a todo el que entra, y su maestro lleva desde entonces sin abrir los ojos. Esta es la historia de las Cuevas de los Lamentos, una de las primeras mazmorras de…
-- **16:19 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL HARDMODE PODRÍA LLEGAR A LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=ZIroV4xzbqM) — Blizzard busca la forma en la que puede arreglar todo lo que está ocurriendo con el sistema de bandas de WoW Forever en World of Warcraft. La comunidad ya habla del hardmode. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…
-- **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE GUARDA ALTERAC EN WOW FOREVER](https://www.youtube.com/shorts/pyQ8liaeXrM) — Conoce todos los detalles de un curioso NPC que se esconde en Alterac en WoW Forever y su historia que hay detrás. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
