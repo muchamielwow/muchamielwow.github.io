@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 31-12-2026 18:49 (hora de España)
+# Radar de WoW Forever · actualizado el 01-01-2027 00:26 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -42,10 +42,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 
 - **20:37 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [NUEVOS PODERES DE LEGADO LLEGARÁN A WOW FOREVER](https://www.youtube.com/watch?v=156YOHdr3ZI) — Conoce los nuevos poderes de legado que podrían llegar próximamente a World of Warcraft Forever con el que mejoraremos a nuestro personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE TODOS LOS REGALOS EXCLUSIVOS EN WOW FOREVER DURANTE ESTAS NAVIDADES](https://www.youtube.com/shorts/UMURBiXlv3A) — Conoce todos los detalles sobre qué recompensas puedes encontrar debajo del árbol de navidad en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-
-## 24-12-2026
-
-- **19:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué hay REALMENTE bajo las Cuevas de los Lamentos?](https://www.youtube.com/watch?v=VlPjC7vKrAc) — En mitad de Los Baldíos, tierra de la Horda, un grupo de elfos de la noche bajó a una cueva para devolverle la vida al desierto. Hoy atacan a todo el que entra, y su maestro lleva desde entonces sin abrir los ojos. Esta es la historia de las Cuevas de los Lamentos, una de las primeras mazmorras de…
 
 ## Fuentes que han fallado esta vez
 
