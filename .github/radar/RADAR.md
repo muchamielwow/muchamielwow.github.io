@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 31-12-2026 02:38 (hora de España)
+# Radar de WoW Forever · actualizado el 31-12-2026 10:16 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -42,7 +42,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **19:30 · Kodda (lore)** (es, Creador de contenido): [¿Qué hay REALMENTE bajo las Cuevas de los Lamentos?](https://www.youtube.com/watch?v=VlPjC7vKrAc) — En mitad de Los Baldíos, tierra de la Horda, un grupo de elfos de la noche bajó a una cueva para devolverle la vida al desierto. Hoy atacan a todo el que entra, y su maestro lleva desde entonces sin abrir los ojos. Esta es la historia de las Cuevas de los Lamentos, una de las primeras mazmorras de…
 - **16:19 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL HARDMODE PODRÍA LLEGAR A LAS BANDAS DE WOW FOREVER](https://www.youtube.com/watch?v=ZIroV4xzbqM) — Blizzard busca la forma en la que puede arreglar todo lo que está ocurriendo con el sistema de bandas de WoW Forever en World of Warcraft. La comunidad ya habla del hardmode. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de…
 - **14:00 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL SECRETO QUE GUARDA ALTERAC EN WOW FOREVER](https://www.youtube.com/shorts/pyQ8liaeXrM) — Conoce todos los detalles de un curioso NPC que se esconde en Alterac en WoW Forever y su historia que hay detrás. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-- **04:00 · Kodda (lore)** (es, Creador de contenido): [¿Qué estaba TRAMANDO Nefarian en lo alto de Roca Negra?](https://www.youtube.com/watch?v=UT-1nQ0k-BY) — Un dragón rojo juró cazar a Nefarian hasta el final de sus días. Cuando llegaste a su guarida, luchaba para él. Y eso era solo la segunda sala de una de las raids más recordadas de World of Warcraft. Recorremos la Guarida de Alanegra sala a sala: los huevos de Sangrevaja, la caída de Vaelastrasz,…
 
 ## Fuentes que han fallado esta vez
 
