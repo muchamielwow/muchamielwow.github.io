@@ -1,4 +1,4 @@
-# Radar de WoW Forever · actualizado el 01-01-2027 16:44 (hora de España)
+# Radar de WoW Forever · actualizado el 01-01-2027 23:08 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
@@ -42,10 +42,6 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 - **20:30 · Kodda (lore)** (es, Creador de contenido): [¿De qué se ESCONDEN los TAUREN en las ALTURAS?](https://www.youtube.com/watch?v=DFwCZmFp3EE) — Los tauren tienen pezuñas, pesan una barbaridad y no hay nada que quieran más que la llanura. Entonces, ¿qué hace Cima del Trueno, su primera ciudad en World of Warcraft, colgada de un precipicio? De la caravana que protegió Thrall en Warcraft III al secuestro de Baine, los poblados de Las Mil…
 - **16:44 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [SOLO EL 11,3% DE LOS PERSONAJES ESTÁN A NIVEL 60 EN WOW FOREVER](https://www.youtube.com/watch?v=ZMNPx_b9r8Y) — Conoce todos los detalles sobre los datos de WoW Forever con la raza más jugada, facción, clase... para ayudarte a elegir qué jugar actualmente. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
 - **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [EL FARMEO MÁS TOCHO Y COMPLICADO DE WOW FOREVER](https://www.youtube.com/shorts/lz8TxXSMxaQ) — Conoce todos los detalles sobre uno de los farmeos más importantes de WoW Forever y más solicitados. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
-
-## 25-12-2026
-
-- **20:37 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [NUEVOS PODERES DE LEGADO LLEGARÁN A WOW FOREVER](https://www.youtube.com/watch?v=156YOHdr3ZI) — Conoce los nuevos poderes de legado que podrían llegar próximamente a World of Warcraft Forever con el que mejoraremos a nuestro personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
 
 ## Fuentes que han fallado esta vez
 
