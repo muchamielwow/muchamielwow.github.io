@@ -1,7 +1,12 @@
-# Radar de WoW Forever · actualizado el 01-01-2027 07:35 (hora de España)
+# Radar de WoW Forever · actualizado el 01-01-2027 16:44 (hora de España)
 
 Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial de Blizzard» es seguro; lo demás hay que comprobarlo antes de darlo por hecho. Las fuentes se cambian en .github/radar/fuentes.json.
 
+
+## 01-01-2027
+
+- **15:35 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [JUEGA GRATIS TODO 2027 A WORLD OF WARCRAFT FOREVER](https://www.youtube.com/watch?v=tQh3dAAibLg) — ¡Gracias a todos por este 2026 en AlterTime increíble! Participa y consigue un año de WoW totalmente gratis. Sorteo anterior: https://youtu.be/2UpxLYmkqEA Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para…
+- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [LLEGARÁN LOS PANDARENS A WOW FOREVER?](https://www.youtube.com/shorts/g5Xq65SnWsM) — ¿Sería posible que la raza Pandaren aparezca en el futuro contenido de WoW Forever? ¡Respondemos esa duda! Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## 31-12-2026
 
@@ -41,15 +46,7 @@ Novedades de los últimos 7 días, la más nueva arriba. Fiabilidad: «Oficial d
 ## 25-12-2026
 
 - **20:37 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [NUEVOS PODERES DE LEGADO LLEGARÁN A WOW FOREVER](https://www.youtube.com/watch?v=156YOHdr3ZI) — Conoce los nuevos poderes de legado que podrían llegar próximamente a World of Warcraft Forever con el que mejoraremos a nuestro personaje. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y…
-- **13:30 · AlterTime WoW Forever (YouTube)** (es, Creador de contenido): [CONSIGUE TODOS LOS REGALOS EXCLUSIVOS EN WOW FOREVER DURANTE ESTAS NAVIDADES](https://www.youtube.com/shorts/UMURBiXlv3A) — Conoce todos los detalles sobre qué recompensas puedes encontrar debajo del árbol de navidad en World of Warcraft Forever. Recuerda que puedes seguirnos en nuestras redes sociales y en su página oficial: ALTERTIME, FANSITE DE BLIZZARD Tiempo de juego más barato para WoW y ofertazas:…
 
 ## Fuentes que han fallado esta vez
 
-- World of Warcraft (YouTube oficial): HTTP Error 503: Service Unavailable
-- Wowhead (YouTube): HTTP Error 503: Service Unavailable
-- MrGM: HTTP Error 503: Service Unavailable
-- Quissy: HTTP Error 503: Service Unavailable
-- Jokerd: HTTP Error 503: Service Unavailable
 - Reddit r/wowforever (lo más votado del día): HTTP Error 404: Not Found
-- AlterTime WoW Forever (YouTube): HTTP Error 503: Service Unavailable
-- Kodda (lore): HTTP Error 503: Service Unavailable
